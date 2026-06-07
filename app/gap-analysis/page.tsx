@@ -17,6 +17,7 @@ interface Version {
   is_proprietary: boolean;
   source_status: string;
   has_mappings: boolean;
+  group: string | null;
 }
 
 interface GapRow {
@@ -247,6 +248,19 @@ export default function GapAnalysisPage() {
   // Only show versions with mappings for held selection
   const mappedVersions = filteredVersions.filter((v) => v.has_mappings);
 
+  // FSANZ group helpers
+  const fsanzIds = versions.filter((v) => v.group === "fsanz-group" && v.has_mappings).map((v) => v.id);
+  const fsanzSelected = fsanzIds.every((id) => held.includes(id));
+  const fsanzPartial = !fsanzSelected && fsanzIds.some((id) => held.includes(id));
+
+  function toggleFsanzGroup() {
+    if (fsanzSelected) {
+      setHeld((prev) => prev.filter((h) => !fsanzIds.includes(h)));
+    } else {
+      setHeld((prev) => Array.from(new Set([...prev, ...fsanzIds])));
+    }
+  }
+
   function toggleHeld(id: string) {
     setHeld((prev) => (prev.includes(id) ? prev.filter((h) => h !== id) : [...prev, id]));
   }
@@ -314,7 +328,63 @@ export default function GapAnalysisPage() {
             <p className="text-slate-400">Loading standards…</p>
           ) : (
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mb-8">
-              {mappedVersions.map((v) => {
+              {/* FSANZ group card — only show when "all" or "regulatory-national" filter active */}
+              {(familyFilter === "all" || familyFilter === "regulatory-national") && (
+                <div className={`rounded-xl border transition-all ${
+                  fsanzSelected
+                    ? "border-emerald-500 bg-emerald-500/10"
+                    : fsanzPartial
+                    ? "border-emerald-500/50 bg-emerald-500/5"
+                    : "border-slate-700 bg-slate-800/40"
+                }`}>
+                  {/* Group header — click to select/deselect all */}
+                  <button
+                    onClick={toggleFsanzGroup}
+                    className="w-full text-left p-4"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <div>
+                        <div className="font-semibold text-white">FSANZ Food Standards Code</div>
+                        <div className="text-xs text-slate-400 mt-0.5">AU National Regulatory</div>
+                        <div className="text-xs text-slate-500 mt-1">{fsanzIds.length} standards · click to select all</div>
+                        {fsanzPartial && (
+                          <div className="text-xs text-emerald-400 mt-1">{fsanzIds.filter(id => held.includes(id)).length} of {fsanzIds.length} selected</div>
+                        )}
+                      </div>
+                      <div className={`w-5 h-5 rounded border flex-shrink-0 flex items-center justify-center mt-0.5 ${
+                        fsanzSelected ? "bg-emerald-500 border-emerald-500" :
+                        fsanzPartial ? "bg-emerald-500/30 border-emerald-500/50" :
+                        "border-slate-500"
+                      }`}>
+                        {fsanzSelected && <span className="text-white text-xs font-bold">✓</span>}
+                        {fsanzPartial && <span className="text-white text-xs font-bold">–</span>}
+                      </div>
+                    </div>
+                  </button>
+                  {/* Individual FSANZ standards — always visible */}
+                  <div className="border-t border-slate-700/50 px-4 pb-3 pt-2 flex flex-col gap-1.5">
+                    {versions.filter((v) => v.group === "fsanz-group" && v.has_mappings).map((v) => {
+                      const sel = held.includes(v.id);
+                      return (
+                        <button
+                          key={v.id}
+                          onClick={() => toggleHeld(v.id)}
+                          className={`text-left text-xs flex items-center justify-between px-2 py-1.5 rounded-lg transition-colors ${
+                            sel ? "bg-emerald-500/20 text-emerald-300" : "text-slate-400 hover:bg-slate-700/50"
+                          }`}
+                        >
+                          <span>{v.short_name} — <span className="text-slate-500">{v.full_name.replace("FSANZ Standard ", "")}</span></span>
+                          <span className={`ml-2 w-3.5 h-3.5 rounded border flex items-center justify-center flex-shrink-0 ${sel ? "bg-emerald-500 border-emerald-500" : "border-slate-500"}`}>
+                            {sel && <span className="text-white" style={{fontSize:"8px", fontWeight:"bold"}}>✓</span>}
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+              {/* All non-FSANZ standards */}
+              {mappedVersions.filter((v) => !v.group).map((v) => {
                 const selected = held.includes(v.id);
                 return (
                   <button
@@ -349,7 +419,14 @@ export default function GapAnalysisPage() {
 
           <div className="flex items-center justify-between">
             <p className="text-slate-400 text-sm">
-              {held.length === 0 ? "No standards selected yet" : `${held.length} standard${held.length > 1 ? "s" : ""} selected`}
+              {held.length === 0 ? "No standards selected yet" : (() => {
+                const fsanzCount = held.filter(id => fsanzIds.includes(id)).length;
+                const nonFsanzCount = held.length - fsanzCount;
+                const parts = [];
+                if (nonFsanzCount > 0) parts.push(`${nonFsanzCount} standard${nonFsanzCount > 1 ? "s" : ""}`);
+                if (fsanzCount > 0) parts.push(`FSANZ (${fsanzCount}/${fsanzIds.length})`);
+                return parts.join(" + ") + " selected";
+              })()}
             </p>
             <button
               onClick={() => setStep(2)}

@@ -302,6 +302,8 @@ export function listVersions() {
       is_proprietary: v.source_status === "placeholder-proprietary",
       source_status: v.source_status,
       has_mappings: mappedVersions.has(v.id),
+      // Group FSANZ standards under one card
+      group: v.standard_id.startsWith("fsanz") ? "fsanz-group" : null,
     }))
     .sort((a, b) => a.short_name.localeCompare(b.short_name));
 }
