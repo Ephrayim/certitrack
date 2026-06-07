@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "CCF-ALL.01.01~iso22000-2018::8.5.1.4",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "iso22000-2018::8.5.1.4",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "ISO 22000 identifies allergens as a hazard within hazard analysis, partially covering allergen identification but without a dedicated allergen-management program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 clause 8.5 (hazard analysis)",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.02~iso22000-2018::8.5.1.4",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "iso22000-2018::8.5.1.4",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "Cross-contact considered within hazard analysis but not as a discrete allergen risk assessment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 clause 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01~iso22000-2018::8.5.1.4",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "iso22000-2018::8.5.1.4",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "Allergen controls implemented via the food safety plan, not a prescriptive segregation requirement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 clause 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~iso22000-2018::8.5.1.4",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "iso22000-2018::8.5.1.4",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "Validation of control measures is required generally (8.5.3) but not specifically for allergen cleaning.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 clause 8.5.3 (validation)",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~iso22000-2018::__gap__",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 has no specific allergen labelling requirement (deferred to applicable legislation).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ALL.04.02~iso22000-2018::__gap__",
+    "canonical_id": "CCF-ALL.04.02",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "No precautionary allergen labelling requirement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-SAN.01.01~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 22000 requires cleaning as a PRP but does not prescribe procedures/schedules in detail.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "Verification of PRPs is required generally; cleaning-specific verification not prescribed.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "Hygienic operations expected via PRPs.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 22000 requires pest control as a PRP but does not prescribe the programme detail.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "Pest monitoring/trending not specifically prescribed.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "Site/environment expected via PRPs; not prescribed by ISO 22000.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Buildings/layout expected as PRPs; detail not prescribed.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Utilities expected as PRPs; detail not prescribed.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Equipment suitability expected as PRPs.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.02.02",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Maintenance expected as PRPs; detail not prescribed.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Storage expected as PRPs.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Transport expected as PRPs.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03~iso22000-2018::8.2-prp",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "Waste expected as PRPs; not prescribed.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.2",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.01~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02~iso22000-2018::8.5-haccp",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "ISO 22000 clause 8.5 hazard control covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000:2018 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~iso22000-2018::legal",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "iso22000-2018::legal",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "ISO 22000 requires identifying and complying with applicable legislation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 legal compliance",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01~iso22000-2018::__gap__",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.02.02~iso22000-2018::__gap__",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.01~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~iso22000-2018::fsms",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "ISO 22000 4/7.5/9.2/10 addresses management of change.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/7.5/9.2/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01~iso22000-2018::mgt",
+    "canonical_id": "CCF-MGT.01.01",
+    "clause_id": "iso22000-2018::mgt",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 5/9.3 addresses senior management commitment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 5/9.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02~iso22000-2018::mgt",
+    "canonical_id": "CCF-MGT.01.02",
+    "clause_id": "iso22000-2018::mgt",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 5/9.3 addresses responsibility, authority & resources.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 5/9.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03~iso22000-2018::mgt",
+    "canonical_id": "CCF-MGT.01.03",
+    "clause_id": "iso22000-2018::mgt",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 5/9.3 addresses management review.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 5/9.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01~iso22000-2018::mgt",
+    "canonical_id": "CCF-MGT.02.01",
+    "clause_id": "iso22000-2018::mgt",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "ISO 22000 5/9.3 addresses food safety culture plan.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 5/9.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.02~iso22000-2018::mgt",
+    "canonical_id": "CCF-MGT.02.02",
+    "clause_id": "iso22000-2018::mgt",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "ISO 22000 5/9.3 addresses culture measurement & improvement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 5/9.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.01~iso22000-2018::fm",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "iso22000-2018::fm",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 8.5 addresses foreign body prevention & detection.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02~iso22000-2018::fm",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "iso22000-2018::fm",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 8.5 addresses glass, brittle plastic & sharps control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.01~iso22000-2018::fm",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "iso22000-2018::fm",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 8.5 addresses chemical control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02~iso22000-2018::fm",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "iso22000-2018::fm",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 8.5 addresses microbiological & environmental monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01~iso22000-2018::per",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "iso22000-2018::per",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 22000 7.2/7.3 addresses personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.2/7.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02~iso22000-2018::__gap__",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PER.02.01~iso22000-2018::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "iso22000-2018::per",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO 22000 7.2/7.3 addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.2/7.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~iso22000-2018::per",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "iso22000-2018::per",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 22000 7.2/7.3 addresses visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.2/7.3",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01~iso22000-2018::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "iso22000-2018::op",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 8.7/8.9 addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.7/8.9",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~iso22000-2018::op",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "iso22000-2018::op",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 8.7/8.9 addresses calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.7/8.9",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01~iso22000-2018::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "iso22000-2018::op",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 8.7/8.9 addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.7/8.9",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~iso22000-2018::op",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "iso22000-2018::op",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 22000 8.7/8.9 addresses product release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.7/8.9",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01~iso22000-2018::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "iso22000-2018::trace",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 8.3/8.4 addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.3/8.4",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~iso22000-2018::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "iso22000-2018::trace",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 8.3/8.4 addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.3/8.4",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~iso22000-2018::trace",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "iso22000-2018::trace",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 8.3/8.4 addresses recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.3/8.4",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02~iso22000-2018::trace",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "iso22000-2018::trace",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 8.3/8.4 addresses crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.3/8.4",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.03~iso22000-2018::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "iso22000-2018::trace",
+    "version_id": "iso22000-2018",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 22000 8.3/8.4 addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.3/8.4",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01~iso22000-2018::sup",
+    "canonical_id": "CCF-SUP.01.01",
+    "clause_id": "iso22000-2018::sup",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 7.1.6 addresses raw material & supplier approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.1.6",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02~iso22000-2018::sup",
+    "canonical_id": "CCF-SUP.01.02",
+    "clause_id": "iso22000-2018::sup",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 7.1.6 addresses ongoing supplier performance monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.1.6",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01~iso22000-2018::sup",
+    "canonical_id": "CCF-SUP.02.01",
+    "clause_id": "iso22000-2018::sup",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 7.1.6 addresses incoming material acceptance & verification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.1.6",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02~iso22000-2018::sup",
+    "canonical_id": "CCF-SUP.02.02",
+    "clause_id": "iso22000-2018::sup",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 7.1.6 addresses outsourced processing & co-manufacturing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.1.6",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03~iso22000-2018::sup",
+    "canonical_id": "CCF-SUP.02.03",
+    "clause_id": "iso22000-2018::sup",
+    "version_id": "iso22000-2018",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 78,
+    "rationale": "ISO 22000 7.1.6 addresses management of services & purchased utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 7.1.6",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01~iso22000-2018::__gap__",
+    "canonical_id": "CCF-DEF.01.01",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require threat assessment & vulnerable points (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.01.02~iso22000-2018::__gap__",
+    "canonical_id": "CCF-DEF.01.02",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require site security & access control (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.02.01~iso22000-2018::__gap__",
+    "canonical_id": "CCF-DEF.02.01",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require fraud vulnerability assessment (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.02.02~iso22000-2018::__gap__",
+    "canonical_id": "CCF-DEF.02.02",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require authenticity controls & mitigation (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.01.01~iso22000-2018::prod",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "iso22000-2018::prod",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 22000 8.5.1 addresses raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5.1",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02~iso22000-2018::__gap__",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.02.01~iso22000-2018::prod",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "iso22000-2018::prod",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 22000 8.5.1 addresses product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5.1",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.02~iso22000-2018::prod",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "iso22000-2018::prod",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 22000 8.5.1 addresses shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5.1",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.01~iso22000-2018::__gap__",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require label & artwork control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.02~iso22000-2018::prod",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "iso22000-2018::prod",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 22000 8.5.1 addresses legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5.1",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03~iso22000-2018::__gap__",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require claims substantiation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.04~iso22000-2018::prod",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "iso22000-2018::prod",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 22000 8.5.1 addresses packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 8.5.1",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01~iso22000-2018::qms",
+    "canonical_id": "CCF-QMS.01.01",
+    "clause_id": "iso22000-2018::qms",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 4/6/10 addresses context of the organization & interested parties.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/6/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.02~iso22000-2018::qms",
+    "canonical_id": "CCF-QMS.01.02",
+    "clause_id": "iso22000-2018::qms",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 4/6/10 addresses qms scope & process approach.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/6/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.01~iso22000-2018::qms",
+    "canonical_id": "CCF-QMS.02.01",
+    "clause_id": "iso22000-2018::qms",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 4/6/10 addresses quality policy & objectives.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/6/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.02~iso22000-2018::qms",
+    "canonical_id": "CCF-QMS.02.02",
+    "clause_id": "iso22000-2018::qms",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 4/6/10 addresses risk-based thinking (quality).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/6/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.01~iso22000-2018::__gap__",
+    "canonical_id": "CCF-QMS.03.01",
+    "clause_id": "iso22000-2018::__gap__",
+    "version_id": "iso22000-2018",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 22000 does not specifically require customer focus & satisfaction.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.02~iso22000-2018::qms",
+    "canonical_id": "CCF-QMS.03.02",
+    "clause_id": "iso22000-2018::qms",
+    "version_id": "iso22000-2018",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 22000 4/6/10 addresses continual improvement of the qms.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 22000 4/6/10",
+        "url": "https://www.iso.org/standard/65464.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

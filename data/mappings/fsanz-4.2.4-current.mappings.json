@@ -1,0 +1,106 @@
+[
+  {
+    "id": "CCF-REG.03.01~fsanz-4.2.4-current::dairy-ppp",
+    "canonical_id": "CCF-REG.03.01",
+    "clause_id": "fsanz-4.2.4-current::dairy-ppp",
+    "version_id": "fsanz-4.2.4-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "FSANZ 4.2.4 is the national dairy statutory standard (pasteurisation, raw milk, residues).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.4",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.02~fsanz-4.2.4-current::dairy-ppp",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "fsanz-4.2.4-current::dairy-ppp",
+    "version_id": "fsanz-4.2.4-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 4.2.4 requires a documented food safety program for dairy.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.4",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03~fsanz-4.2.4-current::dairy-ppp",
+    "canonical_id": "CCF-REG.03.03",
+    "clause_id": "fsanz-4.2.4-current::dairy-ppp",
+    "version_id": "fsanz-4.2.4-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 4.2.4 addresses chemical inputs/residues in dairy production.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.4",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~fsanz-4.2.4-current::dairy-ppp",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "fsanz-4.2.4-current::dairy-ppp",
+    "version_id": "fsanz-4.2.4-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Establishes legal dairy requirements applicable to the business.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.4",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "CCF-REG.03.02~fsanz-4.2.3-current::meat-ppp",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "fsanz-4.2.3-current::meat-ppp",
+    "version_id": "fsanz-4.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "FSANZ 4.2.3 is the national meat statutory standard.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.3",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.02~fsanz-4.2.3-current::meat-ppp",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "fsanz-4.2.3-current::meat-ppp",
+    "version_id": "fsanz-4.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 4.2.3 requires documented food safety management for meat.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.3",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03~fsanz-4.2.3-current::meat-ppp",
+    "canonical_id": "CCF-REG.03.03",
+    "clause_id": "fsanz-4.2.3-current::meat-ppp",
+    "version_id": "fsanz-4.2.3-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 4.2.3 addresses residues/contaminants in meat.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.3",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

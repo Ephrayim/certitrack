@@ -1,0 +1,588 @@
+[
+  {
+    "id": "brcgs-issue9::5.3",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "5.3",
+    "title": "Management of Allergens",
+    "text": null,
+    "requirement_summary": "Risk-based system for managing allergenic materials: assessment of raw materials and cross-contact risk, documented controls, validated cleaning where used to manage cross-contact, and legal allergen labelling. (Public section heading; clause-level text is proprietary — placeholder pending purchase.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "section-header",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "allergen",
+      "cross-contamination",
+      "validated cleaning"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Global Standard Food Safety, Issue 9, section 5.3 Management of Allergens (heading public; full clause text purchase-only)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.11",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.11",
+    "title": "Housekeeping and Hygiene",
+    "text": null,
+    "requirement_summary": "BRCGS housekeeping and hygiene (a Fundamental requirement) requires appropriate standards of cleaning and hygiene to be established and maintained, and cleaning effectiveness to be monitored. (Section heading public; clause text proprietary.)",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "cleaning",
+      "housekeeping"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.11 (heading public)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.14",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.14",
+    "title": "Pest Management",
+    "text": null,
+    "requirement_summary": "BRCGS pest management requires effective preventive pest control, monitoring and prompt response to infestation, using competent resources. (Section heading public; clause text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "pest"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.14 (heading public)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.1",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.1",
+    "title": "External standards and site",
+    "text": null,
+    "requirement_summary": "BRCGS requires the site and its external areas to be maintained and suitable to prevent contamination. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "site",
+      "external"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.1",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.3",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.3",
+    "title": "Layout, product flow and segregation",
+    "text": null,
+    "requirement_summary": "BRCGS layout, product flow and segregation (a Fundamental requirement) requires the factory layout, flow of process and movement of staff/materials to prevent cross-contamination. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "layout",
+      "flow",
+      "segregation"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.3 (Fundamental)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.5",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.5",
+    "title": "Utilities — water, ice, air and other gases",
+    "text": null,
+    "requirement_summary": "BRCGS requires utilities (water, ice, air, gases) in contact with product to be monitored to control contamination risk. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "utilities",
+      "water",
+      "air"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.5",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.6",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.6",
+    "title": "Equipment",
+    "text": null,
+    "requirement_summary": "BRCGS requires equipment to be suitably designed and constructed for its intended use and to minimise contamination risk. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "equipment"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.6",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.7",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.7",
+    "title": "Maintenance",
+    "text": null,
+    "requirement_summary": "BRCGS requires a maintenance system for equipment and building fabric to prevent contamination and maintain food safety. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "maintenance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.7",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.12",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.12",
+    "title": "Waste and waste disposal",
+    "text": null,
+    "requirement_summary": "BRCGS requires waste to be managed and disposed of to avoid accumulation and contamination, incl. control of licensed waste contractors. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "waste"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.12",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.15",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.15",
+    "title": "Storage facilities",
+    "text": null,
+    "requirement_summary": "BRCGS requires storage to protect product safety, legality and quality, incl. temperature control and stock management. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "storage"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.15",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::4.16",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.16",
+    "title": "Dispatch and transport",
+    "text": null,
+    "requirement_summary": "BRCGS requires dispatch and transport to protect product, incl. vehicle suitability and temperature control. (Heading public; text proprietary.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "transport",
+      "dispatch"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, 4.16",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::2",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "2",
+    "title": "Food Safety Plan — HACCP",
+    "text": null,
+    "requirement_summary": "BRCGS Section 2 (a Fundamental requirement) requires a Codex-based HACCP food safety plan covering the full method. (Heading public; clause text proprietary.)",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "haccp"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9, Section 2 (Fundamental)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::legal",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "BRCGS requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS — legal compliance requirement",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::fsms",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "3",
+    "title": "Food Safety and Quality Management System",
+    "text": null,
+    "requirement_summary": "BRCGS Section 3 covers documentation, records, internal audit, corrective/preventive action and management of change.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 3 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::mgt",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "1.1",
+    "title": "Senior Management Commitment (Fundamental)",
+    "text": null,
+    "requirement_summary": "BRCGS 1.1 (Fundamental) requires senior management commitment, resources, review and food safety culture.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 1.1 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::fm",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.9",
+    "title": "Chemical and physical product contamination control",
+    "text": null,
+    "requirement_summary": "BRCGS 4.9 covers chemical and physical contamination control incl. glass/brittle materials, foreign-body detection (metal detection/x-ray).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 4.9 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::per",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "7",
+    "title": "Personnel (training, hygiene, medical, protective clothing)",
+    "text": null,
+    "requirement_summary": "BRCGS Section 7 covers training, personal hygiene, medical screening and protective clothing.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 7 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::op",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "6/5.6/3.7",
+    "title": "Process control, measuring devices, corrective action",
+    "text": null,
+    "requirement_summary": "BRCGS Section 6 (process control), 5.6 (calibration/control of measuring devices) and 3.7 (corrective action / nonconforming).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 6/5.6/3.7 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::trace",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "3.9/3.10/3.11",
+    "title": "Traceability, complaints, incident/recall",
+    "text": null,
+    "requirement_summary": "BRCGS 3.9 traceability (Fundamental), 3.10 complaint handling, 3.11 management of incidents/withdrawal/recall.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 3.9/3.10/3.11 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::sup",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "3.5",
+    "title": "Supplier & raw-material approval and performance monitoring",
+    "text": null,
+    "requirement_summary": "BRCGS 3.5 requires risk-based supplier approval, raw-material acceptance and ongoing supplier performance monitoring.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 3.5 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::def",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "4.2/5.4",
+    "title": "Site security & food defence; product authenticity",
+    "text": null,
+    "requirement_summary": "BRCGS 4.2 (site security & food defence) and 5.4 (product authenticity, claims & chain of custody — food fraud).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "def"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 4.2/5.4 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::prod",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "5.1/5.2/5.4/6.2",
+    "title": "Product design, labelling, claims & packing",
+    "text": null,
+    "requirement_summary": "BRCGS 5.1 (product design/development), 5.2 (labelling & packing), 5.4 (authenticity/claims) and 6.2 (labelling/pack control).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 5.1/5.2/5.4/6.2 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::qms",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "1/3",
+    "title": "Management system & improvement",
+    "text": null,
+    "requirement_summary": "BRCGS provides a management system with objectives and continual improvement, but is not a full ISO 9001-style QMS.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "qms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 1/3 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "brcgs-issue9::cust",
+    "version_id": "brcgs-issue9",
+    "parent_id": null,
+    "clause_ref": "5.4",
+    "title": "Product authenticity / customer requirements",
+    "text": null,
+    "requirement_summary": "BRCGS addresses some customer-facing requirements (authenticity, claims) but not retailer overlays, ethical sourcing or sensory programmes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "cust"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "BRCGS Issue 9 5.4 (heading public; text proprietary)",
+      "url": "https://www.brcgs.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

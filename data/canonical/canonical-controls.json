@@ -1,0 +1,3447 @@
+[
+  {
+    "id": "CCF-FSMS",
+    "parent_id": null,
+    "code": "FSMS",
+    "title": "Food Safety & Quality Management System",
+    "description": "The management-system backbone: scope, documentation, records, internal audit, verification and continual improvement that hold food safety and quality together.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 10,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01",
+    "parent_id": "CCF-FSMS",
+    "code": "FSMS-01",
+    "title": "Management System Scope & Documentation",
+    "description": "Control group: Management System Scope & Documentation.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 1010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.01",
+    "parent_id": "CCF-FSMS.01",
+    "code": "FSMS-01.1",
+    "title": "FSMS scope & boundaries",
+    "description": "The management system has a clearly defined, documented scope stating the sites, products, processes and activities it covers, together with any exclusions and their justification. The scope reflects what is actually operated and is reviewed when the business changes.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [
+      "CXC1.Intro"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 101010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "scope",
+      "fsms"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02",
+    "parent_id": "CCF-FSMS.01",
+    "code": "FSMS-01.2",
+    "title": "Policy & documented procedures",
+    "description": "A documented food safety and quality policy authorised by senior management states the organisation's commitment and objectives. The procedures, work instructions and forms needed to operate the system are documented, current, and available to the people who use them.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 101020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "policy",
+      "procedures"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03",
+    "parent_id": "CCF-FSMS.01",
+    "code": "FSMS-01.3",
+    "title": "Document control & approval",
+    "description": "All controlled documents are uniquely identified, reviewed and approved by authorised personnel before issue, and version-controlled. Current versions are available at the point of use, obsolete documents are withdrawn or marked, and changes are recorded.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 101030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "document control"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04",
+    "parent_id": "CCF-FSMS.01",
+    "code": "FSMS-01.4",
+    "title": "Record control & retention",
+    "description": "Records demonstrating effective operation of the system are legible, accurate, retrievable and protected from loss or unauthorised alteration. Retention periods meet legal and customer requirements, and records are kept for that period.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 101040,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "records",
+      "retention"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02",
+    "parent_id": "CCF-FSMS",
+    "code": "FSMS-02",
+    "title": "Internal Audit & Verification",
+    "description": "Control group: Internal Audit & Verification.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 1020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01",
+    "parent_id": "CCF-FSMS.02",
+    "code": "FSMS-02.1",
+    "title": "Internal audit program",
+    "description": "A documented, risk-based internal audit programme covers the entire management system and its physical operations at a defined frequency. Audits are performed by trained auditors independent of the area audited; findings are recorded, root-caused, corrected, and their effectiveness verified.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 102010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "internal audit"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02",
+    "parent_id": "CCF-FSMS.02",
+    "code": "FSMS-02.2",
+    "title": "System verification & validation",
+    "description": "The organisation plans and performs activities to verify the system is implemented as documented and effective, and to validate that control measures are capable of achieving their intended food-safety outcome before reliance. Results are documented and drive corrective action where needed.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 102020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "verification",
+      "validation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03",
+    "parent_id": "CCF-FSMS",
+    "code": "FSMS-03",
+    "title": "Corrective Action & Improvement",
+    "description": "Control group: Corrective Action & Improvement.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 1030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01",
+    "parent_id": "CCF-FSMS.03",
+    "code": "FSMS-03.1",
+    "title": "Nonconformity & corrective action",
+    "description": "Nonconformities are identified, documented and controlled. Root-cause analysis is performed, correction and corrective action are implemented within agreed timeframes, effectiveness is verified, and trends are analysed to prevent recurrence (CAPA).",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 103010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "corrective action",
+      "capa"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02",
+    "parent_id": "CCF-FSMS.03",
+    "code": "FSMS-03.2",
+    "title": "Management of change",
+    "description": "Changes to products, ingredients, processes, equipment, suppliers, premises or the management system are assessed for food-safety and legality impact, approved by authorised personnel, and controlled through implementation, with the system updated accordingly.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "management-system",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 103020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "change management"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT",
+    "parent_id": null,
+    "code": "MGT",
+    "title": "Management Commitment, Leadership & Food Safety Culture",
+    "description": "Leadership accountability for food safety and quality, including resourcing, management review and an active food safety culture.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 20,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01",
+    "parent_id": "CCF-MGT",
+    "code": "MGT-01",
+    "title": "Management Commitment & Resources",
+    "description": "Control group: Management Commitment & Resources.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 2010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01",
+    "parent_id": "CCF-MGT.01",
+    "code": "MGT-01.1",
+    "title": "Senior management commitment",
+    "description": "Senior management demonstrates active leadership and commitment: establishing the policy and objectives, ensuring food safety is not compromised by commercial pressure, providing direction, and being accountable for the effectiveness of the system.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [
+      "GFSI.MGT"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 201010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "commitment",
+      "leadership"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02",
+    "parent_id": "CCF-MGT.01",
+    "code": "MGT-01.2",
+    "title": "Responsibility, authority & resources",
+    "description": "Roles, responsibilities and authorities affecting food safety and quality are defined, documented and communicated, including a nominated person responsible for the system and arrangements for cover in their absence. Adequate human, infrastructure and financial resources are provided.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [
+      "GFSI.MGT"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 201020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "responsibility",
+      "resources"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03",
+    "parent_id": "CCF-MGT.01",
+    "code": "MGT-01.3",
+    "title": "Management review",
+    "description": "Management formally reviews the system at planned intervals using defined inputs (audit results, complaints, recalls, nonconformities, KPI performance, changes, status of previous actions) and records outputs as decisions and actions to maintain the system's suitability, adequacy and effectiveness.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [
+      "GFSI.MGT"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 201030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "management review"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02",
+    "parent_id": "CCF-MGT",
+    "code": "MGT-02",
+    "title": "Food Safety & Quality Culture",
+    "description": "Control group: Food Safety & Quality Culture.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 2020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01",
+    "parent_id": "CCF-MGT.02",
+    "code": "MGT-02.1",
+    "title": "Food safety culture plan",
+    "description": "The organisation has a documented food safety and quality culture plan addressing clear communication of expectations, training and education, employee feedback and engagement, and measurement of performance, with defined activities, owners and timeframes.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [
+      "GFSI.MGT.Culture"
+    ],
+    "codex_anchor": [
+      "CXC1.Culture"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 202010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "culture"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.02",
+    "parent_id": "CCF-MGT.02",
+    "code": "MGT-02.2",
+    "title": "Culture measurement & improvement",
+    "description": "Food safety culture is assessed periodically using defined measures; results are reviewed by management and improvement actions are identified, implemented and tracked to completion.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "leadership",
+    "gfsi_anchor": [
+      "GFSI.MGT.Culture"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 202020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "culture",
+      "measurement"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP",
+    "parent_id": null,
+    "code": "HACCP",
+    "title": "Hazard Analysis & HACCP / Food Safety Plan",
+    "description": "The product- and process-specific food safety plan built on hazard analysis and the HACCP principles.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 30,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01",
+    "parent_id": "CCF-HACCP",
+    "code": "HACCP-01",
+    "title": "HACCP Foundations",
+    "description": "Control group: HACCP Foundations.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 3010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.01",
+    "parent_id": "CCF-HACCP.01",
+    "code": "HACCP-01.1",
+    "title": "HACCP team & scope",
+    "description": "A multidisciplinary food safety/HACCP team with the necessary knowledge and competence is appointed and led by a trained leader, and the scope of each food safety plan (the products and process steps it covers) is defined.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "GFSI.HACCP"
+    ],
+    "codex_anchor": [
+      "CXC1.HACCP.Step1"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 301010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "haccp team"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02",
+    "parent_id": "CCF-HACCP.01",
+    "code": "HACCP-01.2",
+    "title": "Product description & intended use",
+    "description": "Each product or product group is fully described — composition, allergens, physico-chemical properties (e.g. pH, water activity), processing, packaging, storage, shelf life, intended use, and target and vulnerable consumers.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "CXC1.HACCP.Step2"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 301020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "product description"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03",
+    "parent_id": "CCF-HACCP.01",
+    "code": "HACCP-01.3",
+    "title": "Process flow diagram & verification",
+    "description": "A complete process flow diagram is prepared for each product/process covering every step from incoming materials to dispatch (including rework, reprocessing and outsourced steps), and is verified on site for accuracy.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "CXC1.HACCP.Step4"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 301030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "flow diagram"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02",
+    "parent_id": "CCF-HACCP",
+    "code": "HACCP-02",
+    "title": "Hazard Analysis & Controls",
+    "description": "Control group: Hazard Analysis & Controls.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 3020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01",
+    "parent_id": "CCF-HACCP.02",
+    "code": "HACCP-02.1",
+    "title": "Hazard identification & risk assessment",
+    "description": "A hazard analysis identifies all reasonably expected biological, chemical, physical, allergen and radiological hazards at each process step, evaluates their significance (likelihood and severity), and determines the control measures required.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "GFSI.HACCP"
+    ],
+    "codex_anchor": [
+      "CXC1.HACCP.P1"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 302010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "hazard analysis"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02",
+    "parent_id": "CCF-HACCP.02",
+    "code": "HACCP-02.2",
+    "title": "Determination of CCPs & control measures",
+    "description": "Points where control is essential to prevent, eliminate or reduce significant hazards to an acceptable level are determined using a systematic method (e.g. decision tree), distinguishing critical control points from other control measures (PRPs/OPRPs).",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "CXC1.HACCP.P2"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 302020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "ccp"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03",
+    "parent_id": "CCF-HACCP.02",
+    "code": "HACCP-02.3",
+    "title": "Critical limits & monitoring",
+    "description": "Validated critical limits (and action criteria for other control measures) are established for each control point, with documented monitoring procedures defining what is monitored, how, how often, and by whom, to demonstrate the point remains in control.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "CXC1.HACCP.P3"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 302030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "critical limits",
+      "monitoring"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03",
+    "parent_id": "CCF-HACCP",
+    "code": "HACCP-03",
+    "title": "HACCP Maintenance",
+    "description": "Control group: HACCP Maintenance.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 3030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01",
+    "parent_id": "CCF-HACCP.03",
+    "code": "HACCP-03.1",
+    "title": "Corrective action for deviations",
+    "description": "Predetermined corrective actions are defined for loss of control at each control point, covering correction of the deviation, control and disposition of affected product, identification of root cause and prevention of recurrence; actions are recorded.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "CXC1.HACCP.P5"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 303010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "corrective action"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02",
+    "parent_id": "CCF-HACCP.03",
+    "code": "HACCP-03.2",
+    "title": "Validation & verification of the plan",
+    "description": "Control measures are validated as capable of controlling the hazard before they are relied upon; the food safety plan is verified through scheduled activities (e.g. record review, testing, audit) and is reviewed whenever changes occur and at least annually to keep it current.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "haccp",
+    "gfsi_anchor": [
+      "CXC1.HACCP.P6"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 303020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "validation",
+      "verification"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP",
+    "parent_id": null,
+    "code": "PRP",
+    "title": "Prerequisite Programs (GMP / GHP)",
+    "description": "The good practices and operating conditions (GMP/GHP/GDP) that must be in place for the food safety plan to work.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 40,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01",
+    "parent_id": "CCF-PRP",
+    "code": "PRP-01",
+    "title": "Site & Facility Environment",
+    "description": "Control group: Site & Facility Environment.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 4010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01",
+    "parent_id": "CCF-PRP.01",
+    "code": "PRP-01.1",
+    "title": "Site standards & external environment",
+    "description": "Site boundaries and surroundings are maintained to prevent contamination: grounds, external storage, drainage and security are controlled, and risks from neighbouring activities are assessed and managed.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [
+      "CXC1.Establishment"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 401010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "site",
+      "grounds"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02",
+    "parent_id": "CCF-PRP.01",
+    "code": "PRP-01.2",
+    "title": "Building fabric, layout & product flow",
+    "description": "Premises (floors, walls, ceilings, drainage, lighting, ventilation) are designed, constructed and maintained for hygienic operation. Process flow and zoning segregate raw from ready-to-eat/high-care areas and prevent cross-contamination of people, product, equipment, air and waste.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [
+      "CXC1.Establishment"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 401020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "layout",
+      "flow",
+      "segregation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03",
+    "parent_id": "CCF-PRP.01",
+    "code": "PRP-01.3",
+    "title": "Utilities: water, air, steam, ice",
+    "description": "Water, ice, steam and air that contact product or food-contact surfaces are of suitable quality, monitored against potability/specification, and supplied so they are not a source of contamination.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "CXC1.Establishment"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 401030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "water",
+      "air",
+      "ice"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02",
+    "parent_id": "CCF-PRP",
+    "code": "PRP-02",
+    "title": "Equipment & Maintenance",
+    "description": "Control group: Equipment & Maintenance.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 4020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01",
+    "parent_id": "CCF-PRP.02",
+    "code": "PRP-02.1",
+    "title": "Hygienic equipment design",
+    "description": "Equipment and food-contact surfaces are made of suitable materials, hygienically designed for cleaning and maintenance, fit for purpose and kept in good condition; new or modified equipment is commissioned to confirm it meets requirements.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 402010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "equipment",
+      "hygienic design"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02",
+    "parent_id": "CCF-PRP.02",
+    "code": "PRP-02.2",
+    "title": "Preventive maintenance & food-safe release",
+    "description": "A planned preventive maintenance programme covers equipment and infrastructure affecting product safety and legality. Maintenance materials are food-safe, temporary repairs are controlled, and equipment is cleaned and inspected before release back to production.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "CXC1.Maintenance"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 402020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "maintenance"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03",
+    "parent_id": "CCF-PRP",
+    "code": "PRP-03",
+    "title": "Stock, Storage, Transport & Waste",
+    "description": "Control group: Stock, Storage, Transport & Waste.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 4030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01",
+    "parent_id": "CCF-PRP.03",
+    "code": "PRP-03.1",
+    "title": "Storage & stock rotation",
+    "description": "Materials, work-in-progress and finished product are stored under conditions that protect them from contamination and deterioration (temperature, humidity, segregation of allergens and chemicals), with stock rotation (e.g. FEFO) applied.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "CXC1.Operation"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 403010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "storage",
+      "stock rotation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02",
+    "parent_id": "CCF-PRP.03",
+    "code": "PRP-03.2",
+    "title": "Transport & distribution controls",
+    "description": "Vehicles and conveyances used to transport materials and product are suitable, clean and maintained, with temperature and load controls that protect product safety and integrity throughout distribution.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "CXC1.Transportation"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 403020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "transport",
+      "cold chain"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03",
+    "parent_id": "CCF-PRP.03",
+    "code": "PRP-03.3",
+    "title": "Waste management",
+    "description": "Waste (including hazardous and sensitive waste) is identified, segregated, contained and removed by approved means so that it does not accumulate or contaminate product or the environment.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "prerequisite",
+    "gfsi_anchor": [
+      "CXC1.Maintenance"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 2,
+    "sort_order": 403030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "waste"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL",
+    "parent_id": null,
+    "code": "ALL",
+    "title": "Allergen Management",
+    "description": "Identification, control, validation and labelling of allergens to protect allergic consumers and prevent undeclared allergens.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 50,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01",
+    "parent_id": "CCF-ALL",
+    "code": "ALL-01",
+    "title": "Allergen Risk Assessment & Program",
+    "description": "Control group: Allergen Risk Assessment & Program.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 5010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.01",
+    "parent_id": "CCF-ALL.01",
+    "code": "ALL-01.1",
+    "title": "Allergen identification / inventory",
+    "description": "The site identifies and maintains a current list of all allergens present — covering allergens in raw materials, processing aids, rework and finished products, and those handled anywhere on site (including staff-introduced foods where relevant). The list reflects the allergens regulated in the markets supplied and is reviewed when materials, recipes or suppliers change.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen"
+    ],
+    "codex_anchor": [
+      "CXC1.Allergen"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 501010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "inventory"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.02",
+    "parent_id": "CCF-ALL.01",
+    "code": "ALL-01.2",
+    "title": "Cross-contact risk assessment",
+    "description": "A documented risk assessment evaluates the likelihood of unintended allergen cross-contact at each stage — receipt, storage, processing, shared equipment and lines, rework, personnel movement and airborne transfer — and determines the controls required. It is reviewed when the process, products or layout change.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 501020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "cross-contact",
+      "risk assessment"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02",
+    "parent_id": "CCF-ALL",
+    "code": "ALL-02",
+    "title": "Allergen Controls & Segregation",
+    "description": "Control group: Allergen Controls & Segregation.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 5020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01",
+    "parent_id": "CCF-ALL.02",
+    "code": "ALL-02.1",
+    "title": "Segregation, scheduling & dedicated equipment",
+    "description": "Controls are implemented to prevent allergen cross-contact — for example physical or temporal segregation of allergen-containing materials and products, production scheduling/sequencing, dedicated or controlled equipment and utensils, and controlled flow of people and air — matched to the risks identified in the assessment.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 502010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "segregation",
+      "scheduling"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.02",
+    "parent_id": "CCF-ALL.02",
+    "code": "ALL-02.2",
+    "title": "Rework & carry-over control",
+    "description": "Rework containing allergens is identified, segregated and used only in like-for-like products (or otherwise controlled) so allergens are not unintentionally carried over into products that should not contain them, and rework is fully traceable.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 502020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "rework"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03",
+    "parent_id": "CCF-ALL",
+    "code": "ALL-03",
+    "title": "Allergen Validation & Verification",
+    "description": "Control group: Allergen Validation & Verification.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 5030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01",
+    "parent_id": "CCF-ALL.03",
+    "code": "ALL-03.1",
+    "title": "Allergen cleaning validation",
+    "description": "Cleaning procedures relied upon to manage allergen cross-contact are validated as effective at reducing allergen residues to a safe/agreed level (e.g. using allergen-specific testing) and are documented. Validation is repeated when products, equipment or cleaning methods change.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen.Validation"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 503010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "cleaning validation",
+      "swab"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.02",
+    "parent_id": "CCF-ALL.03",
+    "code": "ALL-03.2",
+    "title": "Verification (analytical testing)",
+    "description": "Allergen controls are verified on an ongoing basis through routine checks (e.g. visual inspection, changeover checks, ATP or allergen-specific swabbing/testing), with results recorded and acted upon when limits are exceeded.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 503020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "testing",
+      "verification"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04",
+    "parent_id": "CCF-ALL",
+    "code": "ALL-04",
+    "title": "Allergen Labelling & Communication",
+    "description": "Control group: Allergen Labelling & Communication.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 5040,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01",
+    "parent_id": "CCF-ALL.04",
+    "code": "ALL-04.1",
+    "title": "Allergen declaration accuracy",
+    "description": "Allergens present in the finished product are accurately and completely declared on labelling in accordance with the legislation of each destination market, and label information is verified against the product recipe/specification so declarations are correct.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [],
+    "codex_anchor": [
+      "CXC1.ProductInfo"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 504010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "labelling",
+      "declaration"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.02",
+    "parent_id": "CCF-ALL.04",
+    "code": "ALL-04.2",
+    "title": "Precautionary allergen labelling (PAL/VITAL)",
+    "description": "Where a validated cross-contact risk remains, precautionary allergen labelling is applied using a structured, risk-based method (e.g. VITAL) rather than as a default disclaimer, so advisory statements are meaningful and consistently applied.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "allergen",
+    "gfsi_anchor": [
+      "GFSI.Allergen"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 504020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "allergen",
+      "PAL",
+      "VITAL"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM",
+    "parent_id": null,
+    "code": "FM",
+    "title": "Foreign Matter & Contamination Control",
+    "description": "Prevention, detection and control of physical, chemical, microbiological and radiological contamination of product.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 60,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01",
+    "parent_id": "CCF-FM",
+    "code": "FM-01",
+    "title": "Physical Contamination Control",
+    "description": "Control group: Physical Contamination Control.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 6010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.01",
+    "parent_id": "CCF-FM.01",
+    "code": "FM-01.1",
+    "title": "Foreign body prevention & detection",
+    "description": "Physical contamination is prevented by design and good practice and, where prevention is not sufficient, detected and removed using appropriate measures (e.g. filters, sieves, magnets, metal detection, x-ray) that are specified, monitored, and have defined reject/fail-safe and corrective procedures.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 601010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "foreign body",
+      "metal detection"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02",
+    "parent_id": "CCF-FM.01",
+    "code": "FM-01.2",
+    "title": "Glass, brittle plastic & sharps control",
+    "description": "Glass, brittle plastics, ceramics and other breakable items, and sharps (e.g. blades, needles) in production and storage areas are listed, controlled and inspected, with documented procedures for handling breakages and accounting for blades.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 601020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "glass",
+      "brittle plastic",
+      "sharps"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02",
+    "parent_id": "CCF-FM",
+    "code": "FM-02",
+    "title": "Chemical, Micro & Environmental",
+    "description": "Control group: Chemical, Micro & Environmental.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 6020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.01",
+    "parent_id": "CCF-FM.02",
+    "code": "FM-02.1",
+    "title": "Chemical control",
+    "description": "Non-food chemicals (cleaning agents, lubricants, pest-control products, laboratory and maintenance chemicals) are approved, food-grade where they may contact product, stored securely and segregated, used by trained staff, and controlled to prevent chemical contamination.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 602010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "chemical control",
+      "lubricants"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02",
+    "parent_id": "CCF-FM.02",
+    "code": "FM-02.2",
+    "title": "Microbiological & environmental monitoring",
+    "description": "A risk-based environmental monitoring programme and product microbiological testing verify the effectiveness of hygiene and process controls for relevant pathogens and indicators, with defined sampling, limits, trending and corrective action on adverse results.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "contamination",
+    "gfsi_anchor": [
+      "GFSI.EnvMonitoring"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 602020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "micro",
+      "environmental monitoring"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN",
+    "parent_id": null,
+    "code": "SAN",
+    "title": "Cleaning, Sanitation & Hygiene",
+    "description": "Cleaning, sanitation and hygienic operating conditions across environment, equipment and food-contact surfaces.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "sanitation",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 70,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01",
+    "parent_id": "CCF-SAN",
+    "code": "SAN-01",
+    "title": "Cleaning & Sanitation",
+    "description": "Control group: Cleaning & Sanitation.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "sanitation",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 7010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01",
+    "parent_id": "CCF-SAN.01",
+    "code": "SAN-01.1",
+    "title": "Cleaning procedures & schedules",
+    "description": "Documented cleaning and sanitation procedures and schedules define what is cleaned, by whom, how (method, chemicals, concentrations, contact time) and how often, for the environment, equipment and food-contact surfaces, and are resourced and implemented.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "sanitation",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [
+      "CXC1.Maintenance"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 701010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "cleaning",
+      "sanitation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02",
+    "parent_id": "CCF-SAN.01",
+    "code": "SAN-01.2",
+    "title": "Cleaning verification & CIP validation",
+    "description": "Cleaning effectiveness is verified by appropriate means (visual, microbiological, ATP, chemical residue) against defined acceptance criteria; clean-in-place (CIP) systems are validated and routinely monitored (e.g. flow, temperature, concentration, time).",
+    "depth": 2,
+    "class": "CORE",
+    "category": "sanitation",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 701020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "cleaning verification",
+      "CIP"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02",
+    "parent_id": "CCF-SAN",
+    "code": "SAN-02",
+    "title": "Hygiene & Housekeeping",
+    "description": "Control group: Hygiene & Housekeeping.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "sanitation",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 7020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01",
+    "parent_id": "CCF-SAN.02",
+    "code": "SAN-02.1",
+    "title": "Hygienic operations & housekeeping",
+    "description": "Hygienic conditions are maintained during operations through clean-as-you-go and housekeeping practices, prompt removal of spillages and waste, and control of standing water and product build-up.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "sanitation",
+    "gfsi_anchor": [
+      "CXC1.Maintenance"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 702010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "housekeeping",
+      "hygiene"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST",
+    "parent_id": null,
+    "code": "PEST",
+    "title": "Pest Management",
+    "description": "Prevention, monitoring and control of pests across the site.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "pest",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 80,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01",
+    "parent_id": "CCF-PEST",
+    "code": "PEST-01",
+    "title": "Pest Prevention & Control",
+    "description": "Control group: Pest Prevention & Control.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "pest",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 8010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01",
+    "parent_id": "CCF-PEST.01",
+    "code": "PEST-01.1",
+    "title": "Pest control program & contractor management",
+    "description": "An effective pest prevention and management programme covers the whole site, managed by competent personnel or an approved contractor, with a current site plan, appropriate approved control measures, monitoring/bait stations, and proofing that denies pests entry, harbourage and food.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "pest",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [
+      "CXC1.Maintenance"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 801010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "pest control"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02",
+    "parent_id": "CCF-PEST.01",
+    "code": "PEST-01.2",
+    "title": "Monitoring, trending & corrective action",
+    "description": "Pest activity is monitored at defined frequencies, recorded, trended and analysed, with timely corrective and preventive action taken and the effectiveness of the programme reviewed.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "pest",
+    "gfsi_anchor": [
+      "CXC1.Maintenance"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 801020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "pest monitoring"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER",
+    "parent_id": null,
+    "code": "PER",
+    "title": "Personnel: Hygiene, Health, Training & Competency",
+    "description": "Personnel hygiene, health, training and competency, and control of visitors and contractors.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 90,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01",
+    "parent_id": "CCF-PER",
+    "code": "PER-01",
+    "title": "Personal Hygiene & Health",
+    "description": "Control group: Personal Hygiene & Health.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 9010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01",
+    "parent_id": "CCF-PER.01",
+    "code": "PER-01.1",
+    "title": "Personal hygiene & protective clothing",
+    "description": "Documented personal hygiene requirements (handwashing, jewellery, fingernails, personal effects, eating/drinking/smoking restrictions) and suitable, clean protective clothing appropriate to the risk zone are defined, communicated and enforced for all personnel and visitors.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [
+      "CXC1.PersonalHygiene"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 901010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "personal hygiene",
+      "ppe"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02",
+    "parent_id": "CCF-PER.01",
+    "code": "PER-01.2",
+    "title": "Health screening & illness reporting",
+    "description": "Employees are screened for relevant health conditions on engagement and report illnesses and conditions that could contaminate food; exclusion, return-to-work, and visitor/contractor health controls are defined and applied.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [
+      "CXC1.PersonalHygiene"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 901020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "health",
+      "illness"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02",
+    "parent_id": "CCF-PER",
+    "code": "PER-02",
+    "title": "Training & Competency",
+    "description": "Control group: Training & Competency.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 9020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.01",
+    "parent_id": "CCF-PER.02",
+    "code": "PER-02.1",
+    "title": "Training program & competency",
+    "description": "A training programme ensures all personnel performing work affecting food safety, legality and quality are competent through induction and role-specific training; needs are identified, training is delivered and recorded, and competence is assessed and refreshed.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [
+      "GFSI.Training"
+    ],
+    "codex_anchor": [
+      "CXC1.Training"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 902010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "training",
+      "competency"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02",
+    "parent_id": "CCF-PER.02",
+    "code": "PER-02.2",
+    "title": "Visitor & contractor control",
+    "description": "Visitors and contractors are made aware of, and comply with, hygiene, allergen, food-defence and safety rules appropriate to the areas they enter, and are supervised or otherwise controlled as required.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "personnel",
+    "gfsi_anchor": [
+      "CXC1.PersonalHygiene"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 2,
+    "sort_order": 902020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "visitors",
+      "contractors"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP",
+    "parent_id": null,
+    "code": "OP",
+    "title": "Process & Operational Control",
+    "description": "Day-to-day control of operations, calibration, and handling and release of conforming and nonconforming product.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 100,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01",
+    "parent_id": "CCF-OP",
+    "code": "OP-01",
+    "title": "Process Control",
+    "description": "Control group: Process Control.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 10010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01",
+    "parent_id": "CCF-OP.01",
+    "code": "OP-01.1",
+    "title": "Control of operations & process parameters",
+    "description": "Process and operational parameters that affect product safety, legality and quality (e.g. time, temperature, pressure, pH, weight, fill) are specified, controlled, monitored and recorded, with action taken when parameters fall outside specification.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [
+      "CXC1.Operation"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1001010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "process control"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02",
+    "parent_id": "CCF-OP.01",
+    "code": "OP-01.2",
+    "title": "Calibration of measuring equipment",
+    "description": "Measuring and monitoring equipment used to control or verify food safety and legality is identified, calibrated or verified against traceable standards at defined intervals, protected from unauthorised adjustment, and the impact of out-of-calibration equipment on product is assessed.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1001020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "calibration"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02",
+    "parent_id": "CCF-OP",
+    "code": "OP-02",
+    "title": "Product Release & Nonconforming Product",
+    "description": "Control group: Product Release & Nonconforming Product.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 10020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01",
+    "parent_id": "CCF-OP.02",
+    "code": "OP-02.1",
+    "title": "Control of nonconforming product",
+    "description": "Product that does not conform to specification or food-safety requirements is identified, segregated or quarantined, evaluated, and dispositioned (e.g. accept, rework, reject, downgrade) by authorised personnel, with records maintained.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1002010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "nonconforming product"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02",
+    "parent_id": "CCF-OP.02",
+    "code": "OP-02.2",
+    "title": "Product release",
+    "description": "Finished product is released to the customer only after all specified inspections, tests and checks have been completed satisfactorily and the required approvals obtained (positive release where applicable).",
+    "depth": 2,
+    "class": "CORE",
+    "category": "operations",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1002020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "product release"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE",
+    "parent_id": null,
+    "code": "TRACE",
+    "title": "Traceability, Recall, Withdrawal & Incident",
+    "description": "Traceability, product identification, recall/withdrawal, incident and crisis management, and complaints.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 110,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01",
+    "parent_id": "CCF-TRACE",
+    "code": "TRACE-01",
+    "title": "Traceability & Identification",
+    "description": "Control group: Traceability & Identification.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 11010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01",
+    "parent_id": "CCF-TRACE.01",
+    "code": "TRACE-01.1",
+    "title": "Traceability (one-up/one-down)",
+    "description": "The organisation can trace all raw materials and packaging from supplier through every processing stage (including rework) to finished product and onward to the immediate customer, within an agreed timeframe, and tests the system for completeness and timeliness.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [
+      "GFSI.Traceability"
+    ],
+    "codex_anchor": [
+      "CXC1.ProductInfo"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 1101010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "traceability"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02",
+    "parent_id": "CCF-TRACE.01",
+    "code": "TRACE-01.2",
+    "title": "Product identification & status",
+    "description": "Materials, work-in-progress and finished product are uniquely and positively identified throughout the operation, and their inspection/test status (e.g. quarantined, released) is clear at all times.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [
+      "GFSI.Traceability"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1101020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "identification"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02",
+    "parent_id": "CCF-TRACE",
+    "code": "TRACE-02",
+    "title": "Incident, Withdrawal & Recall",
+    "description": "Control group: Incident, Withdrawal & Recall.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 11020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01",
+    "parent_id": "CCF-TRACE.02",
+    "code": "TRACE-02.1",
+    "title": "Recall & withdrawal procedure & testing",
+    "description": "Documented procedures enable timely withdrawal and recall of unsafe or non-compliant product, defining responsibilities, decision-making, notification of authorities and customers, and product recovery/disposal; the procedure is tested at least annually.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [
+      "GFSI.Traceability"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 5,
+    "sort_order": 1102010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "recall",
+      "withdrawal"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02",
+    "parent_id": "CCF-TRACE.02",
+    "code": "TRACE-02.2",
+    "title": "Crisis & incident management",
+    "description": "A crisis/incident management plan addresses serious events that could affect product safety, legality or business continuity (e.g. contamination, utility failure, natural events), with defined roles, contacts and communication.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [
+      "GFSI.Traceability"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1102020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "crisis",
+      "incident"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.03",
+    "parent_id": "CCF-TRACE.02",
+    "code": "TRACE-02.3",
+    "title": "Complaint management",
+    "description": "Customer and consumer complaints are recorded, investigated to root cause by competent personnel, acted upon, and trended to drive improvement and prevent recurrence.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "traceability",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1102030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "complaints"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP",
+    "parent_id": null,
+    "code": "SUP",
+    "title": "Supplier & Raw Material Control",
+    "description": "Approval and monitoring of suppliers, materials, outsourced processing and services across the supply chain.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 120,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01",
+    "parent_id": "CCF-SUP",
+    "code": "SUP-01",
+    "title": "Supplier Management",
+    "description": "Control group: Supplier Management.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 12010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01",
+    "parent_id": "CCF-SUP.01",
+    "code": "SUP-01.1",
+    "title": "Raw material & supplier approval",
+    "description": "Suppliers of raw materials, packaging and outsourced services are approved before use on a risk basis (e.g. certification, questionnaire, audit, performance history), with approval criteria and records maintained.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [
+      "GFSI.SupplyChain"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1201010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "supplier approval"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02",
+    "parent_id": "CCF-SUP.01",
+    "code": "SUP-01.2",
+    "title": "Ongoing supplier performance monitoring",
+    "description": "Approved suppliers are monitored against defined performance criteria and re-evaluated at a frequency based on risk; underperformance triggers action up to removal from the approved list.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [
+      "GFSI.SupplyChain"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1201020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "supplier monitoring"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02",
+    "parent_id": "CCF-SUP",
+    "code": "SUP-02",
+    "title": "Incoming Materials, Outsourcing & Services",
+    "description": "Control group: Incoming Materials, Outsourcing & Services.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 12020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01",
+    "parent_id": "CCF-SUP.02",
+    "code": "SUP-02.1",
+    "title": "Incoming material acceptance & verification",
+    "description": "Incoming materials are verified against agreed specifications and acceptance criteria on receipt (e.g. documentation, certificates of analysis, temperature, integrity, inspection/testing), and non-conforming receipts are controlled.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [
+      "GFSI.SupplyChain"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1202010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "incoming inspection"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02",
+    "parent_id": "CCF-SUP.02",
+    "code": "SUP-02.2",
+    "title": "Outsourced processing & co-manufacturing",
+    "description": "Any part of production or product handling outsourced to a third party is identified, controlled, and subject to the same food-safety requirements and approval/monitoring as in-house operations, with agreed specifications and responsibilities.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [
+      "GFSI.SupplyChain"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1202020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "outsourcing",
+      "co-man"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03",
+    "parent_id": "CCF-SUP.02",
+    "code": "SUP-02.3",
+    "title": "Management of services & purchased utilities",
+    "description": "Purchased services affecting product safety and legality (e.g. pest control, laundry, calibration, waste, transport, utilities) are specified, provided by approved providers, and monitored.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "supply-chain",
+    "gfsi_anchor": [
+      "GFSI.SupplyChain"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1202030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "services"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF",
+    "parent_id": null,
+    "code": "DEF",
+    "title": "Food Defense & Food Fraud (TACCP / VACCP)",
+    "description": "Protection against intentional (food defence/TACCP) and economically motivated (food fraud/VACCP) adulteration.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 130,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01",
+    "parent_id": "CCF-DEF",
+    "code": "DEF-01",
+    "title": "Food Defense (TACCP)",
+    "description": "Control group: Food Defense (TACCP).",
+    "depth": 1,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 13010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01",
+    "parent_id": "CCF-DEF.01",
+    "code": "DEF-01.1",
+    "title": "Threat assessment & vulnerable points",
+    "description": "A documented threat assessment (TACCP/food defence) identifies points in the operation and supply chain vulnerable to deliberate contamination or adulteration and determines proportionate mitigation.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [
+      "GFSI.FoodDefense"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1301010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "food defense",
+      "TACCP"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.02",
+    "parent_id": "CCF-DEF.01",
+    "code": "DEF-01.2",
+    "title": "Site security & access control",
+    "description": "Physical, personnel and procedural security controls (e.g. access control, restricted areas, visitor/contractor management, tamper protection) mitigate identified food-defence threats and are maintained.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [
+      "GFSI.FoodDefense"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1301020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "security",
+      "access control"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02",
+    "parent_id": "CCF-DEF",
+    "code": "DEF-02",
+    "title": "Food Fraud (VACCP)",
+    "description": "Control group: Food Fraud (VACCP).",
+    "depth": 1,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 13020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.01",
+    "parent_id": "CCF-DEF.02",
+    "code": "DEF-02.1",
+    "title": "Fraud vulnerability assessment",
+    "description": "A documented vulnerability assessment (VACCP/food fraud) evaluates raw materials and products for susceptibility to economically motivated adulteration, substitution, dilution, mislabelling or counterfeiting, considering supply-chain factors and history.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [
+      "GFSI.FoodFraud"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1302010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "food fraud",
+      "VACCP"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.02",
+    "parent_id": "CCF-DEF.02",
+    "code": "DEF-02.2",
+    "title": "Authenticity controls & mitigation",
+    "description": "A mitigation plan addresses prioritised fraud vulnerabilities through controls such as approved sourcing, specification, supply-chain assurance and authenticity testing, and is reviewed as risks change.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "defense-fraud",
+    "gfsi_anchor": [
+      "GFSI.FoodFraud"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1302020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "authenticity",
+      "mitigation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD",
+    "parent_id": null,
+    "code": "PROD",
+    "title": "Product Specification, Development, Labelling & Claims",
+    "description": "Specifications, product development, shelf life, labelling, claims and packaging control.",
+    "depth": 0,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 140,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01",
+    "parent_id": "CCF-PROD",
+    "code": "PROD-01",
+    "title": "Specifications",
+    "description": "Control group: Specifications.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 14010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.01",
+    "parent_id": "CCF-PROD.01",
+    "code": "PROD-01.1",
+    "title": "Raw material & finished product specifications",
+    "description": "Current, approved specifications exist for all raw materials, packaging, processing aids and finished products, covering safety, legality and quality requirements, agreed with relevant parties, and version-controlled and reviewed.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [
+      "GFSI.SupplyChain"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1401010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "specifications"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02",
+    "parent_id": "CCF-PROD.01",
+    "code": "PROD-01.2",
+    "title": "Customer/retailer specification approval",
+    "description": "Customer- and retailer-required product specifications are formally agreed, approved and signed off by both parties before supply, and changes are managed through an agreed approval process.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1401020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "spec approval"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02",
+    "parent_id": "CCF-PROD",
+    "code": "PROD-02",
+    "title": "Product Development",
+    "description": "Control group: Product Development.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 14020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.01",
+    "parent_id": "CCF-PROD.02",
+    "code": "PROD-02.1",
+    "title": "Product design, development & reformulation",
+    "description": "New products, reformulations and process changes follow a documented development process that assesses food-safety, allergen, legality and shelf-life implications and obtains approval before launch.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1402010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "product development"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.02",
+    "parent_id": "CCF-PROD.02",
+    "code": "PROD-02.2",
+    "title": "Shelf-life validation",
+    "description": "Product shelf life and any date marking are established and validated by appropriate studies (microbiological, sensory, chemical, physical) under realistic conditions, substantiating the stated durability and storage instructions.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [
+      "GFSI.FSMS"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1402020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "shelf life"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03",
+    "parent_id": "CCF-PROD",
+    "code": "PROD-03",
+    "title": "Labelling, Artwork & Claims",
+    "description": "Control group: Labelling, Artwork & Claims.",
+    "depth": 1,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": null,
+    "sort_order": 14030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.01",
+    "parent_id": "CCF-PROD.03",
+    "code": "PROD-03.1",
+    "title": "Label & artwork control",
+    "description": "Label and packaging artwork is developed, checked and approved against the product specification and legal requirements, version-controlled, and verified at changeover so the correct artwork is applied to the correct product.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1403010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "labelling",
+      "artwork"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.02",
+    "parent_id": "CCF-PROD.03",
+    "code": "PROD-03.2",
+    "title": "Legal labelling compliance",
+    "description": "Product labelling meets all mandatory legal requirements of each destination market (e.g. ingredient list, allergens, nutrition, weight, country of origin, storage/use, business details), verified against current legislation.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [
+      "CXC1.ProductInfo"
+    ],
+    "is_extension": false,
+    "default_severity_weight": 4,
+    "sort_order": 1403020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "labelling",
+      "legal"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03",
+    "parent_id": "CCF-PROD.03",
+    "code": "PROD-03.3",
+    "title": "Claims substantiation",
+    "description": "Voluntary claims (e.g. nutrition, health, origin, ethical, free-from) are substantiated with evidence and controlled so products consistently meet the basis of the claim.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "product",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1403030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "claims"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.04",
+    "parent_id": "CCF-PROD.03",
+    "code": "PROD-03.4",
+    "title": "Packaging suitability & food-contact compliance",
+    "description": "Packaging is suitable for the product and intended use, food-contact compliant (migration/legal requirements), protective of the product, and covered by appropriate supplier assurance/declarations of compliance.",
+    "depth": 2,
+    "class": "CORE",
+    "category": "product",
+    "gfsi_anchor": [
+      "GFSI.GMP"
+    ],
+    "codex_anchor": [],
+    "is_extension": false,
+    "default_severity_weight": 3,
+    "sort_order": 1403040,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "packaging",
+      "food contact"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS",
+    "parent_id": null,
+    "code": "QMS",
+    "title": "Quality Management (non-safety)",
+    "description": "Quality-management requirements beyond food safety (ISO 9001): organisational context, customer focus and continual improvement.",
+    "depth": 0,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 150,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01",
+    "parent_id": "CCF-QMS",
+    "code": "QMS-01",
+    "title": "Organizational Context",
+    "description": "Control group: Organizational Context.",
+    "depth": 1,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 15010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01",
+    "parent_id": "CCF-QMS.01",
+    "code": "QMS-01.1",
+    "title": "Context of the organization & interested parties",
+    "description": "The organisation determines the internal and external issues, and the needs and expectations of interested parties, relevant to its quality management system, and uses them to shape the QMS.",
+    "depth": 2,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1501010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "context",
+      "interested parties"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.02",
+    "parent_id": "CCF-QMS.01",
+    "code": "QMS-01.2",
+    "title": "QMS scope & process approach",
+    "description": "The scope of the quality management system is defined, and the QMS is established as a set of interacting processes with determined inputs, outputs, sequence, criteria, resources and responsibilities, managed for effectiveness.",
+    "depth": 2,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1501020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "qms scope",
+      "process approach"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02",
+    "parent_id": "CCF-QMS",
+    "code": "QMS-02",
+    "title": "Quality Planning & Leadership",
+    "description": "Control group: Quality Planning & Leadership.",
+    "depth": 1,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 15020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.01",
+    "parent_id": "CCF-QMS.02",
+    "code": "QMS-02.1",
+    "title": "Quality policy & objectives",
+    "description": "A quality policy appropriate to the organisation is established and communicated, and measurable quality objectives are set at relevant functions and levels with plans to achieve them.",
+    "depth": 2,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1502010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "quality policy",
+      "objectives"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.02",
+    "parent_id": "CCF-QMS.02",
+    "code": "QMS-02.2",
+    "title": "Risk-based thinking (quality)",
+    "description": "Risks and opportunities that can affect conformity of products/services and the ability to enhance customer satisfaction are determined and addressed through planned actions integrated into the QMS, and their effectiveness is evaluated.",
+    "depth": 2,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1502020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "risk-based thinking"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03",
+    "parent_id": "CCF-QMS",
+    "code": "QMS-03",
+    "title": "Customer Focus & Improvement",
+    "description": "Control group: Customer Focus & Improvement.",
+    "depth": 1,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 15030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.01",
+    "parent_id": "CCF-QMS.03",
+    "code": "QMS-03.1",
+    "title": "Customer focus & satisfaction",
+    "description": "Customer and applicable statutory/regulatory requirements are determined and met to enhance customer satisfaction, and customer satisfaction (including perception) is monitored.",
+    "depth": 2,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1503010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "customer focus",
+      "satisfaction"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.02",
+    "parent_id": "CCF-QMS.03",
+    "code": "QMS-03.2",
+    "title": "Continual improvement of the QMS",
+    "description": "The organisation continually improves the suitability, adequacy and effectiveness of the QMS using analysis of data, audit results, objectives and review outputs.",
+    "depth": 2,
+    "class": "QMS",
+    "category": "quality",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1503020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "continual improvement"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG",
+    "parent_id": null,
+    "code": "REG",
+    "title": "Regulatory, Licensing & Statutory Compliance (AU)",
+    "description": "Australian statutory and regulatory obligations: legal register, licensing, approved food safety programs and commodity-specific law.",
+    "depth": 0,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 160,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01",
+    "parent_id": "CCF-REG",
+    "code": "REG-01",
+    "title": "Legal & Regulatory Management",
+    "description": "Control group: Legal & Regulatory Management.",
+    "depth": 1,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 16010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01",
+    "parent_id": "CCF-REG.01",
+    "code": "REG-01.1",
+    "title": "Applicable legal & regulatory register",
+    "description": "Applicable food-safety, labelling and other legal/regulatory requirements (national Food Standards Code, state legislation, market requirements) are identified, recorded in a register kept up to date, and translated into operational requirements.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 4,
+    "sort_order": 1601010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "legal register",
+      "FSANZ"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.02",
+    "parent_id": "CCF-REG.01",
+    "code": "REG-01.2",
+    "title": "Regulatory inspection & authority liaison",
+    "description": "The business cooperates with the relevant competent authority, is prepared for regulatory inspection/audit, and manages directives, notices and corrective actions arising from regulatory oversight.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1601020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "inspection",
+      "regulator"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02",
+    "parent_id": "CCF-REG",
+    "code": "REG-02",
+    "title": "Licensing & Statutory Schemes",
+    "description": "Control group: Licensing & Statutory Schemes.",
+    "depth": 1,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 16020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01",
+    "parent_id": "CCF-REG.02",
+    "code": "REG-02.1",
+    "title": "Food business licensing / accreditation",
+    "description": "All licences, accreditations, registrations and approvals required to operate lawfully (e.g. state dairy/meat licensing) are held, current and maintained, with their conditions met.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 4,
+    "sort_order": 1602010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "licensing",
+      "accreditation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.02",
+    "parent_id": "CCF-REG.02",
+    "code": "REG-02.2",
+    "title": "Statutory food safety program approval & audit",
+    "description": "A documented food safety program/arrangement meeting the applicable statutory scheme is established, approved by the regulator where required, implemented, and subject to the scheme's audit/verification regime.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 4,
+    "sort_order": 1602020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "food safety program",
+      "audit"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.03",
+    "parent_id": "CCF-REG.02",
+    "code": "REG-02.3",
+    "title": "Mandatory notification & reporting",
+    "description": "Mandatory notifications and reports to authorities (e.g. notifiable conditions, recalls, serious incidents) are made within required timeframes and records retained.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1602030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "notification",
+      "reporting"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03",
+    "parent_id": "CCF-REG",
+    "code": "REG-03",
+    "title": "Commodity-Specific Statutory Controls",
+    "description": "Control group: Commodity-Specific Statutory Controls.",
+    "depth": 1,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 16030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.01",
+    "parent_id": "CCF-REG.03",
+    "code": "REG-03.1",
+    "title": "Dairy statutory controls",
+    "description": "Dairy-specific statutory controls are met, including required heat-treatment (pasteurisation/thermisation) parameters and verification, controls on raw-milk products where permitted, and animal-health/residue requirements applicable to dairy production and processing.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 4,
+    "sort_order": 1603010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "dairy",
+      "pasteurisation"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.02",
+    "parent_id": "CCF-REG.03",
+    "code": "REG-03.2",
+    "title": "Meat statutory controls",
+    "description": "Meat-specific statutory controls are met, including ante-mortem and post-mortem inspection and disposition, hygienic dressing and processing, and compliance with the applicable meat hygiene standard (e.g. AS 4696) for the relevant species and operations.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 4,
+    "sort_order": 1603020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "meat",
+      "inspection",
+      "AS4696"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03",
+    "parent_id": "CCF-REG.03",
+    "code": "REG-03.3",
+    "title": "Residue & chemical monitoring (NRS)",
+    "description": "Chemical and veterinary-medicine residue risks are managed and, where applicable, the operation participates in residue monitoring (e.g. National Residue Survey) and acts on detections.",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1603030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "residues",
+      "NRS"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.04",
+    "parent_id": "CCF-REG.03",
+    "code": "REG-03.4",
+    "title": "Export controls & certification",
+    "description": "Establishments producing for export meet the applicable export control requirements and conditions (e.g. registration, importing-country requirements, official certification) administered by the export competent authority (DAFF).",
+    "depth": 2,
+    "class": "REG",
+    "category": "regulatory",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1603040,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "export",
+      "DAFF"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST",
+    "parent_id": null,
+    "code": "CUST",
+    "title": "Retailer / Customer-Specific Overlay",
+    "description": "Retailer/QSR customer-specific requirements, ethical sourcing, and sensory/quality attributes beyond the base scheme.",
+    "depth": 0,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 170,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01",
+    "parent_id": "CCF-CUST",
+    "code": "CUST-01",
+    "title": "Customer-Specific Requirements",
+    "description": "Control group: Customer-Specific Requirements.",
+    "depth": 1,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 17010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.01",
+    "parent_id": "CCF-CUST.01",
+    "code": "CUST-01.1",
+    "title": "Retailer/QSR additional requirements & KPIs",
+    "description": "Customer-specific requirements that go beyond the base certification scheme (additional controls, testing, KPIs, reporting, packaging and process requirements) are identified, implemented, monitored and met.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1701010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "retailer",
+      "KPIs"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.02",
+    "parent_id": "CCF-CUST.01",
+    "code": "CUST-01.2",
+    "title": "Ethical & responsible sourcing",
+    "description": "Ethical and responsible-sourcing requirements (e.g. modern-slavery due diligence, labour standards, responsible/sustainable sourcing of materials) are addressed across the supply chain as required by customers and law.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 3,
+    "sort_order": 1701020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "ethical sourcing",
+      "modern slavery"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02",
+    "parent_id": "CCF-CUST",
+    "code": "CUST-02",
+    "title": "Customer Quality & Sensory",
+    "description": "Control group: Customer Quality & Sensory.",
+    "depth": 1,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 17020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02.01",
+    "parent_id": "CCF-CUST.02",
+    "code": "CUST-02.1",
+    "title": "Sensory / organoleptic evaluation",
+    "description": "A sensory/organoleptic evaluation programme assesses product against defined customer quality standards using a specified methodology and trained assessors, with results recorded and acted upon.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1702010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "sensory",
+      "organoleptic"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02.02",
+    "parent_id": "CCF-CUST.02",
+    "code": "CUST-02.2",
+    "title": "Critical-to-quality attributes & defect standards",
+    "description": "Critical-to-quality attributes, grading and defect standards are defined for each product and verified during production and at release, with action taken on out-of-standard product.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "customer",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1702020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "CTQ",
+      "defects"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV",
+    "parent_id": null,
+    "code": "ENV",
+    "title": "Environmental & Sustainability",
+    "description": "Environmental, sustainability, food-loss/waste and animal-welfare requirements.",
+    "depth": 0,
+    "class": "OVERLAY",
+    "category": "environment",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 180,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01",
+    "parent_id": "CCF-ENV",
+    "code": "ENV-01",
+    "title": "Environmental Sustainability",
+    "description": "Control group: Environmental Sustainability.",
+    "depth": 1,
+    "class": "OVERLAY",
+    "category": "environment",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": null,
+    "sort_order": 18010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.01",
+    "parent_id": "CCF-ENV.01",
+    "code": "ENV-01.1",
+    "title": "Environmental management & resource use",
+    "description": "The organisation identifies and manages its significant environmental impacts and resource use (e.g. energy, water, emissions, packaging), with objectives and controls appropriate to its operations and obligations.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "environment",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 1,
+    "sort_order": 1801010,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "environment",
+      "sustainability"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.02",
+    "parent_id": "CCF-ENV.01",
+    "code": "ENV-01.2",
+    "title": "Food loss & waste reduction",
+    "description": "Food loss and waste are measured and reduced through defined targets and actions, and surplus is managed responsibly (e.g. redistribution, by-product use) where practicable.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "environment",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 1,
+    "sort_order": 1801020,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "food waste"
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.03",
+    "parent_id": "CCF-ENV.01",
+    "code": "ENV-01.3",
+    "title": "Animal welfare (where applicable)",
+    "description": "Where the operation involves live animals (meat/dairy), animal-welfare requirements applicable to the species and operations are met across handling, housing, transport and slaughter as relevant.",
+    "depth": 2,
+    "class": "OVERLAY",
+    "category": "environment",
+    "gfsi_anchor": [],
+    "codex_anchor": [],
+    "is_extension": true,
+    "default_severity_weight": 2,
+    "sort_order": 1801030,
+    "status": "active",
+    "merged_into": null,
+    "keywords": [
+      "animal welfare"
+    ],
+    "notes": null
+  }
+]

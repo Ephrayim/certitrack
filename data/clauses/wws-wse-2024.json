@@ -1,0 +1,154 @@
+[
+  {
+    "id": "wws-wse-2024::ALLERGEN",
+    "version_id": "wws-wse-2024",
+    "parent_id": null,
+    "clause_ref": "ALLERGEN",
+    "title": "Allergen management (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Woolworths Supplier Excellence is expected to require allergen management on top of a GFSI baseline (identification, controls, validated cleaning, labelling) plus Woolworths-specific requirements. Exact clause numbers/text unknown until the standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "allergen",
+      "placeholder",
+      "retailer overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "ai-inference",
+      "reference": "Inferred from public description of WSE as a GFSI + Woolworths overlay; proprietary document not yet supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "wws-wse-2024::SANITATION",
+    "version_id": "wws-wse-2024",
+    "parent_id": null,
+    "clause_ref": "SANITATION",
+    "title": "Cleaning & sanitation (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Woolworths WSE requires this via its mandatory GFSI baseline plus any Woolworths WSE-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "cleaning",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from Woolworths WSE (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": "https://www.wsupplierexcellence.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "wws-wse-2024::PEST",
+    "version_id": "wws-wse-2024",
+    "parent_id": null,
+    "clause_ref": "PEST",
+    "title": "Pest management (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Woolworths WSE requires this via its mandatory GFSI baseline plus any Woolworths WSE-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "pest",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from Woolworths WSE (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": "https://www.wsupplierexcellence.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "wws-wse-2024::PRP",
+    "version_id": "wws-wse-2024",
+    "parent_id": null,
+    "clause_ref": "PRP",
+    "title": "Premises, equipment & storage (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Woolworths WSE requires this via its mandatory GFSI baseline plus any Woolworths WSE-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "GMP",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from Woolworths WSE (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": "https://www.wsupplierexcellence.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "wws-wse-2024::cust",
+    "version_id": "wws-wse-2024",
+    "parent_id": null,
+    "clause_ref": "WSE overlay",
+    "title": "Retailer additional requirements & ethical sourcing",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Woolworths WSE adds retailer-specific requirements (additional controls/KPIs) and ethical/responsible-sourcing obligations on top of the GFSI baseline.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "cust"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Woolworths WSE WSE overlay; placeholder until supplied",
+      "url": "https://www.wsupplierexcellence.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "wws-wse-2024::env",
+    "version_id": "wws-wse-2024",
+    "parent_id": null,
+    "clause_ref": "Sustainability overlay",
+    "title": "Environmental & sustainability (overlay)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Woolworths WSE may include sustainability/responsible-sourcing and food-waste expectations on top of the GFSI baseline.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "env"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Woolworths WSE Sustainability overlay; placeholder until supplied",
+      "url": "https://www.wsupplierexcellence.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

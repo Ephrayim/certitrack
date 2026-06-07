@@ -1,0 +1,418 @@
+[
+  {
+    "id": "CCF-ALL.01.01~coles-cfmsr-v3::ALLERGEN",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "coles-cfmsr-v3::ALLERGEN",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: CFMSR v3 atop mandatory GFSI baseline expected to require allergen identification. Unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from CFMSR public description",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": "Fill when Coles CFMSR v3 supplied."
+  },
+  {
+    "id": "CCF-ALL.02.01~coles-cfmsr-v3::ALLERGEN",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "coles-cfmsr-v3::ALLERGEN",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: allergen cross-contact controls expected.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~coles-cfmsr-v3::ALLERGEN",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "coles-cfmsr-v3::ALLERGEN",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: allergen labelling + Coles spec approval expected.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~coles-cfmsr-v3::SANITATION",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "coles-cfmsr-v3::SANITATION",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Coles CFMSR",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~coles-cfmsr-v3::SANITATION",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "coles-cfmsr-v3::SANITATION",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Coles CFMSR",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~coles-cfmsr-v3::PEST",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "coles-cfmsr-v3::PEST",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Coles CFMSR",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~coles-cfmsr-v3::PRP",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "coles-cfmsr-v3::PRP",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Coles CFMSR",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~coles-cfmsr-v3::PRP",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "coles-cfmsr-v3::PRP",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Coles CFMSR",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~coles-cfmsr-v3::PRP",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "coles-cfmsr-v3::PRP",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Coles CFMSR",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.01~coles-cfmsr-v3::cust",
+    "canonical_id": "CCF-CUST.01.01",
+    "clause_id": "coles-cfmsr-v3::cust",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require retailer/qsr additional requirements & kpis via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Coles CFMSR CFMSR overlay",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.02~coles-cfmsr-v3::cust",
+    "canonical_id": "CCF-CUST.01.02",
+    "clause_id": "coles-cfmsr-v3::cust",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require ethical & responsible sourcing via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Coles CFMSR CFMSR overlay",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02.01~coles-cfmsr-v3::cust",
+    "canonical_id": "CCF-CUST.02.01",
+    "clause_id": "coles-cfmsr-v3::cust",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "related",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require sensory / organoleptic evaluation via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Coles CFMSR CFMSR overlay",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02.02~coles-cfmsr-v3::cust",
+    "canonical_id": "CCF-CUST.02.02",
+    "clause_id": "coles-cfmsr-v3::cust",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "related",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require critical-to-quality attributes & defect standards via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Coles CFMSR CFMSR overlay",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.01~coles-cfmsr-v3::env",
+    "canonical_id": "CCF-ENV.01.01",
+    "clause_id": "coles-cfmsr-v3::env",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "partial",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require environmental management & resource use via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Coles CFMSR Sustainability overlay",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.02~coles-cfmsr-v3::env",
+    "canonical_id": "CCF-ENV.01.02",
+    "clause_id": "coles-cfmsr-v3::env",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "partial",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Coles CFMSR expected to require food loss & waste reduction via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Coles CFMSR Sustainability overlay",
+        "url": "https://colesqualityacademy.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.03~coles-cfmsr-v3::__gap__",
+    "canonical_id": "CCF-ENV.01.03",
+    "clause_id": "coles-cfmsr-v3::__gap__",
+    "version_id": "coles-cfmsr-v3",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "Coles CFMSR does not specifically require animal welfare (where applicable).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "CCF-REG.02.01~nt-food-current::food-act",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "nt-food-current::food-act",
+    "version_id": "nt-food-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "NT (Food Act 2004 / NT Health) requires food business notification/registration under the Food Act (general, not commodity-specific licensing).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "NT (Food Act 2004 / NT Health)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.02~nt-food-current::food-act",
+    "canonical_id": "CCF-REG.01.02",
+    "clause_id": "nt-food-current::food-act",
+    "version_id": "nt-food-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "NT (Food Act 2004 / NT Health) conducts food-safety inspection/enforcement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "NT (Food Act 2004 / NT Health)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~nt-food-current::food-act",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "nt-food-current::food-act",
+    "version_id": "nt-food-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "Business must comply with the Food Act and national Code in NT (Food Act 2004 / NT Health).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "NT (Food Act 2004 / NT Health)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

@@ -1,0 +1,470 @@
+[
+  {
+    "id": "CCF-HACCP.01.01~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.1 food safety program (HACCP-based) covers this element where it applies.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.02~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.1 is the statutory food-safety-program standard.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~fsanz-3.2.1-current::FSP",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Establishes legal food-safety-program obligations.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.01~fsanz-3.2.1-current::__gap__",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "fsanz-3.2.1-current::__gap__",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.1 does not specifically require fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.02~fsanz-3.2.1-current::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.1 3.2.1 addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~fsanz-3.2.1-current::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.1 3.2.1 addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~fsanz-3.2.1-current::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.1 3.2.1 addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~fsanz-3.2.1-current::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.1 3.2.1 addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~fsanz-3.2.1-current::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.1 3.2.1 addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~fsanz-3.2.1-current::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.1 3.2.1 addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.1 3.2.1",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~fsanz-3.2.1-current::__gap__",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "fsanz-3.2.1-current::__gap__",
+    "version_id": "fsanz-3.2.1-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.1 does not specifically require management of change.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

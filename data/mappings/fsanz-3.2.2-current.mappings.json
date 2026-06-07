@@ -1,0 +1,626 @@
+[
+  {
+    "id": "CCF-SAN.01.01~fsanz-3.2.2-current::cl19-20",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "fsanz-3.2.2-current::cl19-20",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.2 legally requires premises/equipment to be kept clean and sanitised where necessary.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 19-20",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02~fsanz-3.2.2-current::cl19-20",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "fsanz-3.2.2-current::cl19-20",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ requires sanitising where necessary but is not prescriptive on cleaning verification/validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 20",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~fsanz-3.2.2-current::cl19-20",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "fsanz-3.2.2-current::cl19-20",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ requires premises and equipment to be kept clean (hygienic operating conditions).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 19",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~fsanz-3.2.2-current::cl24",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "fsanz-3.2.2-current::cl24",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.2 legally requires all practicable measures to prevent pests and harbourage.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 24",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02~fsanz-3.2.2-current::cl24",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "fsanz-3.2.2-current::cl24",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ requires pest prevention/eradication but is not prescriptive on monitoring/trending.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 24",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~fsanz-3.2.2-current::cl6-7",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "fsanz-3.2.2-current::cl6-7",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 60,
+    "rationale": "FSANZ 3.2.2 legally requires temperature control of potentially hazardous food in storage (a key part of storage conditions).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 6-7",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02~fsanz-3.2.2-current::cl6-7",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "fsanz-3.2.2-current::cl6-7",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 60,
+    "rationale": "FSANZ 3.2.2 legally requires temperature control of potentially hazardous food during transport.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 6-7",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.01~fsanz-3.2.2-current::fm",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "fsanz-3.2.2-current::fm",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.2 cl 4-5 addresses foreign body prevention & detection.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 4-5",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02~fsanz-3.2.2-current::__gap__",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "fsanz-3.2.2-current::__gap__",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2 does not specifically require glass, brittle plastic & sharps control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FM.02.01~fsanz-3.2.2-current::fm",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "fsanz-3.2.2-current::fm",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.2 cl 4-5 addresses chemical control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 4-5",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02~fsanz-3.2.2-current::fm",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "fsanz-3.2.2-current::fm",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.2 cl 4-5 addresses microbiological & environmental monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 4-5",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01~fsanz-3.2.2-current::per",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "fsanz-3.2.2-current::per",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.2 cl 14-18 addresses personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 14-18",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02~fsanz-3.2.2-current::per",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "fsanz-3.2.2-current::per",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.2 cl 14-18 addresses health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 14-18",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.01~fsanz-3.2.2-current::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "fsanz-3.2.2-current::per",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 3.2.2 cl 14-18 addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 14-18",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~fsanz-3.2.2-current::__gap__",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "fsanz-3.2.2-current::__gap__",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2 does not specifically require visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-OP.01.01~fsanz-3.2.2-current::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "fsanz-3.2.2-current::op",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "FSANZ 3.2.2 cl 6-7 addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 6-7",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~fsanz-3.2.2-current::__gap__",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "fsanz-3.2.2-current::__gap__",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2 does not specifically require calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-OP.02.01~fsanz-3.2.2-current::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "fsanz-3.2.2-current::op",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "FSANZ 3.2.2 cl 6-7 addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 6-7",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~fsanz-3.2.2-current::__gap__",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "fsanz-3.2.2-current::__gap__",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2 does not specifically require product release.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-TRACE.01.01~fsanz-3.2.2-current::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "fsanz-3.2.2-current::trace",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 55,
+    "rationale": "FSANZ 3.2.2 cl 11/12 addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 11/12",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~fsanz-3.2.2-current::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "fsanz-3.2.2-current::trace",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 55,
+    "rationale": "FSANZ 3.2.2 cl 11/12 addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 11/12",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~fsanz-3.2.2-current::trace",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "fsanz-3.2.2-current::trace",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.2 cl 11/12 addresses recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 11/12",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02~fsanz-3.2.2-current::__gap__",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "fsanz-3.2.2-current::__gap__",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2 does not specifically require crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-TRACE.02.03~fsanz-3.2.2-current::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "fsanz-3.2.2-current::trace",
+    "version_id": "fsanz-3.2.2-current",
+    "match_type": "partial",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 55,
+    "rationale": "FSANZ 3.2.2 cl 11/12 addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2 cl 11/12",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

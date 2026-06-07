@@ -1,0 +1,345 @@
+[
+  {
+    "id": "gfsi-bmr-2024::FSM.AllergenManagement",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "FSM.AllergenManagement",
+    "title": "Allergen management (key element)",
+    "text": null,
+    "requirement_summary": "GFSI BMR 2024 requires a certification programme to mandate allergen identification, risk assessment, controls, systematic validation of allergen controls, and accurate allergen labelling/communication.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "validation",
+      "GFSI"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI Benchmarking Requirements 2024, Part II key elements — allergen management (incl. newly emphasised systematic validation)",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::GMP.SanitationPest",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "GMP.SanitationPest",
+    "title": "Good practices — cleaning & pest control",
+    "text": null,
+    "requirement_summary": "GFSI BMR good-practice key elements require the certification programme to mandate cleaning and sanitation and pest management as prerequisite good practices.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "cleaning",
+      "pest",
+      "GFSI"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR 2024, good-practice key elements",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "GMP.Infrastructure",
+    "title": "Good practices — site, facilities, equipment, storage & transport",
+    "text": null,
+    "requirement_summary": "GFSI BMR good-practice key elements require the certification programme to mandate prerequisite good practices for premises/site, building and layout, utilities, equipment, maintenance, storage and transport.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "GMP",
+      "premises",
+      "infrastructure"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR 2024, good-practice key elements",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "FSM.HACCP",
+    "title": "Food safety hazard control (HACCP-based)",
+    "text": null,
+    "requirement_summary": "GFSI BMR requires a Codex-based HACCP / food safety hazard-control system covering the full hazard-analysis and control lifecycle.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "haccp"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR 2024, hazard control key element",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::legal",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "GFSI BMR requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR — legal compliance requirement",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "FSMS key element",
+    "title": "Food safety management system",
+    "text": null,
+    "requirement_summary": "GFSI requires a documented FSMS: scope, documentation, records, internal audit, verification and corrective action.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR FSMS key element",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::mgt",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Management & culture",
+    "title": "Management commitment & food safety culture",
+    "text": null,
+    "requirement_summary": "GFSI requires demonstrated management commitment, responsibilities, management review and an embedded food safety culture (2024).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Management & culture",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::fm",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Contamination control",
+    "title": "Foreign matter & contamination control",
+    "text": null,
+    "requirement_summary": "GFSI requires control of physical, chemical and biological contamination including foreign-matter and environmental monitoring.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Contamination control",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::per",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Personnel/hygiene/training",
+    "title": "Personnel hygiene, health & competence",
+    "text": null,
+    "requirement_summary": "GFSI requires personal hygiene, health controls, and training/competence of personnel.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Personnel/hygiene/training",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::op",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Operational control",
+    "title": "Process & operational control",
+    "text": null,
+    "requirement_summary": "GFSI requires control of operations, calibration of monitoring equipment, control of nonconforming product and product release.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Operational control",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::trace",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Traceability/recall",
+    "title": "Traceability, recall & incident management",
+    "text": null,
+    "requirement_summary": "GFSI requires full traceability, product recall/withdrawal, incident management and complaint handling.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Traceability/recall",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::sup",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Supply chain",
+    "title": "Supplier & raw-material control",
+    "text": null,
+    "requirement_summary": "GFSI requires risk-based supplier approval, monitoring, incoming-material verification and control of outsourced processes/services.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Supply chain",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::def",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Food defense & food fraud",
+    "title": "Food defense (TACCP) & food fraud (VACCP)",
+    "text": null,
+    "requirement_summary": "GFSI requires both a food-defense (threat) assessment with mitigation and a food-fraud (vulnerability) assessment with mitigation.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "def"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Food defense & food fraud",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "parent_id": null,
+    "clause_ref": "Product/labelling",
+    "title": "Product specification, development & labelling",
+    "text": null,
+    "requirement_summary": "GFSI requires product specifications, product development controls, and accurate product labelling.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "GFSI BMR Product/labelling",
+      "url": "https://mygfsi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

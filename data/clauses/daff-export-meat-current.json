@@ -1,0 +1,28 @@
+[
+  {
+    "id": "daff-export-meat-current::export",
+    "version_id": "daff-export-meat-current",
+    "parent_id": null,
+    "clause_ref": "Export Control (Meat) Rules",
+    "title": "Export control & official certification (meat)",
+    "text": null,
+    "requirement_summary": "The Export Control (Meat and Meat Products) Rules require export establishments to be registered, meet importing-country requirements and AS 4696, participate in residue monitoring, and obtain official (government) export certification administered by DAFF.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "export",
+      "DAFF",
+      "certification"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Export Control (Meat and Meat Products) Rules 2021",
+      "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/meat",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

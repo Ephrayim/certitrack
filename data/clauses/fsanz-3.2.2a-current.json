@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fsanz-3.2.2a-current::per",
+    "version_id": "fsanz-3.2.2a-current",
+    "parent_id": null,
+    "clause_ref": "3.2.2A",
+    "title": "Food handler training & food safety supervisor",
+    "text": null,
+    "requirement_summary": "FSANZ 3.2.2A mandates food handler training and a qualified food safety supervisor.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.2A 3.2.2A",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

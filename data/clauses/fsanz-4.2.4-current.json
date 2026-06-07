@@ -1,0 +1,28 @@
+[
+  {
+    "id": "fsanz-4.2.4-current::dairy-ppp",
+    "version_id": "fsanz-4.2.4-current",
+    "parent_id": null,
+    "clause_ref": "4.2.4",
+    "title": "Primary Production & Processing Standard for Dairy",
+    "text": null,
+    "requirement_summary": "FSANZ 4.2.4 mandates dairy primary production and processing controls: documented food safety program, heat treatment (pasteurisation/thermisation) requirements and verification, controls on raw-milk products, and management of inputs/residues across the dairy chain.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "dairy",
+      "pasteurisation",
+      "food safety program"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ Standard 4.2.4",
+      "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

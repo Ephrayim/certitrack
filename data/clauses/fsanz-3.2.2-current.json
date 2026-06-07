@@ -1,0 +1,174 @@
+[
+  {
+    "id": "fsanz-3.2.2-current::cl19-20",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 19-20",
+    "title": "Cleanliness, cleaning, sanitising and maintenance",
+    "text": null,
+    "requirement_summary": "FSANZ Standard 3.2.2 requires food premises, fixtures, fittings and equipment to be kept clean and, where necessary, sanitised, and to be maintained in good repair and working order (cleanliness cl 19; cleaning, sanitising and maintenance cl 20).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "cleaning",
+      "sanitising",
+      "maintenance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ Standard 3.2.2, clauses 19-20 (verify)",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.2-current::cl24",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 24",
+    "title": "Pest control / animals and pests",
+    "text": null,
+    "requirement_summary": "FSANZ Standard 3.2.2 requires food businesses to take all practicable measures to prevent pests entering the premises and to eradicate and prevent the harbourage of pests on the premises (cl 24).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "pest"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ Standard 3.2.2, clause 24 (verify)",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.2-current::cl6-7",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 6-7",
+    "title": "Temperature control of potentially hazardous food",
+    "text": null,
+    "requirement_summary": "FSANZ Standard 3.2.2 requires potentially hazardous food to be stored, displayed and transported under temperature control (cl 6-7), protecting it during storage and transport.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "temperature",
+      "storage",
+      "transport"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.2, clauses 6-7 (verify)",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.2-current::fm",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 4-5",
+    "title": "Contamination & chemical control",
+    "text": null,
+    "requirement_summary": "FSANZ 3.2.2 requires food businesses to take all practicable measures to prevent contamination, including from chemicals.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.2 cl 4-5",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.2-current::per",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 14-18",
+    "title": "Health & hygiene of food handlers",
+    "text": null,
+    "requirement_summary": "FSANZ 3.2.2 requires food-handler health and hygiene controls (illness reporting, hygiene, protective measures).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.2 cl 14-18",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.2-current::op",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 6-7",
+    "title": "Temperature & process control",
+    "text": null,
+    "requirement_summary": "FSANZ 3.2.2 requires temperature control of potentially hazardous food and process measures during operations.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.2 cl 6-7",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.2-current::trace",
+    "version_id": "fsanz-3.2.2-current",
+    "parent_id": null,
+    "clause_ref": "cl 11/12",
+    "title": "Food recall & product identification",
+    "text": null,
+    "requirement_summary": "FSANZ 3.2.2 legally requires a food recall system and product identification for recall.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.2 cl 11/12",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

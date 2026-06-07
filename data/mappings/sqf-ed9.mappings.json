@@ -1,0 +1,2342 @@
+[
+  {
+    "id": "CCF-ALL.01.01~sqf-ed9::2.8.1",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "sqf-ed9::2.8.1",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.8.1 requires documented identification of allergens (register), matching allergen identification/inventory.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.02~sqf-ed9::2.8.1",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "sqf-ed9::2.8.1",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF 2.8.1 requires assessing allergens (cross-contact risk), matching the cross-contact risk assessment control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01~sqf-ed9::2.8.2",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF requires controls to prevent allergen cross-contact (segregation/scheduling).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8 (controls)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.02~sqf-ed9::2.8.2",
+    "canonical_id": "CCF-ALL.02.02",
+    "clause_id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF addresses rework/carry-over within allergen controls.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8 (rework)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~sqf-ed9::2.8.2",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF explicitly mandates validation of allergen cleaning, slightly stricter than the baseline control which requires validation in principle.",
+    "direction_note": "SQF requires documented cleaning validation evidence.",
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8 (cleaning validation)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.02~sqf-ed9::2.8.2",
+    "canonical_id": "CCF-ALL.03.02",
+    "clause_id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF requires verification of allergen controls.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8 (verification)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~sqf-ed9::2.8.2",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF requires correct allergen labelling of finished product.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8 (labelling)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.02~sqf-ed9::2.8.2",
+    "canonical_id": "CCF-ALL.04.02",
+    "clause_id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "SQF addresses allergen labelling but is less prescriptive than the control's explicit precautionary-labelling (PAL/VITAL) requirement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.8",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~sqf-ed9::11.2-cleaning",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "sqf-ed9::11.2-cleaning",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF requires documented cleaning and sanitation procedures and schedules.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 Module 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02~sqf-ed9::11.2-cleaning",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "sqf-ed9::11.2-cleaning",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF requires pre-operational inspection/verification of cleaning.",
+    "direction_note": "SQF mandates pre-op verification.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 Module 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~sqf-ed9::11.2-cleaning",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "sqf-ed9::11.2-cleaning",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF GMP requires hygienic operations and housekeeping.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 Module 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~sqf-ed9::11.2-pest",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "sqf-ed9::11.2-pest",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF requires an effective pest prevention/management programme.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 Module 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02~sqf-ed9::11.2-pest",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "sqf-ed9::11.2-pest",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF requires pest monitoring and corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 Module 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01~sqf-ed9::11-premises",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "sqf-ed9::11-premises",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF Module 11 covers premises and grounds.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~sqf-ed9::11-premises",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "sqf-ed9::11-premises",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Module 11 covers construction, fabric and flow.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03~sqf-ed9::11-premises",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "sqf-ed9::11-premises",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF Module 11 covers water and utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~sqf-ed9::11-premises",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "sqf-ed9::11-premises",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Module 11 covers equipment design and construction.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02~sqf-ed9::11-maintenance",
+    "canonical_id": "CCF-PRP.02.02",
+    "clause_id": "sqf-ed9::11-maintenance",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Module 11 requires planned maintenance with food-safe release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~sqf-ed9::11-storage-transport",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "sqf-ed9::11-storage-transport",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Module 11 covers storage and stock rotation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02~sqf-ed9::11-storage-transport",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "sqf-ed9::11-storage-transport",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "SQF Module 11 covers transport.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03~sqf-ed9::11-storage-transport",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "sqf-ed9::11-storage-transport",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "SQF Module 11 covers waste disposal.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 M11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.01~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02~sqf-ed9::2.4",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "SQF 2.4 food safety plan covers this HACCP element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.4",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~sqf-ed9::legal",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "sqf-ed9::legal",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "SQF requires identifying and complying with applicable legislation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF legal compliance",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01~sqf-ed9::__gap__",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.02.02~sqf-ed9::__gap__",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.03.01~sqf-ed9::__gap__",
+    "canonical_id": "CCF-REG.03.01",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.03.02~sqf-ed9::__gap__",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.01~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~sqf-ed9::fsms",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1/2.2/2.5 addresses management of change.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1/2.2/2.5",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01~sqf-ed9::mgt",
+    "canonical_id": "CCF-MGT.01.01",
+    "clause_id": "sqf-ed9::mgt",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1 addresses senior management commitment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02~sqf-ed9::mgt",
+    "canonical_id": "CCF-MGT.01.02",
+    "clause_id": "sqf-ed9::mgt",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1 addresses responsibility, authority & resources.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03~sqf-ed9::mgt",
+    "canonical_id": "CCF-MGT.01.03",
+    "clause_id": "sqf-ed9::mgt",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1 addresses management review.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01~sqf-ed9::mgt",
+    "canonical_id": "CCF-MGT.02.01",
+    "clause_id": "sqf-ed9::mgt",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1 addresses food safety culture plan.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.02~sqf-ed9::mgt",
+    "canonical_id": "CCF-MGT.02.02",
+    "clause_id": "sqf-ed9::mgt",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.1 addresses culture measurement & improvement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.1",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.01~sqf-ed9::fm",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "sqf-ed9::fm",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 (foreign matter/glass/chemical) addresses foreign body prevention & detection.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 (foreign matter/glass/chemical)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02~sqf-ed9::fm",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "sqf-ed9::fm",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 (foreign matter/glass/chemical) addresses glass, brittle plastic & sharps control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 (foreign matter/glass/chemical)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.01~sqf-ed9::fm",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "sqf-ed9::fm",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 (foreign matter/glass/chemical) addresses chemical control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 (foreign matter/glass/chemical)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02~sqf-ed9::fm",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "sqf-ed9::fm",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 (foreign matter/glass/chemical) addresses microbiological & environmental monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 (foreign matter/glass/chemical)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01~sqf-ed9::per",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "sqf-ed9::per",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 2.9/11.3 addresses personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.9/11.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02~sqf-ed9::per",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "sqf-ed9::per",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 2.9/11.3 addresses health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.9/11.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.01~sqf-ed9::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "sqf-ed9::per",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 2.9/11.3 addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.9/11.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~sqf-ed9::per",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "sqf-ed9::per",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 2.9/11.3 addresses visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.9/11.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01~sqf-ed9::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "sqf-ed9::op",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 + 2.x addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 + 2.x",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~sqf-ed9::op",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "sqf-ed9::op",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 + 2.x addresses calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 + 2.x",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01~sqf-ed9::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "sqf-ed9::op",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 + 2.x addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 + 2.x",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~sqf-ed9::op",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "sqf-ed9::op",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "SQF Ed9 11 + 2.x addresses product release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 11 + 2.x",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01~sqf-ed9::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "sqf-ed9::trace",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.6 addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.6",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~sqf-ed9::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "sqf-ed9::trace",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.6 addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.6",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~sqf-ed9::trace",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "sqf-ed9::trace",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.6 addresses recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.6",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02~sqf-ed9::trace",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "sqf-ed9::trace",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.6 addresses crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.6",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.03~sqf-ed9::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "sqf-ed9::trace",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "SQF Ed9 2.6 addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.6",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01~sqf-ed9::sup",
+    "canonical_id": "CCF-SUP.01.01",
+    "clause_id": "sqf-ed9::sup",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.3 addresses raw material & supplier approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02~sqf-ed9::sup",
+    "canonical_id": "CCF-SUP.01.02",
+    "clause_id": "sqf-ed9::sup",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.3 addresses ongoing supplier performance monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01~sqf-ed9::sup",
+    "canonical_id": "CCF-SUP.02.01",
+    "clause_id": "sqf-ed9::sup",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.3 addresses incoming material acceptance & verification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02~sqf-ed9::sup",
+    "canonical_id": "CCF-SUP.02.02",
+    "clause_id": "sqf-ed9::sup",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.3 addresses outsourced processing & co-manufacturing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03~sqf-ed9::sup",
+    "canonical_id": "CCF-SUP.02.03",
+    "clause_id": "sqf-ed9::sup",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.3 addresses management of services & purchased utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01~sqf-ed9::def",
+    "canonical_id": "CCF-DEF.01.01",
+    "clause_id": "sqf-ed9::def",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.7 addresses threat assessment & vulnerable points.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.7",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.02~sqf-ed9::def",
+    "canonical_id": "CCF-DEF.01.02",
+    "clause_id": "sqf-ed9::def",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.7 addresses site security & access control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.7",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.01~sqf-ed9::def",
+    "canonical_id": "CCF-DEF.02.01",
+    "clause_id": "sqf-ed9::def",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.7 addresses fraud vulnerability assessment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.7",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.02~sqf-ed9::def",
+    "canonical_id": "CCF-DEF.02.02",
+    "clause_id": "sqf-ed9::def",
+    "version_id": "sqf-ed9",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 88,
+    "rationale": "SQF Ed9 2.7 addresses authenticity controls & mitigation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.7",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.01~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.01~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.02~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.01~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses label & artwork control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.02~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "SQF Ed9 2.3 + 11 addresses claims substantiation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.04~sqf-ed9::prod",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "SQF Ed9 2.3 + 11 addresses packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 2.3 + 11",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01~sqf-ed9::__gap__",
+    "canonical_id": "CCF-QMS.01.01",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF Ed9 does not specifically require context of the organization & interested parties.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.01.02~sqf-ed9::qms",
+    "canonical_id": "CCF-QMS.01.02",
+    "clause_id": "sqf-ed9::qms",
+    "version_id": "sqf-ed9",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "SQF Ed9 quality (where adopted) addresses qms scope & process approach.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 quality (where adopted)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.01~sqf-ed9::qms",
+    "canonical_id": "CCF-QMS.02.01",
+    "clause_id": "sqf-ed9::qms",
+    "version_id": "sqf-ed9",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "SQF Ed9 quality (where adopted) addresses quality policy & objectives.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 quality (where adopted)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.02~sqf-ed9::qms",
+    "canonical_id": "CCF-QMS.02.02",
+    "clause_id": "sqf-ed9::qms",
+    "version_id": "sqf-ed9",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "SQF Ed9 quality (where adopted) addresses risk-based thinking (quality).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 quality (where adopted)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.01~sqf-ed9::__gap__",
+    "canonical_id": "CCF-QMS.03.01",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF Ed9 does not specifically require customer focus & satisfaction.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.02~sqf-ed9::qms",
+    "canonical_id": "CCF-QMS.03.02",
+    "clause_id": "sqf-ed9::qms",
+    "version_id": "sqf-ed9",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "SQF Ed9 quality (where adopted) addresses continual improvement of the qms.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "SQF Ed9 quality (where adopted)",
+        "url": "https://www.sqfi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.01~sqf-ed9::__gap__",
+    "canonical_id": "CCF-ENV.01.01",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF Ed9 does not specifically require environmental management & resource use (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.02~sqf-ed9::__gap__",
+    "canonical_id": "CCF-ENV.01.02",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF Ed9 does not specifically require food loss & waste reduction (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.03~sqf-ed9::__gap__",
+    "canonical_id": "CCF-ENV.01.03",
+    "clause_id": "sqf-ed9::__gap__",
+    "version_id": "sqf-ed9",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "SQF Ed9 does not specifically require animal welfare (where applicable) (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

@@ -1,0 +1,269 @@
+[
+  {
+    "id": "iso9001-2015::7.1.3",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "7.1.3",
+    "title": "Infrastructure",
+    "text": null,
+    "requirement_summary": "ISO 9001 requires the organisation to determine, provide and maintain the infrastructure (buildings, utilities, equipment) needed for conformity of products and services — a quality requirement that overlaps building/equipment/maintenance but does not address food-safety hygiene.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "infrastructure",
+      "maintenance",
+      "quality"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001:2015, clause 7.1.3",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::legal",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "ISO 9001 requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 — legal compliance requirement",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "7.5/9.2/10",
+    "title": "Documented information, internal audit, nonconformity & improvement",
+    "text": null,
+    "requirement_summary": "ISO 9001 strongly covers management-system mechanics: documented information control (7.5), internal audit (9.2), nonconformity & corrective action (10.2), continual improvement (10.3).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 7.5/9.2/10 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::mgt",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "5/9.3",
+    "title": "Leadership and management review (quality)",
+    "text": null,
+    "requirement_summary": "ISO 9001 clause 5 (leadership/commitment) and 9.3 (management review) cover commitment, responsibility and review — but for quality, with no food safety culture requirement.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 5/9.3 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::per",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "7.2",
+    "title": "Competence (quality)",
+    "text": null,
+    "requirement_summary": "ISO 9001 requires competence (7.2) for quality, but has no food hygiene or health requirements.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 7.2 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "iso9001-2015::op",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "8.1/7.1.5/8.6/8.7",
+    "title": "Operational planning, calibration, release & nonconforming output",
+    "text": null,
+    "requirement_summary": "ISO 9001 strongly covers operational control: operations planning (8.1), monitoring/measuring resources incl. calibration (7.1.5), product release (8.6), control of nonconforming output (8.7).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 8.1/7.1.5/8.6/8.7 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::trace",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "8.5.2/10.2",
+    "title": "Identification & traceability (quality); complaints",
+    "text": null,
+    "requirement_summary": "ISO 9001 requires identification and traceability (8.5.2) for quality and handles complaints via nonconformity (10.2), but has no food-safety recall requirement.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 8.5.2/10.2 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "iso9001-2015::sup",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "8.4",
+    "title": "Control of externally provided processes, products & services",
+    "text": null,
+    "requirement_summary": "ISO 9001 8.4 strongly covers supplier control: approval criteria, evaluation/re-evaluation, and verification of incoming externally provided items (for quality).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 8.4 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "8.3",
+    "title": "Design & development of products and services",
+    "text": null,
+    "requirement_summary": "ISO 9001 8.3 strongly covers product design & development and 8.2 product requirements (specs), but no food labelling/claims requirements.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 8.3 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "4/5/6/9/10",
+    "title": "Quality management system (full)",
+    "text": null,
+    "requirement_summary": "ISO 9001 is the source standard for this domain: context & interested parties (4), QMS scope & process approach (4.3/4.4), quality policy & objectives (5.2/6.2), risk-based thinking (6.1), customer focus & satisfaction (5.1.2/9.1.2), continual improvement (10.3).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "qms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 4/5/6/9/10 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso9001-2015::cust",
+    "version_id": "iso9001-2015",
+    "parent_id": null,
+    "clause_ref": "8.2/9.1.2",
+    "title": "Customer requirements & satisfaction",
+    "text": null,
+    "requirement_summary": "ISO 9001 requires determining and meeting customer-specific requirements and monitoring customer satisfaction — overlapping retailer additional requirements.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "cust"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 9001 8.2/9.1.2 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/62085.html",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

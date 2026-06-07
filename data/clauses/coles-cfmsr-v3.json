@@ -1,0 +1,154 @@
+[
+  {
+    "id": "coles-cfmsr-v3::ALLERGEN",
+    "version_id": "coles-cfmsr-v3",
+    "parent_id": null,
+    "clause_ref": "ALLERGEN",
+    "title": "Allergen management (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Coles CFMSR v3 sits atop a mandatory GFSI baseline and is expected to add Coles-specific allergen requirements (controls, labelling/spec approval). Exact section (of the 37) and text unknown until supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "allergen",
+      "placeholder",
+      "retailer overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "ai-inference",
+      "reference": "Inferred from public description of CFMSR v3 (37 sections, GFSI baseline + overlay); proprietary document not supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "coles-cfmsr-v3::SANITATION",
+    "version_id": "coles-cfmsr-v3",
+    "parent_id": null,
+    "clause_ref": "SANITATION",
+    "title": "Cleaning & sanitation (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Coles CFMSR requires this via its mandatory GFSI baseline plus any Coles CFMSR-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "cleaning",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from Coles CFMSR (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": "https://colesqualityacademy.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "coles-cfmsr-v3::PEST",
+    "version_id": "coles-cfmsr-v3",
+    "parent_id": null,
+    "clause_ref": "PEST",
+    "title": "Pest management (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Coles CFMSR requires this via its mandatory GFSI baseline plus any Coles CFMSR-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "pest",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from Coles CFMSR (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": "https://colesqualityacademy.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "coles-cfmsr-v3::PRP",
+    "version_id": "coles-cfmsr-v3",
+    "parent_id": null,
+    "clause_ref": "PRP",
+    "title": "Premises, equipment & storage (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Coles CFMSR requires this via its mandatory GFSI baseline plus any Coles CFMSR-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "GMP",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from Coles CFMSR (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": "https://colesqualityacademy.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "coles-cfmsr-v3::cust",
+    "version_id": "coles-cfmsr-v3",
+    "parent_id": null,
+    "clause_ref": "CFMSR overlay",
+    "title": "Retailer additional requirements & ethical sourcing",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Coles CFMSR adds retailer-specific requirements and ethical/responsible-sourcing obligations on top of the mandatory GFSI baseline.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "cust"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Coles CFMSR CFMSR overlay; placeholder until supplied",
+      "url": "https://colesqualityacademy.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "coles-cfmsr-v3::env",
+    "version_id": "coles-cfmsr-v3",
+    "parent_id": null,
+    "clause_ref": "Sustainability overlay",
+    "title": "Environmental & sustainability (overlay)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. Coles CFMSR may include sustainability/responsible-sourcing and food-waste expectations on top of the GFSI baseline.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "env"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Coles CFMSR Sustainability overlay; placeholder until supplied",
+      "url": "https://colesqualityacademy.com.au/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

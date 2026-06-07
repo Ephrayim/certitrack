@@ -1,0 +1,28 @@
+[
+  {
+    "id": "tas-meat-current::FSP",
+    "version_id": "tas-meat-current",
+    "parent_id": null,
+    "clause_ref": "Accredited food safety program",
+    "title": "Accredited food safety program & regulatory requirements",
+    "text": null,
+    "requirement_summary": "Biosecurity Tasmania Meat licenses/accredits meat businesses and requires a documented, audited food safety program that gives effect to FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Cleaning, pest, premises, equipment and storage controls are required through that program rather than by standalone clauses in the scheme.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "meat",
+      "food safety program",
+      "licensing"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Biosecurity Tasmania Meat — accredited food safety program (gives effect to FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

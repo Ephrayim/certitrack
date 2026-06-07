@@ -1,0 +1,51 @@
+[
+  {
+    "id": "fsanz-3.2.1-current::FSP",
+    "version_id": "fsanz-3.2.1-current",
+    "parent_id": null,
+    "clause_ref": "3.2.1",
+    "title": "Food Safety Programs (HACCP-based)",
+    "text": null,
+    "requirement_summary": "FSANZ Standard 3.2.1 requires (where it applies) a food safety program that systematically examines food handling for hazards, identifies controls, monitors them, provides for corrective action, records, and review — i.e. HACCP-based.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "haccp",
+      "food safety program"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ Standard 3.2.1",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.1-current::fsms",
+    "version_id": "fsanz-3.2.1-current",
+    "parent_id": null,
+    "clause_ref": "3.2.1",
+    "title": "Food safety program records & review",
+    "text": null,
+    "requirement_summary": "FSANZ 3.2.1 (where it applies) requires a documented food safety program with records and systematic review.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.1 3.2.1",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

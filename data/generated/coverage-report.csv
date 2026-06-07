@@ -1,0 +1,36 @@
+version_id,standard,version,source_status,clauses,placeholder_clauses,mappings,gaps,verified_mappings,placeholder_mappings,pct_verified
+act-food-current,ACT Food,Food Act 2001 regime,verified-public,1,0,3,0,0,0,0
+aib-consolidated,AIB,Consolidated Standards for Inspection (current),verified-public,16,0,84,15,0,0,0
+as4696-2023,AS 4696:2023,2023,public-headings-only,1,0,3,0,0,0,0
+brcgs-issue9,BRCGS,Issue 9,public-headings-only,24,0,88,10,0,0,0
+codex-2020,Codex GHP/HACCP,"CXC 1-1969, Rev. 2020",verified-public,19,0,84,20,0,0,0
+coles-cfmsr-v3,Coles CFMSR,Version 3,placeholder-proprietary,6,6,16,1,0,15,0
+daff-export-meat-current,DAFF Export (Meat),Current Rules,verified-public,1,0,4,0,0,0,0
+fsanz-1.2.3-current,FSANZ 1.2.3,Current Code,verified-public,2,0,16,12,0,0,0
+fsanz-3.2.1-current,FSANZ 3.2.1,Current Code,verified-public,2,0,18,2,0,0,0
+fsanz-3.2.2-current,FSANZ 3.2.2,Current Code,verified-public,7,0,24,5,0,0,0
+fsanz-3.2.2a-current,FSANZ 3.2.2A,Current Code,verified-public,1,0,4,3,0,0,0
+fsanz-3.2.3-current,FSANZ 3.2.3,Current Code,verified-public,2,0,5,0,0,0,0
+fsanz-4.2.2-current,FSANZ 4.2.2,Current Code,verified-public,1,0,2,0,0,0,0
+fsanz-4.2.3-current,FSANZ 4.2.3,Current Code,verified-public,1,0,3,0,0,0,0
+fsanz-4.2.4-current,FSANZ 4.2.4,Current Code,verified-public,1,0,4,0,0,0,0
+fssc-v6,FSSC 22000,Version 6,public-headings-only,20,0,87,7,0,0,0
+gfsi-bmr-2024,GFSI BMR,Benchmarking Requirements 2024,verified-public,14,0,85,12,0,0,0
+iso22000-2018,ISO 22000,2018 (+ Amd 1:2024),public-headings-only,13,0,83,13,0,0,0
+iso9001-2015,ISO 9001,2015,public-headings-only,11,0,92,49,0,0,0
+mcd-sqms-current,McDonald's SQMS,Current,placeholder-proprietary,5,5,13,0,0,13,0
+nsw-fa-dairy-current,NSW FA Dairy,Current Scheme,verified-public,1,0,13,0,0,0,0
+nsw-fa-meat-current,NSW FA Meat,Current Scheme,verified-public,1,0,13,0,0,0,0
+nt-food-current,NT Food,Food Act 2004 regime,verified-public,1,0,3,0,0,0,0
+qld-safefood-dairy-current,SFPQ Dairy,Current Scheme,verified-public,1,0,13,0,0,0,0
+qld-safefood-meat-current,SFPQ Meat,Current Scheme,verified-public,1,0,13,0,0,0,0
+sa-dairysafe-current,Dairysafe SA,Current Scheme,verified-public,1,0,13,0,0,0,0
+sa-pirsa-meat-current,PIRSA Meat,Current Scheme,verified-public,1,0,13,0,0,0,0
+sqf-ed9,SQF,Edition 9,verified-public,20,0,90,9,0,0,0
+tas-dairy-current,TDIA Dairy,Current Scheme,verified-public,1,0,13,0,0,0,0
+tas-meat-current,Tas Meat,Current Scheme,verified-public,1,0,13,0,0,0,0
+vic-dfsv-dairy-current,DFSV Dairy,Current Scheme,verified-public,1,0,13,0,0,0,0
+vic-primesafe-meat-current,PrimeSafe Meat,Current Scheme,verified-public,1,0,13,0,0,0,0
+wa-food-current,WA Food,Food Act 2008 regime,verified-public,1,0,3,0,0,0,0
+wws-wqa-v8,Woolworths WQA,Version 8,placeholder-proprietary,1,1,2,0,0,2,0
+wws-wse-2024,Woolworths WSE,Current,placeholder-proprietary,6,6,17,1,0,16,0

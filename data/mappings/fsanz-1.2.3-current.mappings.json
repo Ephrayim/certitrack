@@ -1,0 +1,418 @@
+[
+  {
+    "id": "CCF-ALL.04.01~fsanz-1.2.3-current::1.2.3-allergen",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "fsanz-1.2.3-current::1.2.3-allergen",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "FSANZ 1.2.3 is the legal mandate for accurate allergen declaration in Australia — stricter (mandatory, prescriptive format) than the generic control.",
+    "direction_note": "Mandatory PEAL format.",
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.02~fsanz-1.2.3-current::1.2.3-allergen",
+    "canonical_id": "CCF-ALL.04.02",
+    "clause_id": "fsanz-1.2.3-current::1.2.3-allergen",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 40,
+    "rationale": "FSANZ mandates declaration of allergens present; precautionary allergen labelling for cross-contact (VITAL) is largely voluntary/industry-led, so only partially covered.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.01~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 is a labelling standard; it imposes no allergen identification/inventory requirement on the management system.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3 (scope: labelling)",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ALL.01.02~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No cross-contact risk assessment requirement in a labelling standard.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ALL.02.01~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No segregation/scheduling control requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ALL.02.02~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-ALL.02.02",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No rework/carry-over control requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ALL.03.01~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen cleaning validation requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ALL.03.02~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-ALL.03.02",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen verification/testing requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ Standard 1.2.3",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.01.01~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 does not specifically require raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.01.02~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 does not specifically require customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.02.01~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 does not specifically require product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.02.02~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 does not specifically require shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.01~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 does not specifically require label & artwork control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.02~fsanz-1.2.3-current::prod-label",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "fsanz-1.2.3-current::prod-label",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 70,
+    "rationale": "FSANZ 1.2.3 1.2.3 + labelling addresses legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 1.2.3 1.2.3 + labelling",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03~fsanz-1.2.3-current::prod-label",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "fsanz-1.2.3-current::prod-label",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSANZ 1.2.3 1.2.3 + labelling addresses claims substantiation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 1.2.3 1.2.3 + labelling",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.04~fsanz-1.2.3-current::__gap__",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "fsanz-1.2.3-current::__gap__",
+    "version_id": "fsanz-1.2.3-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 1.2.3 does not specifically require packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

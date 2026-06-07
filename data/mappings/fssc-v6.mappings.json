@@ -1,0 +1,2264 @@
+[
+  {
+    "id": "CCF-ALL.01.01~fssc-v6::2.5.6",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "fssc-v6::2.5.6",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSSC additional requirement 2.5.6 mandates an allergen management plan incl. identification, on top of ISO 22000.",
+    "direction_note": "Confidence medium: based on public heading; full text in scheme document.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC 22000 v6 AR 2.5.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.02~fssc-v6::2.5.6",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "fssc-v6::2.5.6",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC allergen plan includes risk assessment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC 22000 v6 AR 2.5.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01~fssc-v6::2.5.6",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "fssc-v6::2.5.6",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC allergen plan includes controls/segregation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC 22000 v6 AR 2.5.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~fssc-v6::2.5.6",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "fssc-v6::2.5.6",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC requires validation/verification of allergen control measures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC 22000 v6 AR 2.5.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~fssc-v6::2.5.6",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "fssc-v6::2.5.6",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC allergen plan includes managing finished-product allergen labelling.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC 22000 v6 AR 2.5.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~fssc-v6::22002-1.11",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "fssc-v6::22002-1.11",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO/TS 22002-1 §11 (required by FSSC) requires cleaning/sanitizing programmes.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §11",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02~fssc-v6::22002-1.11",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "fssc-v6::22002-1.11",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO/TS 22002-1 §11 requires monitoring suitability/effectiveness of cleaning.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §11",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~fssc-v6::22002-1.11",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "fssc-v6::22002-1.11",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO/TS 22002-1 covers hygienic operations.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §11",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~fssc-v6::22002-1.12",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "fssc-v6::22002-1.12",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO/TS 22002-1 §12 (required by FSSC) requires pest control programmes.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §12",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02~fssc-v6::22002-1.12",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "fssc-v6::22002-1.12",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO/TS 22002-1 §12 requires pest monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §12",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01~fssc-v6::22002-1.4",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "fssc-v6::22002-1.4",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "ISO/TS 22002-1 §4 covers building environment; external-site specifics less explicit.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~fssc-v6::22002-1.4",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "fssc-v6::22002-1.4",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO/TS 22002-1 §4-5 construction and layout of buildings.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §4-5",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03~fssc-v6::22002-1.6",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "fssc-v6::22002-1.6",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO/TS 22002-1 §6 utilities (air, water, energy).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~fssc-v6::22002-1.8",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "fssc-v6::22002-1.8",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO/TS 22002-1 §8 equipment suitability/hygienic design.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02~fssc-v6::22002-1.8",
+    "canonical_id": "CCF-PRP.02.02",
+    "clause_id": "fssc-v6::22002-1.8",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO/TS 22002-1 §8 equipment maintenance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~fssc-v6::22002-1.16",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "fssc-v6::22002-1.16",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO/TS 22002-1 §16 storage.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §16",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02~fssc-v6::22002-1.16",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "fssc-v6::22002-1.16",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO/TS 22002-1 §16 transport.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §16",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03~fssc-v6::22002-1.4",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "fssc-v6::22002-1.4",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "Waste handling addressed within construction/layout; less explicit as a standalone programme.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO/TS 22002-1 §4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.01~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02~fssc-v6::iso22000-8",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "FSSC requires the ISO 22000 hazard-control system, covering this element.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 via ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~fssc-v6::legal",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "fssc-v6::legal",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "FSSC 22000 requires identifying and complying with applicable legislation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC 22000 legal compliance",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01~fssc-v6::__gap__",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC 22000 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.02.02~fssc-v6::__gap__",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC 22000 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.03.01~fssc-v6::__gap__",
+    "canonical_id": "CCF-REG.03.01",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC 22000 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.03.02~fssc-v6::__gap__",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC 22000 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.01~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~fssc-v6::fsms",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 4/7/9/10 addresses management of change.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 4/7/9/10",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01~fssc-v6::mgt",
+    "canonical_id": "CCF-MGT.01.01",
+    "clause_id": "fssc-v6::mgt",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 5 + culture addresses senior management commitment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 5 + culture",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02~fssc-v6::mgt",
+    "canonical_id": "CCF-MGT.01.02",
+    "clause_id": "fssc-v6::mgt",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 5 + culture addresses responsibility, authority & resources.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 5 + culture",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03~fssc-v6::mgt",
+    "canonical_id": "CCF-MGT.01.03",
+    "clause_id": "fssc-v6::mgt",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 5 + culture addresses management review.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 5 + culture",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01~fssc-v6::mgt",
+    "canonical_id": "CCF-MGT.02.01",
+    "clause_id": "fssc-v6::mgt",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 5 + culture addresses food safety culture plan.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 5 + culture",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.02~fssc-v6::mgt",
+    "canonical_id": "CCF-MGT.02.02",
+    "clause_id": "fssc-v6::mgt",
+    "version_id": "fssc-v6",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 88,
+    "rationale": "FSSC v6 ISO 22000 cl 5 + culture addresses culture measurement & improvement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 5 + culture",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.01~fssc-v6::fm",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "fssc-v6::fm",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7 addresses foreign body prevention & detection.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02~fssc-v6::fm",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "fssc-v6::fm",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7 addresses glass, brittle plastic & sharps control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.01~fssc-v6::fm",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "fssc-v6::fm",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7 addresses chemical control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02~fssc-v6::fm",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "fssc-v6::fm",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7 addresses microbiological & environmental monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01~fssc-v6::per",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "fssc-v6::per",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §13 addresses personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §13",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02~fssc-v6::per",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "fssc-v6::per",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §13 addresses health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §13",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.01~fssc-v6::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "fssc-v6::per",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §13 addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §13",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~fssc-v6::per",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "fssc-v6::per",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO/TS 22002-1 §13 addresses visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO/TS 22002-1 §13",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01~fssc-v6::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "fssc-v6::op",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 ISO 22000 cl 8 addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~fssc-v6::op",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "fssc-v6::op",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 ISO 22000 cl 8 addresses calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01~fssc-v6::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "fssc-v6::op",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 ISO 22000 cl 8 addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~fssc-v6::op",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "fssc-v6::op",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 ISO 22000 cl 8 addresses product release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 cl 8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01~fssc-v6::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "fssc-v6::trace",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO 22000 8.3/8.4 addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 8.3/8.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~fssc-v6::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "fssc-v6::trace",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO 22000 8.3/8.4 addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 8.3/8.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~fssc-v6::trace",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "fssc-v6::trace",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO 22000 8.3/8.4 addresses recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 8.3/8.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02~fssc-v6::trace",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "fssc-v6::trace",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "FSSC v6 ISO 22000 8.3/8.4 addresses crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 8.3/8.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.03~fssc-v6::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "fssc-v6::trace",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "FSSC v6 ISO 22000 8.3/8.4 addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 8.3/8.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01~fssc-v6::sup",
+    "canonical_id": "CCF-SUP.01.01",
+    "clause_id": "fssc-v6::sup",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 2.5.1 + ISO 22000 7.1.6 addresses raw material & supplier approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.1 + ISO 22000 7.1.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02~fssc-v6::sup",
+    "canonical_id": "CCF-SUP.01.02",
+    "clause_id": "fssc-v6::sup",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 2.5.1 + ISO 22000 7.1.6 addresses ongoing supplier performance monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.1 + ISO 22000 7.1.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01~fssc-v6::sup",
+    "canonical_id": "CCF-SUP.02.01",
+    "clause_id": "fssc-v6::sup",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 2.5.1 + ISO 22000 7.1.6 addresses incoming material acceptance & verification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.1 + ISO 22000 7.1.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02~fssc-v6::sup",
+    "canonical_id": "CCF-SUP.02.02",
+    "clause_id": "fssc-v6::sup",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 2.5.1 + ISO 22000 7.1.6 addresses outsourced processing & co-manufacturing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.1 + ISO 22000 7.1.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03~fssc-v6::sup",
+    "canonical_id": "CCF-SUP.02.03",
+    "clause_id": "fssc-v6::sup",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 82,
+    "rationale": "FSSC v6 2.5.1 + ISO 22000 7.1.6 addresses management of services & purchased utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.1 + ISO 22000 7.1.6",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01~fssc-v6::def",
+    "canonical_id": "CCF-DEF.01.01",
+    "clause_id": "fssc-v6::def",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSSC v6 2.5.3/2.5.4 addresses threat assessment & vulnerable points.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.3/2.5.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.02~fssc-v6::def",
+    "canonical_id": "CCF-DEF.01.02",
+    "clause_id": "fssc-v6::def",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSSC v6 2.5.3/2.5.4 addresses site security & access control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.3/2.5.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.01~fssc-v6::def",
+    "canonical_id": "CCF-DEF.02.01",
+    "clause_id": "fssc-v6::def",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSSC v6 2.5.3/2.5.4 addresses fraud vulnerability assessment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.3/2.5.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.02~fssc-v6::def",
+    "canonical_id": "CCF-DEF.02.02",
+    "clause_id": "fssc-v6::def",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "FSSC v6 2.5.3/2.5.4 addresses authenticity controls & mitigation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.3/2.5.4",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.01~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.01~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.02~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.01~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses label & artwork control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.02~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03~fssc-v6::__gap__",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC v6 does not specifically require claims substantiation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.04~fssc-v6::prod",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 65,
+    "rationale": "FSSC v6 2.5.2/2.5.8 addresses packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 2.5.2/2.5.8",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01~fssc-v6::qms",
+    "canonical_id": "CCF-QMS.01.01",
+    "clause_id": "fssc-v6::qms",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSSC v6 ISO 22000 4/6/10 + 2.5.9 addresses context of the organization & interested parties.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 4/6/10 + 2.5.9",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.02~fssc-v6::qms",
+    "canonical_id": "CCF-QMS.01.02",
+    "clause_id": "fssc-v6::qms",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSSC v6 ISO 22000 4/6/10 + 2.5.9 addresses qms scope & process approach.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 4/6/10 + 2.5.9",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.01~fssc-v6::qms",
+    "canonical_id": "CCF-QMS.02.01",
+    "clause_id": "fssc-v6::qms",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSSC v6 ISO 22000 4/6/10 + 2.5.9 addresses quality policy & objectives.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 4/6/10 + 2.5.9",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.02~fssc-v6::qms",
+    "canonical_id": "CCF-QMS.02.02",
+    "clause_id": "fssc-v6::qms",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSSC v6 ISO 22000 4/6/10 + 2.5.9 addresses risk-based thinking (quality).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 4/6/10 + 2.5.9",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.01~fssc-v6::__gap__",
+    "canonical_id": "CCF-QMS.03.01",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC v6 does not specifically require customer focus & satisfaction.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.02~fssc-v6::qms",
+    "canonical_id": "CCF-QMS.03.02",
+    "clause_id": "fssc-v6::qms",
+    "version_id": "fssc-v6",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "FSSC v6 ISO 22000 4/6/10 + 2.5.9 addresses continual improvement of the qms.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 ISO 22000 4/6/10 + 2.5.9",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.01~fssc-v6::env",
+    "canonical_id": "CCF-ENV.01.01",
+    "clause_id": "fssc-v6::env",
+    "version_id": "fssc-v6",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 25,
+    "rationale": "FSSC v6 Food loss & waste addresses environmental management & resource use.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 Food loss & waste",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.02~fssc-v6::env",
+    "canonical_id": "CCF-ENV.01.02",
+    "clause_id": "fssc-v6::env",
+    "version_id": "fssc-v6",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "FSSC v6 Food loss & waste addresses food loss & waste reduction.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSSC v6 Food loss & waste",
+        "url": "https://www.fssc.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.03~fssc-v6::__gap__",
+    "canonical_id": "CCF-ENV.01.03",
+    "clause_id": "fssc-v6::__gap__",
+    "version_id": "fssc-v6",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSSC v6 does not specifically require animal welfare (where applicable).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

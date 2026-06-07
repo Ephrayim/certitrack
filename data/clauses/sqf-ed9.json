@@ -1,0 +1,495 @@
+[
+  {
+    "id": "sqf-ed9::2.8",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.8",
+    "title": "Allergen Management",
+    "text": null,
+    "requirement_summary": "System element covering the site's allergen management program.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "section-header",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Food Safety Code for Manufacturing, Edition 9, Module 2 — 2.8 Allergen Management",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "sqf-ed9::2.8.1",
+    "version_id": "sqf-ed9",
+    "parent_id": "sqf-ed9::2.8",
+    "clause_ref": "2.8.1",
+    "title": "Allergen management program",
+    "text": null,
+    "requirement_summary": "The methods, responsibility and criteria for identifying, assessing and controlling allergens shall be documented and implemented, including a register/list of allergens applicable to the site and products.",
+    "depth": 1,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "identification",
+      "assessment",
+      "control"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Edition 9, 2.8.1 (mandatory)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "sqf-ed9::2.8.2",
+    "version_id": "sqf-ed9",
+    "parent_id": "sqf-ed9::2.8",
+    "clause_ref": "2.8.2",
+    "title": "Allergen controls, validation and labelling",
+    "text": null,
+    "requirement_summary": "Controls to prevent allergen cross-contact (segregation, scheduling, rework control), validation/verification of allergen cleaning, and correct allergen labelling of finished product.",
+    "depth": 1,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "segregation",
+      "cleaning validation",
+      "labelling"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Edition 9, 2.8.2 (sub-clause grouping; verify exact numbering for individual requirements)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::11.2-cleaning",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11.2 (Cleaning & Sanitation, Module 11)",
+    "title": "Cleaning and Sanitation",
+    "text": null,
+    "requirement_summary": "SQF sector GMP (Module 11) requires documented cleaning and sanitation procedures and schedules for premises and equipment, with cleaning verified (e.g. pre-operational inspection) as effective.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "cleaning",
+      "sanitation"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9, Module 11 (verify exact clause)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::11.2-pest",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11.2 (Pest Management, Module 11)",
+    "title": "Pest Management / Prevention",
+    "text": null,
+    "requirement_summary": "SQF sector GMP (Module 11) requires an effective pest prevention and management programme covering the premises, with monitoring and corrective action.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "pest"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9, Module 11 (verify exact clause)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::11-premises",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11 (Premises, Equipment & Utilities, Module 11)",
+    "title": "Premises, equipment and utilities",
+    "text": null,
+    "requirement_summary": "SQF sector GMP (Module 11) requires premises and grounds, building fabric and layout, water/utilities, and equipment to be designed, constructed and maintained for hygienic food manufacture.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "premises",
+      "equipment",
+      "utilities"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 Module 11 (verify exact clauses)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::11-maintenance",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11 (Maintenance, Module 11)",
+    "title": "Equipment and premises maintenance",
+    "text": null,
+    "requirement_summary": "SQF sector GMP (Module 11) requires planned maintenance of premises and equipment that does not pose a contamination risk, with food-safe release after maintenance.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "maintenance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 Module 11 (verify exact clause)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::11-storage-transport",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11 (Storage, Transport & Waste, Module 11)",
+    "title": "Storage, transport and waste",
+    "text": null,
+    "requirement_summary": "SQF sector GMP (Module 11) requires suitable storage (incl. cold chain and stock rotation), hygienic transport, and controlled waste disposal.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "storage",
+      "transport",
+      "waste"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 Module 11 (verify exact clauses)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::2.4",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.4",
+    "title": "Food Safety System (HACCP-based food safety plans)",
+    "text": null,
+    "requirement_summary": "SQF System Element 2.4 requires HACCP-based food safety plans: hazard analysis, determination of control measures/CCPs, critical limits, monitoring, corrective action, validation and verification.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "haccp",
+      "food safety plan"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9, 2.4",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "sqf-ed9::legal",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "SQF requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF — legal compliance requirement",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::fsms",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.1/2.2/2.5",
+    "title": "Management system, document & record control, SQF system verification",
+    "text": null,
+    "requirement_summary": "SQF requires document and record control (2.2) and SQF system verification incl. internal audit, validation/verification and corrective action (2.5).",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.1/2.2/2.5",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::mgt",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.1",
+    "title": "Management Commitment",
+    "text": null,
+    "requirement_summary": "SQF 2.1 requires senior management commitment, responsibility & resources, management review, and food safety culture.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.1",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::fm",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11 (foreign matter/glass/chemical)",
+    "title": "Foreign matter, glass & chemical control",
+    "text": null,
+    "requirement_summary": "SQF GMP module requires foreign-matter detection, glass/brittle-plastic control, chemical control and (risk-based) environmental monitoring.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 11 (foreign matter/glass/chemical)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::per",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.9/11.3",
+    "title": "Training & personnel hygiene practices",
+    "text": null,
+    "requirement_summary": "SQF requires a training program (2.9) and personnel/hygiene practices in the GMP module (11.3) incl. protective clothing and visitor control.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.9/11.3",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::op",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "11 + 2.x",
+    "title": "Process control, calibration, nonconforming product & release",
+    "text": null,
+    "requirement_summary": "SQF requires operational process control, calibration of measuring equipment, control of nonconforming product and product release/disposition.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 11 + 2.x",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::trace",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.6",
+    "title": "Product Traceability and Crisis Management",
+    "text": null,
+    "requirement_summary": "SQF 2.6 requires product traceability and crisis management incl. recall/withdrawal and mock recall.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.6",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::sup",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.3",
+    "title": "Specifications, formulations, realization & supplier approval",
+    "text": null,
+    "requirement_summary": "SQF 2.3 requires raw-material/packaging specifications, supplier approval and monitoring, and control of incoming materials.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.3",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::def",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.7",
+    "title": "Food Defense and Food Fraud",
+    "text": null,
+    "requirement_summary": "SQF 2.7 requires a documented food-defense plan and a food-fraud vulnerability assessment and mitigation plan.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "def"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.7",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::prod",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "2.3 + 11",
+    "title": "Specifications, product development & labelling",
+    "text": null,
+    "requirement_summary": "SQF 2.3 covers specifications, formulations and product realization (development), plus labelling/packaging in the GMP module.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 2.3 + 11",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "sqf-ed9::qms",
+    "version_id": "sqf-ed9",
+    "parent_id": null,
+    "clause_ref": "quality (where adopted)",
+    "title": "Quality elements (SQF Quality module)",
+    "text": null,
+    "requirement_summary": "SQF includes quality-management elements (objectives, improvement) where the quality code is adopted, but context/interested-parties and customer-satisfaction focus are partial.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "qms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "SQF Ed9 quality (where adopted)",
+      "url": "https://www.sqfi.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

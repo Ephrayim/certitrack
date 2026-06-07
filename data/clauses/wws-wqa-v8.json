@@ -1,0 +1,24 @@
+[
+  {
+    "id": "wws-wqa-v8::ALLERGEN",
+    "version_id": "wws-wqa-v8",
+    "parent_id": null,
+    "clause_ref": "ALLERGEN",
+    "title": "Allergen management (placeholder, legacy)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER (legacy WQA v8). Allergen management requirements expected within the legacy Woolworths Quality Assurance Standard. Exact clauses unknown; standard superseded by WSE.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": ["allergen", "placeholder", "legacy"],
+    "supersedes": null,
+    "citation": {
+      "source_type": "ai-inference",
+      "reference": "Inferred; legacy WQA v8 document not supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "CCF-PRP.01.01~fsanz-3.2.3-current::premises",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "fsanz-3.2.3-current::premises",
+    "version_id": "fsanz-3.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 75,
+    "rationale": "FSANZ 3.2.3 legally requires premises to be located/designed to prevent contamination.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.3 premises",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~fsanz-3.2.3-current::premises",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "fsanz-3.2.3-current::premises",
+    "version_id": "fsanz-3.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 85,
+    "rationale": "FSANZ 3.2.3 legally requires premises design/construction to be cleanable and prevent contamination.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.3 premises",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03~fsanz-3.2.3-current::premises",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "fsanz-3.2.3-current::premises",
+    "version_id": "fsanz-3.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.3 legally requires adequate water supply, ventilation and lighting.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.3 premises",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03~fsanz-3.2.3-current::premises",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "fsanz-3.2.3-current::premises",
+    "version_id": "fsanz-3.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.3 legally requires adequate sewage and waste disposal.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.3 premises",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~fsanz-3.2.3-current::equipment",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "fsanz-3.2.3-current::equipment",
+    "version_id": "fsanz-3.2.3-current",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.3 legally requires fixtures, fittings and equipment to be adequate and cleanable.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.3 equipment",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

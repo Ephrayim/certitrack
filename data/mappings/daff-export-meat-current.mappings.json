@@ -1,0 +1,106 @@
+[
+  {
+    "id": "CCF-REG.03.04~daff-export-meat-current::export",
+    "canonical_id": "CCF-REG.03.04",
+    "clause_id": "daff-export-meat-current::export",
+    "version_id": "daff-export-meat-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "DAFF export rules govern registration, importing-country requirements and official certification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Export Control (Meat) Rules",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/meat",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03~daff-export-meat-current::export",
+    "canonical_id": "CCF-REG.03.03",
+    "clause_id": "daff-export-meat-current::export",
+    "version_id": "daff-export-meat-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "DAFF administers the National Residue Survey / residue monitoring for export.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "DAFF / NRS",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/meat",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.02~daff-export-meat-current::export",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "daff-export-meat-current::export",
+    "version_id": "daff-export-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Export rules require AS 4696 compliance for meat establishments.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Export Control (Meat) Rules",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/meat",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~daff-export-meat-current::export",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "daff-export-meat-current::export",
+    "version_id": "daff-export-meat-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 45,
+    "rationale": "Establishes export legal obligations applicable to the business.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Export Control (Meat) Rules",
+        "url": "https://www.agriculture.gov.au/biosecurity-trade/export/controlled-goods/meat",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

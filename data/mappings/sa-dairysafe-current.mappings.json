@@ -1,0 +1,340 @@
+[
+  {
+    "id": "CCF-SAN.01.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via Dairysafe SA's accredited food safety program, which must comply with FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (via FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-SAN.02.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via Dairysafe SA's accredited food safety program, which must comply with FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (via FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PEST.01.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via Dairysafe SA's accredited food safety program, which must comply with FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (via FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PRP.01.02~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via Dairysafe SA's accredited food safety program, which must comply with FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (via FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PRP.02.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via Dairysafe SA's accredited food safety program, which must comply with FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (via FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PRP.03.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via Dairysafe SA's accredited food safety program, which must comply with FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (via FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-REG.02.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "Dairysafe SA licenses/accredits dairy businesses to operate — its core statutory function.",
+    "direction_note": "A GFSI certificate does not grant this licence.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA licensing",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Distinct state requirement."
+  },
+  {
+    "id": "CCF-REG.02.02~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "Dairysafe SA approves and audits the business's food safety program under the scheme.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA program approval",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Distinct state requirement."
+  },
+  {
+    "id": "CCF-REG.01.02~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.01.02",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "Dairysafe SA conducts regulatory inspections/audits and the business must liaise with it.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA inspection",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.03~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.02.03",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "Dairysafe SA requires mandatory notification/reporting (e.g. incidents, recalls).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA reporting",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.03.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "Dairysafe SA enforces dairy statutory controls (incl. heat treatment / pasteurisation).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA (dairy)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.03.03",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Dairysafe SA may require participation in residue monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA residues",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~sa-dairysafe-current::FSP",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "sa-dairysafe-current::FSP",
+    "version_id": "sa-dairysafe-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Business must comply with the applicable dairy legislation enforced by Dairysafe SA.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "Dairysafe SA legal",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

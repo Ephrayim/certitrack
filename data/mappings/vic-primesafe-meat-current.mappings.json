@@ -1,0 +1,340 @@
+[
+  {
+    "id": "CCF-SAN.01.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via PrimeSafe (VIC)'s accredited food safety program, which must comply with FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (via FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-SAN.02.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via PrimeSafe (VIC)'s accredited food safety program, which must comply with FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (via FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PEST.01.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via PrimeSafe (VIC)'s accredited food safety program, which must comply with FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (via FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PRP.01.02~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via PrimeSafe (VIC)'s accredited food safety program, which must comply with FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (via FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PRP.02.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via PrimeSafe (VIC)'s accredited food safety program, which must comply with FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (via FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-PRP.03.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Required via PrimeSafe (VIC)'s accredited food safety program, which must comply with FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards. Detail is inherited (by reference) rather than specified in the scheme itself.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (via FSANZ 4.2.3 (meat), AS 4696 and Chapter 3 hygiene standards)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Inherited requirement; not an independent scheme clause."
+  },
+  {
+    "id": "CCF-REG.02.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "PrimeSafe (VIC) licenses/accredits meat businesses to operate — its core statutory function.",
+    "direction_note": "A GFSI certificate does not grant this licence.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) licensing",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Distinct state requirement."
+  },
+  {
+    "id": "CCF-REG.02.02~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "PrimeSafe (VIC) approves and audits the business's food safety program under the scheme.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) program approval",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Distinct state requirement."
+  },
+  {
+    "id": "CCF-REG.01.02~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.01.02",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "PrimeSafe (VIC) conducts regulatory inspections/audits and the business must liaise with it.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) inspection",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.03~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.02.03",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "PrimeSafe (VIC) requires mandatory notification/reporting (e.g. incidents, recalls).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) reporting",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.02~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "PrimeSafe (VIC) enforces meat statutory controls (incl. AS 4696 hygienic dressing & inspection).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) (meat)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.03.03",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "PrimeSafe (VIC) may require participation in residue monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) residues",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~vic-primesafe-meat-current::FSP",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "vic-primesafe-meat-current::FSP",
+    "version_id": "vic-primesafe-meat-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Business must comply with the applicable meat legislation enforced by PrimeSafe (VIC).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "PrimeSafe (VIC) legal",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

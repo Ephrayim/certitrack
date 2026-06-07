@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "CCF-ALL.01.01~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "AIB requires identification of allergens handled within operational methods and prerequisite programs.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards, Cat 1 / Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.01.02~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "AIB addresses allergen control operationally but a formal documented cross-contact risk assessment is less prescriptive than the control requires.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards, Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "Operational segregation and scheduling controls for allergens are a core strength of AIB's operational methods category.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards, Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.02~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.02.02",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "Rework/carry-over control is addressed operationally but not as explicitly as the control requires.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards, Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "AIB is strong on cleaning practices (Category 3) but documented validation of allergen cleaning specifically is less prescriptive than the control.",
+    "direction_note": "AIB emphasises cleaning effectiveness; allergen-specific cleaning validation to confirm.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards, Cat 1 / Cat 3",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB requires correct allergen labelling of product as part of operational methods.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards, Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.02~aib-consolidated::Cat1-Allergen",
+    "canonical_id": "CCF-ALL.04.02",
+    "clause_id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 25,
+    "rationale": "Structured precautionary allergen labelling (PAL/VITAL) is not specifically addressed by AIB.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Consolidated Standards",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~aib-consolidated::Cat3-Cleaning",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "aib-consolidated::Cat3-Cleaning",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "AIB Category 3 is highly prescriptive on cleaning: master cleaning schedules and controlled cleaning of equipment and environment.",
+    "direction_note": "AIB cleaning requirements are notably detailed/prescriptive.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 3",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02~aib-consolidated::Cat3-Cleaning",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "aib-consolidated::Cat3-Cleaning",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "AIB requires verification of cleaning effectiveness.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 3",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~aib-consolidated::Cat3-Cleaning",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "aib-consolidated::Cat3-Cleaning",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "AIB is prescriptive on housekeeping/hygienic operating conditions.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 3",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~aib-consolidated::Cat4-IPM",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "aib-consolidated::Cat4-IPM",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "AIB Category 4 (IPM) is a rigorous, prescriptive pest-management programme (devices, exclusion, approved materials/applicators).",
+    "direction_note": "AIB IPM requirements are notably detailed/prescriptive.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 4",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02~aib-consolidated::Cat4-IPM",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "aib-consolidated::Cat4-IPM",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "AIB requires pest monitoring records and trend analysis.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 4",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~aib-consolidated::Cat2-Maintenance",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "aib-consolidated::Cat2-Maintenance",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "AIB Category 2 is highly prescriptive on hygienic design/maintenance of building structure.",
+    "direction_note": "AIB Maintenance for Food Safety is a dedicated, detailed category.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 2",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~aib-consolidated::Cat2-Maintenance",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "aib-consolidated::Cat2-Maintenance",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "AIB Category 2 is highly prescriptive on equipment design and maintenance for food safety.",
+    "direction_note": "AIB Maintenance category sets a high bar.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 2",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02~aib-consolidated::Cat2-Maintenance",
+    "canonical_id": "CCF-PRP.02.02",
+    "clause_id": "aib-consolidated::Cat2-Maintenance",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "AIB Category 2 (Maintenance for Food Safety) is a dedicated, rigorous maintenance programme.",
+    "direction_note": "One of AIB's signature strengths.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 2",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01~aib-consolidated::Cat1-Operational",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "aib-consolidated::Cat1-Operational",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "AIB Category 1 covers receiving and site operational controls.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03~aib-consolidated::Cat1-Operational",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "aib-consolidated::Cat1-Operational",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "AIB Category 1 addresses water/ice use in operations.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~aib-consolidated::Cat1-Operational",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "aib-consolidated::Cat1-Operational",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "AIB Category 1 is prescriptive on storage and stock handling/rotation.",
+    "direction_note": "AIB operational-methods strength.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02~aib-consolidated::Cat1-Operational",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "aib-consolidated::Cat1-Operational",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1 covers shipping/loading practices; transport conditions partly.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03~aib-consolidated::Cat1-Operational",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "aib-consolidated::Cat1-Operational",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB addresses waste handling within operational methods.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.01~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02~aib-consolidated::Cat5-FSP",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 assesses adequacy of the HACCP/food safety program rather than prescribing this step in detail.",
+    "direction_note": "AIB is GMP-focused; HACCP is assessed for adequacy.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Cat 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~aib-consolidated::legal",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "aib-consolidated::legal",
+    "version_id": "aib-consolidated",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 60,
+    "rationale": "AIB requires identifying and complying with applicable legislation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB legal compliance",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01~aib-consolidated::__gap__",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.02.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.01~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~aib-consolidated::fsms",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 5 addresses management of change.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01~aib-consolidated::mgt",
+    "canonical_id": "CCF-MGT.01.01",
+    "clause_id": "aib-consolidated::mgt",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "AIB Category 5 addresses senior management commitment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02~aib-consolidated::mgt",
+    "canonical_id": "CCF-MGT.01.02",
+    "clause_id": "aib-consolidated::mgt",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "AIB Category 5 addresses responsibility, authority & resources.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03~aib-consolidated::mgt",
+    "canonical_id": "CCF-MGT.01.03",
+    "clause_id": "aib-consolidated::mgt",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "AIB Category 5 addresses management review.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01~aib-consolidated::mgt",
+    "canonical_id": "CCF-MGT.02.01",
+    "clause_id": "aib-consolidated::mgt",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "AIB Category 5 addresses food safety culture plan.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-MGT.02.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require culture measurement & improvement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FM.01.01~aib-consolidated::fm",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "aib-consolidated::fm",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses foreign body prevention & detection.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02~aib-consolidated::fm",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "aib-consolidated::fm",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses glass, brittle plastic & sharps control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.01~aib-consolidated::fm",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "aib-consolidated::fm",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses chemical control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02~aib-consolidated::fm",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "aib-consolidated::fm",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "AIB Category 1 addresses microbiological & environmental monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01~aib-consolidated::per",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "aib-consolidated::per",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02~aib-consolidated::per",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "aib-consolidated::per",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.01~aib-consolidated::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "aib-consolidated::per",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1 addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~aib-consolidated::per",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "aib-consolidated::per",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01~aib-consolidated::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "aib-consolidated::op",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "AIB Category 1 addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~aib-consolidated::op",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "aib-consolidated::op",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "AIB Category 1 addresses calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01~aib-consolidated::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "aib-consolidated::op",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "AIB Category 1 addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~aib-consolidated::op",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "aib-consolidated::op",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "AIB Category 1 addresses product release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01~aib-consolidated::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "aib-consolidated::trace",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1/5 addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~aib-consolidated::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "aib-consolidated::trace",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1/5 addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~aib-consolidated::trace",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "aib-consolidated::trace",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1/5 addresses recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02~aib-consolidated::trace",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "aib-consolidated::trace",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1/5 addresses crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.03~aib-consolidated::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "aib-consolidated::trace",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1/5 addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01~aib-consolidated::sup",
+    "canonical_id": "CCF-SUP.01.01",
+    "clause_id": "aib-consolidated::sup",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1 addresses raw material & supplier approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02~aib-consolidated::sup",
+    "canonical_id": "CCF-SUP.01.02",
+    "clause_id": "aib-consolidated::sup",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1 addresses ongoing supplier performance monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01~aib-consolidated::sup",
+    "canonical_id": "CCF-SUP.02.01",
+    "clause_id": "aib-consolidated::sup",
+    "version_id": "aib-consolidated",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "AIB Category 1 addresses incoming material acceptance & verification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02~aib-consolidated::sup",
+    "canonical_id": "CCF-SUP.02.02",
+    "clause_id": "aib-consolidated::sup",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1 addresses outsourced processing & co-manufacturing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03~aib-consolidated::sup",
+    "canonical_id": "CCF-SUP.02.03",
+    "clause_id": "aib-consolidated::sup",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "AIB Category 1 addresses management of services & purchased utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01~aib-consolidated::def",
+    "canonical_id": "CCF-DEF.01.01",
+    "clause_id": "aib-consolidated::def",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AIB Category 1/5 addresses threat assessment & vulnerable points.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.02~aib-consolidated::def",
+    "canonical_id": "CCF-DEF.01.02",
+    "clause_id": "aib-consolidated::def",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AIB Category 1/5 addresses site security & access control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1/5",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.01~aib-consolidated::__gap__",
+    "canonical_id": "CCF-DEF.02.01",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require fraud vulnerability assessment.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.02.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-DEF.02.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require authenticity controls & mitigation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.01.01~aib-consolidated::prod",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "aib-consolidated::prod",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AIB Category 1 addresses raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.02.01~aib-consolidated::__gap__",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.02.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.01~aib-consolidated::prod",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "aib-consolidated::prod",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AIB Category 1 addresses label & artwork control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.02~aib-consolidated::prod",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "aib-consolidated::prod",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AIB Category 1 addresses legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03~aib-consolidated::__gap__",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require claims substantiation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.04~aib-consolidated::prod",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "aib-consolidated::prod",
+    "version_id": "aib-consolidated",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AIB Category 1 addresses packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AIB Category 1",
+        "url": "https://www.aibinternational.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01~aib-consolidated::__gap__",
+    "canonical_id": "CCF-QMS.01.01",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require context of the organization & interested parties (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.01.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-QMS.01.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require qms scope & process approach (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.02.01~aib-consolidated::__gap__",
+    "canonical_id": "CCF-QMS.02.01",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require quality policy & objectives (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.02.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-QMS.02.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require risk-based thinking (quality) (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.01~aib-consolidated::__gap__",
+    "canonical_id": "CCF-QMS.03.01",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require customer focus & satisfaction (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.02~aib-consolidated::__gap__",
+    "canonical_id": "CCF-QMS.03.02",
+    "clause_id": "aib-consolidated::__gap__",
+    "version_id": "aib-consolidated",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "AIB does not specifically require continual improvement of the qms (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

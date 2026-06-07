@@ -1,0 +1,80 @@
+[
+  {
+    "id": "CCF-REG.02.01~wa-food-current::food-act",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "wa-food-current::food-act",
+    "version_id": "wa-food-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "WA (Food Act 2008 / DPIRD-Health) requires food business notification/registration under the Food Act (general, not commodity-specific licensing).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "WA (Food Act 2008 / DPIRD-Health)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.02~wa-food-current::food-act",
+    "canonical_id": "CCF-REG.01.02",
+    "clause_id": "wa-food-current::food-act",
+    "version_id": "wa-food-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 50,
+    "rationale": "WA (Food Act 2008 / DPIRD-Health) conducts food-safety inspection/enforcement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "WA (Food Act 2008 / DPIRD-Health)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~wa-food-current::food-act",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "wa-food-current::food-act",
+    "version_id": "wa-food-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 45,
+    "rationale": "Business must comply with the Food Act and national Code in WA (Food Act 2008 / DPIRD-Health).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "WA (Food Act 2008 / DPIRD-Health)",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

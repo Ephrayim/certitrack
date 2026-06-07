@@ -1,0 +1,2394 @@
+[
+  {
+    "id": "CCF-ALL.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality management standard with no food-safety/allergen requirements.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015 (scope: QMS, not food safety)",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Quality-only standard — entire allergen domain is a gap."
+  },
+  {
+    "id": "CCF-ALL.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.03.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No allergen labelling requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ALL.04.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No precautionary allergen labelling requirements in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no cleaning/sanitation requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-SAN.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No cleaning-verification requirement in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-SAN.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No hygiene/housekeeping requirement in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PEST.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No pest-control requirement in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PEST.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "No pest-monitoring requirement in ISO 9001.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PRP.01.02~iso9001-2015::7.1.3",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "iso9001-2015::7.1.3",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "ISO 9001 7.1.3 requires suitable buildings as infrastructure (quality), but not food-safety hygienic design/flow.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015 7.1.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~iso9001-2015::7.1.3",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "iso9001-2015::7.1.3",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "ISO 9001 7.1.3 requires suitable equipment as infrastructure (quality), not hygienic design.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015 7.1.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02~iso9001-2015::7.1.3",
+    "canonical_id": "CCF-PRP.02.02",
+    "clause_id": "iso9001-2015::7.1.3",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 9001 7.1.3 requires infrastructure to be maintained (quality), overlapping preventive maintenance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001:2015 7.1.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 has no food-safety site/environment requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PRP.01.03~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 has no food-grade utilities requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PRP.03.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 has no food storage-condition requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PRP.03.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 has no food transport-condition requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PRP.03.03~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 has no waste-management (food safety) requirement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.01.03~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.02.03~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.03.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-HACCP.03.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 is a quality standard with no HACCP / food-safety hazard control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.01.01~iso9001-2015::legal",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "iso9001-2015::legal",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 60,
+    "rationale": "ISO 9001 requires identifying and complying with applicable legislation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 legal compliance",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.01~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~iso9001-2015::fsms",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "iso9001-2015::fsms",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "ISO 9001 7.5/9.2/10 addresses management of change.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.5/9.2/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01~iso9001-2015::mgt",
+    "canonical_id": "CCF-MGT.01.01",
+    "clause_id": "iso9001-2015::mgt",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO 9001 5/9.3 addresses senior management commitment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 5/9.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02~iso9001-2015::mgt",
+    "canonical_id": "CCF-MGT.01.02",
+    "clause_id": "iso9001-2015::mgt",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO 9001 5/9.3 addresses responsibility, authority & resources.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 5/9.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03~iso9001-2015::mgt",
+    "canonical_id": "CCF-MGT.01.03",
+    "clause_id": "iso9001-2015::mgt",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO 9001 5/9.3 addresses management review.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 5/9.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-MGT.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require food safety culture plan.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-MGT.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-MGT.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require culture measurement & improvement.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FM.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require foreign body prevention & detection (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FM.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require glass, brittle plastic & sharps control (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FM.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require chemical control (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FM.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require microbiological & environmental monitoring (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PER.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PER.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PER.02.01~iso9001-2015::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "iso9001-2015::per",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 9001 7.2 addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.2",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~iso9001-2015::per",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "iso9001-2015::per",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "ISO 9001 7.2 addresses visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 7.2",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01~iso9001-2015::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "iso9001-2015::op",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 8.1/7.1.5/8.6/8.7 addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.1/7.1.5/8.6/8.7",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~iso9001-2015::op",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "iso9001-2015::op",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 8.1/7.1.5/8.6/8.7 addresses calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.1/7.1.5/8.6/8.7",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01~iso9001-2015::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "iso9001-2015::op",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 8.1/7.1.5/8.6/8.7 addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.1/7.1.5/8.6/8.7",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~iso9001-2015::op",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "iso9001-2015::op",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 85,
+    "rationale": "ISO 9001 8.1/7.1.5/8.6/8.7 addresses product release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.1/7.1.5/8.6/8.7",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01~iso9001-2015::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "iso9001-2015::trace",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 35,
+    "rationale": "ISO 9001 8.5.2/10.2 addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.5.2/10.2",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~iso9001-2015::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "iso9001-2015::trace",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "ISO 9001 8.5.2/10.2 addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.5.2/10.2",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-TRACE.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-TRACE.02.03~iso9001-2015::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "iso9001-2015::trace",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 55,
+    "rationale": "ISO 9001 8.5.2/10.2 addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.5.2/10.2",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01~iso9001-2015::sup",
+    "canonical_id": "CCF-SUP.01.01",
+    "clause_id": "iso9001-2015::sup",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 9001 8.4 addresses raw material & supplier approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.4",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02~iso9001-2015::sup",
+    "canonical_id": "CCF-SUP.01.02",
+    "clause_id": "iso9001-2015::sup",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 9001 8.4 addresses ongoing supplier performance monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.4",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01~iso9001-2015::sup",
+    "canonical_id": "CCF-SUP.02.01",
+    "clause_id": "iso9001-2015::sup",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 9001 8.4 addresses incoming material acceptance & verification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.4",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02~iso9001-2015::sup",
+    "canonical_id": "CCF-SUP.02.02",
+    "clause_id": "iso9001-2015::sup",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "ISO 9001 8.4 addresses outsourced processing & co-manufacturing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.4",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03~iso9001-2015::sup",
+    "canonical_id": "CCF-SUP.02.03",
+    "clause_id": "iso9001-2015::sup",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 80,
+    "rationale": "ISO 9001 8.4 addresses management of services & purchased utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.4",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-DEF.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require threat assessment & vulnerable points (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-DEF.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require site security & access control (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-DEF.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require fraud vulnerability assessment (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-DEF.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-DEF.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require authenticity controls & mitigation (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.01.01~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "ISO 9001 8.3 addresses raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 9001 8.3 addresses customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.01~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "equivalent",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 75,
+    "rationale": "ISO 9001 8.3 addresses product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.02~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 9001 8.3 addresses shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.01~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 9001 8.3 addresses label & artwork control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.03~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 9001 8.3 addresses claims substantiation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.04~iso9001-2015::prod",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "iso9001-2015::prod",
+    "version_id": "iso9001-2015",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "ISO 9001 8.3 addresses packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.3",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01~iso9001-2015::qms",
+    "canonical_id": "CCF-QMS.01.01",
+    "clause_id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "match_type": "broader",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 95,
+    "rationale": "ISO 9001 4/5/6/9/10 addresses context of the organization & interested parties.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 4/5/6/9/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.02~iso9001-2015::qms",
+    "canonical_id": "CCF-QMS.01.02",
+    "clause_id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "match_type": "broader",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 95,
+    "rationale": "ISO 9001 4/5/6/9/10 addresses qms scope & process approach.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 4/5/6/9/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.01~iso9001-2015::qms",
+    "canonical_id": "CCF-QMS.02.01",
+    "clause_id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "match_type": "broader",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 95,
+    "rationale": "ISO 9001 4/5/6/9/10 addresses quality policy & objectives.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 4/5/6/9/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.02.02~iso9001-2015::qms",
+    "canonical_id": "CCF-QMS.02.02",
+    "clause_id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "match_type": "broader",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 95,
+    "rationale": "ISO 9001 4/5/6/9/10 addresses risk-based thinking (quality).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 4/5/6/9/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.01~iso9001-2015::qms",
+    "canonical_id": "CCF-QMS.03.01",
+    "clause_id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "match_type": "broader",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 95,
+    "rationale": "ISO 9001 4/5/6/9/10 addresses customer focus & satisfaction.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 4/5/6/9/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.03.02~iso9001-2015::qms",
+    "canonical_id": "CCF-QMS.03.02",
+    "clause_id": "iso9001-2015::qms",
+    "version_id": "iso9001-2015",
+    "match_type": "broader",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 95,
+    "rationale": "ISO 9001 4/5/6/9/10 addresses continual improvement of the qms.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 4/5/6/9/10",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.01~iso9001-2015::cust",
+    "canonical_id": "CCF-CUST.01.01",
+    "clause_id": "iso9001-2015::cust",
+    "version_id": "iso9001-2015",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 30,
+    "rationale": "ISO 9001 8.2/9.1.2 addresses retailer/qsr additional requirements & kpis.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "ISO 9001 8.2/9.1.2",
+        "url": "https://www.iso.org/standard/62085.html",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-CUST.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require ethical & responsible sourcing.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-CUST.02.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-CUST.02.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require sensory / organoleptic evaluation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-CUST.02.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-CUST.02.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require critical-to-quality attributes & defect standards.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.01~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ENV.01.01",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require environmental management & resource use (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.02~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ENV.01.02",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require food loss & waste reduction (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.03~iso9001-2015::__gap__",
+    "canonical_id": "CCF-ENV.01.03",
+    "clause_id": "iso9001-2015::__gap__",
+    "version_id": "iso9001-2015",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 0,
+    "rationale": "ISO 9001 does not specifically require animal welfare (where applicable) (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

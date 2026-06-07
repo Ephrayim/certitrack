@@ -1,0 +1,444 @@
+[
+  {
+    "id": "CCF-ALL.01.01~wws-wse-2024::ALLERGEN",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "wws-wse-2024::ALLERGEN",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: WSE expected to require allergen identification atop GFSI baseline. Unverified until standard supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from WSE public description",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": "Fill when Woolworths WSE is supplied."
+  },
+  {
+    "id": "CCF-ALL.02.01~wws-wse-2024::ALLERGEN",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "wws-wse-2024::ALLERGEN",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: WSE expected to require allergen cross-contact controls.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from WSE public description",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~wws-wse-2024::ALLERGEN",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "wws-wse-2024::ALLERGEN",
+    "version_id": "wws-wse-2024",
+    "match_type": "related",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: WSE likely addresses allergen cleaning validation via its GFSI baseline.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~wws-wse-2024::ALLERGEN",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "wws-wse-2024::ALLERGEN",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: WSE expected to require allergen labelling (+ Woolworths spec approval).",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~wws-wse-2024::SANITATION",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "wws-wse-2024::SANITATION",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Woolworths WSE",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~wws-wse-2024::SANITATION",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "wws-wse-2024::SANITATION",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Woolworths WSE",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~wws-wse-2024::PEST",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "wws-wse-2024::PEST",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Woolworths WSE",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~wws-wse-2024::PRP",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "wws-wse-2024::PRP",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Woolworths WSE",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~wws-wse-2024::PRP",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "wws-wse-2024::PRP",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Woolworths WSE",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~wws-wse-2024::PRP",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "wws-wse-2024::PRP",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require this via its GFSI baseline + overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Inferred from Woolworths WSE",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.01~wws-wse-2024::cust",
+    "canonical_id": "CCF-CUST.01.01",
+    "clause_id": "wws-wse-2024::cust",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require retailer/qsr additional requirements & kpis via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Woolworths WSE WSE overlay",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.01.02~wws-wse-2024::cust",
+    "canonical_id": "CCF-CUST.01.02",
+    "clause_id": "wws-wse-2024::cust",
+    "version_id": "wws-wse-2024",
+    "match_type": "equivalent",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require ethical & responsible sourcing via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Woolworths WSE WSE overlay",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02.01~wws-wse-2024::cust",
+    "canonical_id": "CCF-CUST.02.01",
+    "clause_id": "wws-wse-2024::cust",
+    "version_id": "wws-wse-2024",
+    "match_type": "related",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require sensory / organoleptic evaluation via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Woolworths WSE WSE overlay",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-CUST.02.02~wws-wse-2024::cust",
+    "canonical_id": "CCF-CUST.02.02",
+    "clause_id": "wws-wse-2024::cust",
+    "version_id": "wws-wse-2024",
+    "match_type": "related",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require critical-to-quality attributes & defect standards via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Woolworths WSE WSE overlay",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.01~wws-wse-2024::env",
+    "canonical_id": "CCF-ENV.01.01",
+    "clause_id": "wws-wse-2024::env",
+    "version_id": "wws-wse-2024",
+    "match_type": "partial",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require environmental management & resource use via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Woolworths WSE Sustainability overlay",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.02~wws-wse-2024::env",
+    "canonical_id": "CCF-ENV.01.02",
+    "clause_id": "wws-wse-2024::env",
+    "version_id": "wws-wse-2024",
+    "match_type": "partial",
+    "strictness": "unknown",
+    "confidence": "unverified",
+    "coverage_pct": null,
+    "rationale": "PLACEHOLDER: Woolworths WSE expected to require food loss & waste reduction via its overlay; unverified until supplied.",
+    "direction_note": null,
+    "verification_status": "placeholder",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "ai-inference",
+        "reference": "Woolworths WSE Sustainability overlay",
+        "url": "https://www.wsupplierexcellence.com.au/",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ENV.01.03~wws-wse-2024::__gap__",
+    "canonical_id": "CCF-ENV.01.03",
+    "clause_id": "wws-wse-2024::__gap__",
+    "version_id": "wws-wse-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 0,
+    "rationale": "Woolworths WSE does not specifically require animal welfare (where applicable).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

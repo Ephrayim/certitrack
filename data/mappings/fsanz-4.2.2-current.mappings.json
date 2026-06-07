@@ -1,0 +1,54 @@
+[
+  {
+    "id": "CCF-REG.03.02~fsanz-4.2.2-current::poultry-ppp",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "fsanz-4.2.2-current::poultry-ppp",
+    "version_id": "fsanz-4.2.2-current",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "high",
+    "coverage_pct": 70,
+    "rationale": "FSANZ 4.2.2 covers poultry meat statutory controls (subset of meat domain).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.2",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.02~fsanz-4.2.2-current::poultry-ppp",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "fsanz-4.2.2-current::poultry-ppp",
+    "version_id": "fsanz-4.2.2-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 4.2.2 requires a documented food safety program for poultry.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 4.2.2",
+        "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  }
+]

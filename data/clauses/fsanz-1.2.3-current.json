@@ -1,0 +1,53 @@
+[
+  {
+    "id": "fsanz-1.2.3-current::1.2.3-allergen",
+    "version_id": "fsanz-1.2.3-current",
+    "parent_id": null,
+    "clause_ref": "1.2.3",
+    "title": "Mandatory allergen declaration",
+    "text": null,
+    "requirement_summary": "Foods containing declarable allergens must declare them in a specified, plain-English format (Plan for Allergen Labelling / PEAL): in the ingredient list and a summary statement, using required allergen names and formatting.",
+    "depth": 0,
+    "is_fundamental": true,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "labelling",
+      "declaration",
+      "PEAL"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ Food Standards Code, Standard 1.2.3 — Information requirements: warning/advisory statements and declarations",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "fsanz-1.2.3-current::prod-label",
+    "version_id": "fsanz-1.2.3-current",
+    "parent_id": null,
+    "clause_ref": "1.2.3 + labelling",
+    "title": "Legal labelling & mandatory declarations",
+    "text": null,
+    "requirement_summary": "FSANZ labelling standards mandate legal labelling, mandatory declarations and substantiation of claims.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 1.2.3 1.2.3 + labelling",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "CCF-REG.03.02~as4696-2023::meat-hygiene",
+    "canonical_id": "CCF-REG.03.02",
+    "clause_id": "as4696-2023::meat-hygiene",
+    "version_id": "as4696-2023",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "medium",
+    "coverage_pct": 90,
+    "rationale": "AS 4696 is the detailed statutory meat-hygiene standard (inspection, dressing).",
+    "direction_note": "AS 4696 is highly prescriptive on meat hygiene.",
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AS 4696:2023",
+        "url": "https://store.standards.org.au/product/as-4696-2023",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.04~as4696-2023::meat-hygiene",
+    "canonical_id": "CCF-REG.03.04",
+    "clause_id": "as4696-2023::meat-hygiene",
+    "version_id": "as4696-2023",
+    "match_type": "related",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 50,
+    "rationale": "AS 4696 is mandated for export-registered meat establishments.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AS 4696:2023",
+        "url": "https://store.standards.org.au/product/as-4696-2023",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.03.03~as4696-2023::meat-hygiene",
+    "canonical_id": "CCF-REG.03.03",
+    "clause_id": "as4696-2023::meat-hygiene",
+    "version_id": "as4696-2023",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "low",
+    "coverage_pct": 40,
+    "rationale": "AS 4696 addresses contamination/residue aspects of meat hygiene.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "AS 4696:2023",
+        "url": "https://store.standards.org.au/product/as-4696-2023",
+        "retrieved_date": null,
+        "confidence_contribution": "lowers"
+      }
+    ],
+    "notes": null
+  }
+]

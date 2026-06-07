@@ -1,0 +1,396 @@
+[
+  {
+    "id": "aib-consolidated::Cat1-Allergen",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Cat 1 / Cat 5 — Allergen Mgmt",
+    "title": "Allergen management (Operational Methods & Prerequisite Programs)",
+    "text": null,
+    "requirement_summary": "AIB addresses allergen management within Category 1 (Operational Methods & Personnel Practices) and Category 5 (Adequacy of Prerequisite & Food Safety Programs): identifying allergens handled, controlling cross-contact through operational and cleaning practices, and ensuring correct allergen labelling. As a GMP/inspection standard, formal cross-contact risk assessment, documented allergen cleaning validation and structured precautionary (PAL) labelling are less prescriptive than in GFSI schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "GMP",
+      "operational methods"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB International Consolidated Standards for Inspection — Category 1 (Operational Methods & Personnel Practices) and Category 5 (Prerequisite & Food Safety Programs); exact section to verify against the current standard",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::Cat3-Cleaning",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 3",
+    "title": "Cleaning Practices",
+    "text": null,
+    "requirement_summary": "AIB Category 3 (Cleaning Practices) requires master cleaning schedules, effective cleaning of equipment and the environment, control of cleaning tools, equipment and chemicals, and verification of cleaning — one of the most prescriptive areas of the AIB standard.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "cleaning",
+      "GMP"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Consolidated Standards, Category 3 (Cleaning Practices)",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::Cat4-IPM",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 4",
+    "title": "Integrated Pest Management",
+    "text": null,
+    "requirement_summary": "AIB Category 4 (Integrated Pest Management) requires a comprehensive IPM programme: monitoring devices and records, prevention/exclusion, approved materials and licensed applicators, and trend analysis — one of the most prescriptive areas of the AIB standard.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "pest",
+      "IPM"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Consolidated Standards, Category 4 (Integrated Pest Management)",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::Cat2-Maintenance",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 2",
+    "title": "Maintenance for Food Safety",
+    "text": null,
+    "requirement_summary": "AIB Category 2 (Maintenance for Food Safety) is a dedicated, highly prescriptive category requiring hygienic design and maintenance of building structure and equipment, control of maintenance activities and tools, and prevention of maintenance-related contamination.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "maintenance",
+      "equipment",
+      "building"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Consolidated Standards, Category 2 (Maintenance for Food Safety)",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::Cat1-Operational",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1",
+    "title": "Operational Methods & Personnel Practices",
+    "text": null,
+    "requirement_summary": "AIB Category 1 (Operational Methods & Personnel Practices) covers receiving, storage and handling, operational controls, water/ice use, and product protection during operations — a core, prescriptive area of the AIB standard.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "operational",
+      "storage",
+      "receiving"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Consolidated Standards, Category 1 (Operational Methods & Personnel Practices)",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::Cat5-FSP",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 5",
+    "title": "Adequacy of Prerequisite and Food Safety Programs",
+    "text": null,
+    "requirement_summary": "AIB Category 5 assesses the adequacy of the prerequisite and food safety programs, including whether a HACCP/food safety plan exists and is implemented and effective. AIB assesses adequacy rather than prescribing each HACCP step.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "haccp",
+      "food safety program"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Consolidated Standards, Category 5",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::legal",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "AIB requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB — legal compliance requirement",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "aib-consolidated::fsms",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 5",
+    "title": "Adequacy of prerequisite & food safety programs",
+    "text": null,
+    "requirement_summary": "AIB Category 5 assesses whether the prerequisite and food safety programs (incl. documentation and records) are adequate and implemented.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 5",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::mgt",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 5",
+    "title": "Management commitment via programs",
+    "text": null,
+    "requirement_summary": "AIB assesses management commitment as part of the adequacy of programs, less prescriptively than a dedicated leadership clause.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 5",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "aib-consolidated::fm",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1",
+    "title": "Foreign material & contamination control (operational)",
+    "text": null,
+    "requirement_summary": "AIB Category 1 operational methods address foreign-material and contamination control during operations.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::per",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1",
+    "title": "Personnel practices",
+    "text": null,
+    "requirement_summary": "AIB Category 1 (Operational Methods & Personnel Practices) covers personal hygiene and practices; training assessed via Cat 5.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::op",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1",
+    "title": "Operational methods",
+    "text": null,
+    "requirement_summary": "AIB Category 1 covers operational process controls; calibration and formal release are addressed less prescriptively.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::trace",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1/5",
+    "title": "Traceability & recall (assessed)",
+    "text": null,
+    "requirement_summary": "AIB assesses traceability and recall capability within operational methods and program adequacy.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1/5",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::sup",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1",
+    "title": "Receiving & material control",
+    "text": null,
+    "requirement_summary": "AIB Category 1 covers receiving and incoming-material control; formal supplier approval/monitoring assessed via Cat 5.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "aib-consolidated::def",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1/5",
+    "title": "Security & defense (assessed)",
+    "text": null,
+    "requirement_summary": "AIB addresses site security and food-defense awareness within operational methods/program adequacy, less prescriptively than dedicated TACCP/VACCP.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "def"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1/5",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "aib-consolidated::prod",
+    "version_id": "aib-consolidated",
+    "parent_id": null,
+    "clause_ref": "Category 1",
+    "title": "Labelling & packaging control (operational)",
+    "text": null,
+    "requirement_summary": "AIB addresses labelling/packaging accuracy within operational methods; product development and claims are not core.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AIB Category 1",
+      "url": "https://www.aibinternational.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

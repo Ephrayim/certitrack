@@ -1,0 +1,468 @@
+[
+  {
+    "id": "codex-2020::7.2.5",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "7.2.5",
+    "title": "Allergen management",
+    "text": null,
+    "requirement_summary": "Under control of operation, establishments identify allergens present and control allergen cross-contamination through the process (segregation, scheduling, cleaning), so that products are safe for allergic consumers.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "cross-contamination",
+      "control of operation"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev. 2020, Section 7 (Control of operation) — allergen management (exact sub-clause number to verify against source)",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::8.4",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "8.4",
+    "title": "Product information — allergen labelling",
+    "text": null,
+    "requirement_summary": "Products carry clear information, including allergen labelling, so the next person in the food chain and the consumer can handle, store and use the product safely.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "allergen",
+      "labelling",
+      "product information"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev. 2020, Section 8 (Product information and consumer awareness) — labelling (exact sub-clause to verify)",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::5-cleaning",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "5 (cleaning & disinfection)",
+    "title": "Maintenance, cleaning and disinfection",
+    "text": null,
+    "requirement_summary": "Codex Section 5 requires establishments to be maintained and to operate cleaning and disinfection programmes that remove food residues and soil that could be a source of contamination, with methods and frequency suited to the operation and effectiveness verified.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "cleaning",
+      "disinfection"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Section 5 (verify exact sub-clause)",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::5-pest",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "5 (pest control)",
+    "title": "Pest control",
+    "text": null,
+    "requirement_summary": "Codex Section 5 requires pest control: denying pests access and harbourage, monitoring for pest activity, and dealing with infestations without compromising food safety.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "pest"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Section 5 (verify exact sub-clause)",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::3-design",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "3",
+    "title": "Establishment — design of facilities and equipment",
+    "text": null,
+    "requirement_summary": "Codex Section 3 requires establishments to be located, designed and constructed to minimise contamination: suitable location, internal design and layout for hygienic operation, adequate equipment, and facilities including water supply, drainage and waste, ventilation, lighting and temperature control.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "premises",
+      "design",
+      "equipment",
+      "utilities"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Section 3",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::5-maintenance",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "5 (maintenance)",
+    "title": "Establishment maintenance",
+    "text": null,
+    "requirement_summary": "Codex Section 5 requires premises, equipment and facilities to be kept in an appropriate state of repair and condition to function as intended and prevent contamination.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "maintenance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Section 5 (maintenance)",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::7-storage",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "7 (storage)",
+    "title": "Control of operation — storage conditions",
+    "text": null,
+    "requirement_summary": "Codex requires materials and products to be stored under conditions (temperature, humidity, segregation) that protect against deterioration and contamination, with stock rotation.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "storage"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Section 7 (storage)",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::9-transport",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "9",
+    "title": "Transportation",
+    "text": null,
+    "requirement_summary": "Codex Section 9 requires conveyances and bulk containers to be designed, maintained and used so that product is protected during transport, including temperature control where required.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "transport"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Section 9",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::HACCP",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "Chapter 2 (HACCP)",
+    "title": "HACCP system and guidelines for its application",
+    "text": null,
+    "requirement_summary": "Codex Chapter 2 sets out the HACCP system: the 12 application steps and 7 principles (assemble team, describe product/use, construct & verify flow diagram, hazard analysis, determine CCPs, establish critical limits, monitoring, corrective action, validation & verification, documentation). This is the definitional source for HACCP.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "haccp",
+      "ccp"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex CXC 1-1969 Rev.2020, Chapter 2 (HACCP)",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "raises"
+    }
+  },
+  {
+    "id": "codex-2020::legal",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "Codex requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex — legal compliance requirement",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::fsms",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "documentation",
+    "title": "Documentation and records",
+    "text": null,
+    "requirement_summary": "Codex requires appropriate documentation and records of operations sufficient to verify control, but is not a full management-system standard.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex documentation",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::mgt",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "management commitment",
+    "title": "Management commitment & food safety culture",
+    "text": null,
+    "requirement_summary": "Codex (2020) introduced management commitment and food safety culture as foundations of food hygiene.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex management commitment",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::fm",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "control of operation",
+    "title": "Contamination prevention",
+    "text": null,
+    "requirement_summary": "Codex requires prevention of physical, chemical and microbiological contamination during operations.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex control of operation",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::per",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "Section 4/6",
+    "title": "Personal hygiene & training",
+    "text": null,
+    "requirement_summary": "Codex Section 6 (personal hygiene incl. health, cleanliness, behaviour, visitors) and Section 4 (training & competence).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex Section 4/6",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::op",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "Section 7",
+    "title": "Control of operation",
+    "text": null,
+    "requirement_summary": "Codex Section 7 (control of operation) covers process control of key parameters; release/calibration are less prescriptive.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex Section 7",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::trace",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "Section 5.8/recall",
+    "title": "Product identification, traceability & recall",
+    "text": null,
+    "requirement_summary": "Codex requires product identification, traceability, and recall procedures to remove unsafe food from the market.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex Section 5.8/recall",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::sup",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "incoming materials",
+    "title": "Incoming material requirements",
+    "text": null,
+    "requirement_summary": "Codex requires incoming materials to be inspected/sorted and to meet specifications before use; formal supplier-approval programmes are less prescriptive.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex incoming materials",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "codex-2020::def",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "food defense",
+    "title": "Food defense (limited)",
+    "text": null,
+    "requirement_summary": "Codex addresses control of intentional/economically motivated adulteration only at a high level; no detailed TACCP/VACCP method.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "def"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex food defense",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "codex-2020::prod",
+    "version_id": "codex-2020",
+    "parent_id": null,
+    "clause_ref": "Section 8",
+    "title": "Product information & consumer awareness",
+    "text": null,
+    "requirement_summary": "Codex Section 8 requires product information/labelling so the next handler/consumer can handle the product safely.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Codex Section 8",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

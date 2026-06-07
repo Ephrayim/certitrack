@@ -1,0 +1,492 @@
+[
+  {
+    "id": "fssc-v6::2.5.6",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "2.5.6",
+    "title": "Management of allergens",
+    "text": null,
+    "requirement_summary": "FSSC additional requirement: the organisation has a documented allergen management plan including risk assessment, controls (validation/verification of measures), and management of finished-product allergen labelling — layered on top of ISO 22000.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "allergen",
+      "FSSC additional requirement"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC 22000 v6, Additional Requirement 2.5.6 Management of allergens (heading public; detailed text in scheme document)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::22002-1.11",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §11",
+    "title": "Cleaning and sanitizing (PRP)",
+    "text": null,
+    "requirement_summary": "Through ISO/TS 22002-1 (required by FSSC 22000), cleaning and sanitizing programmes are established to remove soil and control microbiological hazards in the environment and on equipment, and their suitability and effectiveness are monitored.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "cleaning",
+      "sanitation",
+      "PRP"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO/TS 22002-1:2009 §11, via FSSC 22000 v6",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::22002-1.12",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §12",
+    "title": "Pest control (PRP)",
+    "text": null,
+    "requirement_summary": "Through ISO/TS 22002-1 (required by FSSC 22000), pest control programmes prevent, monitor and address pest activity in the establishment.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "pest",
+      "PRP"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO/TS 22002-1:2009 §12, via FSSC 22000 v6",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::22002-1.4",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §4",
+    "title": "Construction and layout of buildings (PRP)",
+    "text": null,
+    "requirement_summary": "Via ISO/TS 22002-1 (required by FSSC), buildings are designed, constructed and maintained to suit the operations, including internal layout, flow and the site/external environment, and waste handling.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "construction",
+      "layout"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO/TS 22002-1 §4-5, via FSSC v6",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::22002-1.6",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §6",
+    "title": "Utilities — air, water, energy (PRP)",
+    "text": null,
+    "requirement_summary": "Via ISO/TS 22002-1 (required by FSSC), utilities (water, air, energy) supplied to and used in processing are controlled to minimise contamination risk.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "utilities",
+      "water",
+      "air"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO/TS 22002-1 §6, via FSSC v6",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::22002-1.8",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §8",
+    "title": "Equipment suitability, cleaning and maintenance (PRP)",
+    "text": null,
+    "requirement_summary": "Via ISO/TS 22002-1 (required by FSSC), equipment in contact with food is hygienically designed and a maintenance programme preserves its food-safety performance.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "equipment",
+      "maintenance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO/TS 22002-1 §8, via FSSC v6",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::22002-1.16",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §16",
+    "title": "Storage and transport (PRP)",
+    "text": null,
+    "requirement_summary": "Via ISO/TS 22002-1 (required by FSSC), materials and products are stored and transported under conditions that prevent contamination and deterioration.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "storage",
+      "transport"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO/TS 22002-1 §16, via FSSC v6",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::iso22000-8",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "via ISO 22000 cl 8",
+    "title": "Hazard control (HACCP) via ISO 22000",
+    "text": null,
+    "requirement_summary": "FSSC 22000 requires the ISO 22000 hazard-control (HACCP) system in clause 8; FSSC adds no separate HACCP requirement.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "haccp"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC 22000 v6 via ISO 22000:2018 clause 8",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::legal",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "FSSC 22000 requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC 22000 — legal compliance requirement",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::fsms",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO 22000 cl 4/7/9/10",
+    "title": "Management system (documented info, audit, improvement)",
+    "text": null,
+    "requirement_summary": "Via ISO 22000, FSSC requires documented information (7.5), internal audit (9.2), nonconformity & corrective action (10) and improvement.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO 22000 cl 4/7/9/10 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::mgt",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO 22000 cl 5 + culture",
+    "title": "Leadership & food safety culture",
+    "text": null,
+    "requirement_summary": "Via ISO 22000 clause 5 plus the FSSC food safety/quality culture requirement: leadership, commitment, responsibilities, review and culture.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO 22000 cl 5 + culture (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::fm",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §10 + 2.5.7",
+    "title": "Contamination prevention & environmental monitoring",
+    "text": null,
+    "requirement_summary": "Via ISO/TS 22002-1 §10 (cross-contamination) and FSSC 2.5.7 (environmental monitoring).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO/TS 22002-1 §10 + 2.5.7 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::per",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO/TS 22002-1 §13",
+    "title": "Personal hygiene",
+    "text": null,
+    "requirement_summary": "Via ISO/TS 22002-1 §13 (personal hygiene & employee facilities) plus ISO 22000 competence requirements.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO/TS 22002-1 §13 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::op",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO 22000 cl 8",
+    "title": "Operation, monitoring & control of nonconformity",
+    "text": null,
+    "requirement_summary": "Via ISO 22000 clause 8: operational control, control of monitoring & measuring, and handling of nonconforming product/processes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO 22000 cl 8 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::trace",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO 22000 8.3/8.4",
+    "title": "Traceability & emergency preparedness",
+    "text": null,
+    "requirement_summary": "Via ISO 22000: traceability (8.3) and emergency preparedness/response (8.4); recall handled within control of nonconformity.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO 22000 8.3/8.4 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::sup",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "2.5.1 + ISO 22000 7.1.6",
+    "title": "Management of services & purchased materials",
+    "text": null,
+    "requirement_summary": "FSSC 2.5.1 (management of services & purchased materials) plus ISO 22000 control of externally provided processes/products/services.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 2.5.1 + ISO 22000 7.1.6 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::def",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "2.5.3/2.5.4",
+    "title": "Food defense & food fraud mitigation",
+    "text": null,
+    "requirement_summary": "FSSC additional requirements 2.5.3 (food defense) and 2.5.4 (food fraud mitigation).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "def"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 2.5.3/2.5.4 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::prod",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "2.5.2/2.5.8",
+    "title": "Product labelling & formulation/design",
+    "text": null,
+    "requirement_summary": "FSSC 2.5.2 (product labelling & printed materials) and 2.5.8 (formulation/product design).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 2.5.2/2.5.8 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::qms",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "ISO 22000 4/6/10 + 2.5.9",
+    "title": "Context, improvement & quality control",
+    "text": null,
+    "requirement_summary": "Via ISO 22000 (context/planning/improvement) plus FSSC 2.5.9 quality control; customer-satisfaction management is not required.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "qms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 ISO 22000 4/6/10 + 2.5.9 (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fssc-v6::env",
+    "version_id": "fssc-v6",
+    "parent_id": null,
+    "clause_ref": "Food loss & waste",
+    "title": "Food loss and waste",
+    "text": null,
+    "requirement_summary": "FSSC v6 includes a food-loss-and-waste additional requirement; broader environmental management and animal welfare are not in scope.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "env"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSSC v6 Food loss & waste (heading public; text proprietary)",
+      "url": "https://www.fssc.com/",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

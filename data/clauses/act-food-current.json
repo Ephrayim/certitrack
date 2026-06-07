@@ -1,0 +1,27 @@
+[
+  {
+    "id": "act-food-current::food-act",
+    "version_id": "act-food-current",
+    "parent_id": null,
+    "clause_ref": "Food Act regime",
+    "title": "General food business regulation (Food Act)",
+    "text": null,
+    "requirement_summary": "ACT (Food Act 2001 / ACT Health) regulates food businesses under the general Food Act (notification/registration, inspection, enforcement) and applies the national FSANZ standards; there is no dedicated state dairy/meat scheme, so commodity-specific controls are inherited from FSANZ 4.2.x.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "licensing",
+      "food act"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ACT (Food Act 2001 / ACT Health)",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

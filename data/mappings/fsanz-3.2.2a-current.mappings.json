@@ -1,0 +1,106 @@
+[
+  {
+    "id": "CCF-PER.01.01~fsanz-3.2.2a-current::__gap__",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "fsanz-3.2.2a-current::__gap__",
+    "version_id": "fsanz-3.2.2a-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2A does not specifically require personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PER.01.02~fsanz-3.2.2a-current::__gap__",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "fsanz-3.2.2a-current::__gap__",
+    "version_id": "fsanz-3.2.2a-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2A does not specifically require health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PER.02.01~fsanz-3.2.2a-current::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "fsanz-3.2.2a-current::per",
+    "version_id": "fsanz-3.2.2a-current",
+    "match_type": "equivalent",
+    "strictness": "clause-stricter",
+    "confidence": "high",
+    "coverage_pct": 80,
+    "rationale": "FSANZ 3.2.2A 3.2.2A addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "FSANZ 3.2.2A 3.2.2A",
+        "url": "https://www.foodstandards.gov.au/food-standards-code",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~fsanz-3.2.2a-current::__gap__",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "fsanz-3.2.2a-current::__gap__",
+    "version_id": "fsanz-3.2.2a-current",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "FSANZ 3.2.2A does not specifically require visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

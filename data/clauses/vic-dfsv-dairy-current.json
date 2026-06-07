@@ -1,0 +1,28 @@
+[
+  {
+    "id": "vic-dfsv-dairy-current::FSP",
+    "version_id": "vic-dfsv-dairy-current",
+    "parent_id": null,
+    "clause_ref": "Accredited food safety program",
+    "title": "Accredited food safety program & regulatory requirements",
+    "text": null,
+    "requirement_summary": "Dairy Food Safety Victoria licenses/accredits dairy businesses and requires a documented, audited food safety program that gives effect to FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards. Cleaning, pest, premises, equipment and storage controls are required through that program rather than by standalone clauses in the scheme.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "dairy",
+      "food safety program",
+      "licensing"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Dairy Food Safety Victoria — accredited food safety program (gives effect to FSANZ 4.2.4 (dairy) and Chapter 3 hygiene standards)",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

@@ -1,0 +1,319 @@
+[
+  {
+    "id": "iso22000-2018::8.5.1.4",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.5.1.4",
+    "title": "Hazard identification (incl. allergens) and acceptable levels",
+    "text": null,
+    "requirement_summary": "Allergens are treated as a hazard within the hazard analysis: identified at each step and controlled through the food safety plan. ISO 22000 has no dedicated allergen-management clause and no specific allergen labelling requirement.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "allergen",
+      "hazard analysis"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000:2018, clause 8.5 (hazard analysis); allergens addressed as a hazard. Clause heading public; text purchased.",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::8.2-prp",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.2",
+    "title": "Prerequisite programmes (PRPs)",
+    "text": null,
+    "requirement_summary": "ISO 22000 requires PRPs to be established, implemented and maintained to control food safety hazards in the working environment; cleaning/sanitation and pest control are expected PRPs but ISO 22000 does not prescribe their detail (detail comes from the ISO/TS 22002 series).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "PRP",
+      "cleaning",
+      "pest"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000:2018, clause 8.2",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::8.5-haccp",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.5",
+    "title": "Hazard analysis and hazard control plan",
+    "text": null,
+    "requirement_summary": "ISO 22000 clause 8.5 covers hazard analysis and the hazard control plan (CCPs and OPRPs), including validation, monitoring and verification of control measures.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "haccp",
+      "hazard control"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000:2018, clause 8.5",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::legal",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "legal compliance",
+    "title": "Compliance with applicable legislation",
+    "text": null,
+    "requirement_summary": "ISO 22000 requires the organisation to identify and comply with applicable food-safety and other legislation, but does not impose Australian statutory licensing or commodity (dairy/meat) schemes.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "legal",
+      "compliance"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 — legal compliance requirement",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::fsms",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "4/7.5/9.2/10",
+    "title": "Management system requirements",
+    "text": null,
+    "requirement_summary": "ISO 22000 (Annex SL) requires QMS-style controls: documented information, internal audit, nonconformity & corrective action, improvement.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fsms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 4/7.5/9.2/10 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::mgt",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "5/9.3",
+    "title": "Leadership and management review",
+    "text": null,
+    "requirement_summary": "ISO 22000 clause 5 (leadership/commitment, roles) and 9.3 (management review).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "mgt"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 5/9.3 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::fm",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.5",
+    "title": "Contamination controlled as a hazard",
+    "text": null,
+    "requirement_summary": "ISO 22000 controls physical/chemical contamination through hazard analysis and control measures rather than prescriptive detection requirements.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "fm"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 8.5 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::per",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "7.2/7.3",
+    "title": "Competence and awareness",
+    "text": null,
+    "requirement_summary": "ISO 22000 requires competence (7.2) and awareness (7.3); personal hygiene is delivered via PRPs.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "per"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 7.2/7.3 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::op",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.7/8.9",
+    "title": "Control of monitoring/measuring & nonconformity",
+    "text": null,
+    "requirement_summary": "ISO 22000 requires control of monitoring & measuring (8.7) and control of product/process nonconformities (8.9).",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "op"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 8.7/8.9 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::trace",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.3/8.4",
+    "title": "Traceability & emergency preparedness",
+    "text": null,
+    "requirement_summary": "ISO 22000 requires a traceability system (8.3) and emergency preparedness/response (8.4); withdrawal/recall addressed in 8.9.5.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "trace"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 8.3/8.4 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::sup",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "7.1.6",
+    "title": "Control of externally provided processes/products/services",
+    "text": null,
+    "requirement_summary": "ISO 22000 7.1.6 requires control and evaluation of externally provided processes, products and services affecting food safety.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "sup"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 7.1.6 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "iso22000-2018::prod",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "8.5.1",
+    "title": "Product characteristics (within hazard analysis)",
+    "text": null,
+    "requirement_summary": "ISO 22000 requires product characteristics and intended use within hazard analysis, but no product-development, labelling or claims programme.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "prod"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 8.5.1 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "iso22000-2018::qms",
+    "version_id": "iso22000-2018",
+    "parent_id": null,
+    "clause_ref": "4/6/10",
+    "title": "Context, planning & improvement (food safety)",
+    "text": null,
+    "requirement_summary": "ISO 22000 shares the Annex SL structure: context (4), risk/opportunity planning (6) and improvement (10); it does not address customer satisfaction.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "qms"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "ISO 22000 4/6/10 (heading public; text proprietary)",
+      "url": "https://www.iso.org/standard/65464.html",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "mcd-sqms-current::ALLERGEN",
+    "version_id": "mcd-sqms-current",
+    "parent_id": null,
+    "clause_ref": "ALLERGEN",
+    "title": "Allergen management (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. McDonald's SQMS is expected to require allergen management (often delivered as a GFSI + SQMS addendum). Exact section/text unknown until supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "allergen",
+      "placeholder",
+      "qsr"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "ai-inference",
+      "reference": "Inferred from public description of SQMS; proprietary document not supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "mcd-sqms-current::SANITATION",
+    "version_id": "mcd-sqms-current",
+    "parent_id": null,
+    "clause_ref": "SANITATION",
+    "title": "Cleaning & sanitation (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. McDonald's SQMS requires this via its mandatory GFSI baseline plus any McDonald's SQMS-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "cleaning",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from McDonald's SQMS (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "mcd-sqms-current::PEST",
+    "version_id": "mcd-sqms-current",
+    "parent_id": null,
+    "clause_ref": "PEST",
+    "title": "Pest management (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. McDonald's SQMS requires this via its mandatory GFSI baseline plus any McDonald's SQMS-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "pest",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from McDonald's SQMS (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "mcd-sqms-current::PRP",
+    "version_id": "mcd-sqms-current",
+    "parent_id": null,
+    "clause_ref": "PRP",
+    "title": "Premises, equipment & storage (placeholder)",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. McDonald's SQMS requires this via its mandatory GFSI baseline plus any McDonald's SQMS-specific overlay requirements. Exact clauses/text unknown until the proprietary standard is supplied.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "GMP",
+      "placeholder",
+      "overlay"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "Inferred from McDonald's SQMS (GFSI baseline + overlay); proprietary document not supplied.",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  },
+  {
+    "id": "mcd-sqms-current::cust",
+    "version_id": "mcd-sqms-current",
+    "parent_id": null,
+    "clause_ref": "SQMS overlay",
+    "title": "QSR requirements, sensory & critical-to-quality",
+    "text": null,
+    "requirement_summary": "PLACEHOLDER. McDonald's SQMS adds QSR-specific requirements and is distinctive in sensory/organoleptic evaluation and critical-to-quality attribute/defect standards.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "placeholder-proprietary",
+    "keywords": [
+      "cust"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "McDonald's SQMS SQMS overlay; placeholder until supplied",
+      "url": null,
+      "retrieved_date": null,
+      "confidence_contribution": "lowers"
+    }
+  }
+]

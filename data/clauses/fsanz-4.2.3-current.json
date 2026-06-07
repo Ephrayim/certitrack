@@ -1,0 +1,27 @@
+[
+  {
+    "id": "fsanz-4.2.3-current::meat-ppp",
+    "version_id": "fsanz-4.2.3-current",
+    "parent_id": null,
+    "clause_ref": "4.2.3",
+    "title": "Production & Processing Standard for Meat",
+    "text": null,
+    "requirement_summary": "FSANZ 4.2.3 mandates meat production and processing controls: documented food safety management, hygienic processing, and outcomes consistent with AS 4696 for the relevant species.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "meat",
+      "food safety program"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ Standard 4.2.3",
+      "url": "https://www.foodstandards.gov.au/business/primary-production-and-processing",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

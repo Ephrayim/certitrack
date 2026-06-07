@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "CCF-ALL.01.01~gfsi-bmr-2024::FSM.AllergenManagement",
+    "canonical_id": "CCF-ALL.01.01",
+    "clause_id": "gfsi-bmr-2024::FSM.AllergenManagement",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "The GFSI allergen key element encompasses allergen identification as one component.",
+    "direction_note": "GFSI element is broader than the single control (anchor).",
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 allergen key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": "GFSI is the canonical anchor for this domain."
+  },
+  {
+    "id": "CCF-ALL.01.02~gfsi-bmr-2024::FSM.AllergenManagement",
+    "canonical_id": "CCF-ALL.01.02",
+    "clause_id": "gfsi-bmr-2024::FSM.AllergenManagement",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI allergen element includes cross-contact risk assessment.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 allergen key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.02.01~gfsi-bmr-2024::FSM.AllergenManagement",
+    "canonical_id": "CCF-ALL.02.01",
+    "clause_id": "gfsi-bmr-2024::FSM.AllergenManagement",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI allergen element includes cross-contact controls.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 allergen key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.03.01~gfsi-bmr-2024::FSM.AllergenManagement",
+    "canonical_id": "CCF-ALL.03.01",
+    "clause_id": "gfsi-bmr-2024::FSM.AllergenManagement",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI BMR 2024 specifically added systematic validation of allergen controls.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 allergen key element (systematic validation)",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-ALL.04.01~gfsi-bmr-2024::FSM.AllergenManagement",
+    "canonical_id": "CCF-ALL.04.01",
+    "clause_id": "gfsi-bmr-2024::FSM.AllergenManagement",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI allergen element includes accurate allergen labelling/communication.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 allergen key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.01~gfsi-bmr-2024::GMP.SanitationPest",
+    "canonical_id": "CCF-SAN.01.01",
+    "clause_id": "gfsi-bmr-2024::GMP.SanitationPest",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes cleaning procedures.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 good practices",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.01.02~gfsi-bmr-2024::GMP.SanitationPest",
+    "canonical_id": "CCF-SAN.01.02",
+    "clause_id": "gfsi-bmr-2024::GMP.SanitationPest",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes cleaning verification.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 good practices",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SAN.02.01~gfsi-bmr-2024::GMP.SanitationPest",
+    "canonical_id": "CCF-SAN.02.01",
+    "clause_id": "gfsi-bmr-2024::GMP.SanitationPest",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes hygienic operations.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 good practices",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.01~gfsi-bmr-2024::GMP.SanitationPest",
+    "canonical_id": "CCF-PEST.01.01",
+    "clause_id": "gfsi-bmr-2024::GMP.SanitationPest",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes pest management.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 good practices",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PEST.01.02~gfsi-bmr-2024::GMP.SanitationPest",
+    "canonical_id": "CCF-PEST.01.02",
+    "clause_id": "gfsi-bmr-2024::GMP.SanitationPest",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes pest monitoring/trending.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024 good practices",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.01~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.01.01",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes site/external standards.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.02~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.01.02",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes building/layout/flow.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.01.03~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.01.03",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes utilities.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.01~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.02.01",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes equipment design.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.02.02~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.02.02",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes maintenance.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.01~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.03.01",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes storage.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.02~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.03.02",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes transport.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PRP.03.03~gfsi-bmr-2024::GMP.Infrastructure",
+    "canonical_id": "CCF-PRP.03.03",
+    "clause_id": "gfsi-bmr-2024::GMP.Infrastructure",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI good-practice element subsumes waste management.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.01~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.01.01",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.02~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.01.02",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.01.03~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.01.03",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.01~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.02.01",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.02~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.02.02",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.02.03~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.02.03",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.01~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.03.01",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-HACCP.03.02~gfsi-bmr-2024::FSM.HACCP",
+    "canonical_id": "CCF-HACCP.03.02",
+    "clause_id": "gfsi-bmr-2024::FSM.HACCP",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 100,
+    "rationale": "GFSI hazard-control element covers this HACCP step.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR 2024",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "raises"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.01.01~gfsi-bmr-2024::legal",
+    "canonical_id": "CCF-REG.01.01",
+    "clause_id": "gfsi-bmr-2024::legal",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 60,
+    "rationale": "GFSI BMR requires identifying and complying with applicable legislation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR legal compliance",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-REG.02.01~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-REG.02.01",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-REG.02.02~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-REG.02.02",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR requires legal compliance but does not itself impose this AU statutory requirement (licence/program-approval/commodity scheme); the site must meet it through the relevant regulator.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-FSMS.01.01~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.01.01",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses fsms scope & boundaries.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.02~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.01.02",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses policy & documented procedures.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.03~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.01.03",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses document control & approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.01.04~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.01.04",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses record control & retention.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.01~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.02.01",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses internal audit program.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.02.02~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.02.02",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses system verification & validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.01~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.03.01",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses nonconformity & corrective action.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FSMS.03.02~gfsi-bmr-2024::fsms",
+    "canonical_id": "CCF-FSMS.03.02",
+    "clause_id": "gfsi-bmr-2024::fsms",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR FSMS key element addresses management of change.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR FSMS key element",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.01~gfsi-bmr-2024::mgt",
+    "canonical_id": "CCF-MGT.01.01",
+    "clause_id": "gfsi-bmr-2024::mgt",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Management & culture addresses senior management commitment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Management & culture",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.02~gfsi-bmr-2024::mgt",
+    "canonical_id": "CCF-MGT.01.02",
+    "clause_id": "gfsi-bmr-2024::mgt",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Management & culture addresses responsibility, authority & resources.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Management & culture",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.01.03~gfsi-bmr-2024::mgt",
+    "canonical_id": "CCF-MGT.01.03",
+    "clause_id": "gfsi-bmr-2024::mgt",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Management & culture addresses management review.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Management & culture",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.01~gfsi-bmr-2024::mgt",
+    "canonical_id": "CCF-MGT.02.01",
+    "clause_id": "gfsi-bmr-2024::mgt",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Management & culture addresses food safety culture plan.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Management & culture",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-MGT.02.02~gfsi-bmr-2024::mgt",
+    "canonical_id": "CCF-MGT.02.02",
+    "clause_id": "gfsi-bmr-2024::mgt",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Management & culture addresses culture measurement & improvement.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Management & culture",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.01~gfsi-bmr-2024::fm",
+    "canonical_id": "CCF-FM.01.01",
+    "clause_id": "gfsi-bmr-2024::fm",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Contamination control addresses foreign body prevention & detection.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Contamination control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.01.02~gfsi-bmr-2024::fm",
+    "canonical_id": "CCF-FM.01.02",
+    "clause_id": "gfsi-bmr-2024::fm",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Contamination control addresses glass, brittle plastic & sharps control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Contamination control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.01~gfsi-bmr-2024::fm",
+    "canonical_id": "CCF-FM.02.01",
+    "clause_id": "gfsi-bmr-2024::fm",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Contamination control addresses chemical control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Contamination control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-FM.02.02~gfsi-bmr-2024::fm",
+    "canonical_id": "CCF-FM.02.02",
+    "clause_id": "gfsi-bmr-2024::fm",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Contamination control addresses microbiological & environmental monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Contamination control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.01~gfsi-bmr-2024::per",
+    "canonical_id": "CCF-PER.01.01",
+    "clause_id": "gfsi-bmr-2024::per",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Personnel/hygiene/training addresses personal hygiene & protective clothing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Personnel/hygiene/training",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.01.02~gfsi-bmr-2024::per",
+    "canonical_id": "CCF-PER.01.02",
+    "clause_id": "gfsi-bmr-2024::per",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Personnel/hygiene/training addresses health screening & illness reporting.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Personnel/hygiene/training",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.01~gfsi-bmr-2024::per",
+    "canonical_id": "CCF-PER.02.01",
+    "clause_id": "gfsi-bmr-2024::per",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Personnel/hygiene/training addresses training program & competency.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Personnel/hygiene/training",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PER.02.02~gfsi-bmr-2024::per",
+    "canonical_id": "CCF-PER.02.02",
+    "clause_id": "gfsi-bmr-2024::per",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Personnel/hygiene/training addresses visitor & contractor control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Personnel/hygiene/training",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.01~gfsi-bmr-2024::op",
+    "canonical_id": "CCF-OP.01.01",
+    "clause_id": "gfsi-bmr-2024::op",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Operational control addresses control of operations & process parameters.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Operational control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.01.02~gfsi-bmr-2024::op",
+    "canonical_id": "CCF-OP.01.02",
+    "clause_id": "gfsi-bmr-2024::op",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Operational control addresses calibration of measuring equipment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Operational control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.01~gfsi-bmr-2024::op",
+    "canonical_id": "CCF-OP.02.01",
+    "clause_id": "gfsi-bmr-2024::op",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Operational control addresses control of nonconforming product.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Operational control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-OP.02.02~gfsi-bmr-2024::op",
+    "canonical_id": "CCF-OP.02.02",
+    "clause_id": "gfsi-bmr-2024::op",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Operational control addresses product release.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Operational control",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.01~gfsi-bmr-2024::trace",
+    "canonical_id": "CCF-TRACE.01.01",
+    "clause_id": "gfsi-bmr-2024::trace",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Traceability/recall addresses traceability (one-up/one-down).",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Traceability/recall",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.01.02~gfsi-bmr-2024::trace",
+    "canonical_id": "CCF-TRACE.01.02",
+    "clause_id": "gfsi-bmr-2024::trace",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Traceability/recall addresses product identification & status.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Traceability/recall",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.01~gfsi-bmr-2024::trace",
+    "canonical_id": "CCF-TRACE.02.01",
+    "clause_id": "gfsi-bmr-2024::trace",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Traceability/recall addresses recall & withdrawal procedure & testing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Traceability/recall",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.02~gfsi-bmr-2024::trace",
+    "canonical_id": "CCF-TRACE.02.02",
+    "clause_id": "gfsi-bmr-2024::trace",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Traceability/recall addresses crisis & incident management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Traceability/recall",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-TRACE.02.03~gfsi-bmr-2024::trace",
+    "canonical_id": "CCF-TRACE.02.03",
+    "clause_id": "gfsi-bmr-2024::trace",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 95,
+    "rationale": "GFSI BMR Traceability/recall addresses complaint management.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Traceability/recall",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.01~gfsi-bmr-2024::sup",
+    "canonical_id": "CCF-SUP.01.01",
+    "clause_id": "gfsi-bmr-2024::sup",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Supply chain addresses raw material & supplier approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Supply chain",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.01.02~gfsi-bmr-2024::sup",
+    "canonical_id": "CCF-SUP.01.02",
+    "clause_id": "gfsi-bmr-2024::sup",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Supply chain addresses ongoing supplier performance monitoring.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Supply chain",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.01~gfsi-bmr-2024::sup",
+    "canonical_id": "CCF-SUP.02.01",
+    "clause_id": "gfsi-bmr-2024::sup",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Supply chain addresses incoming material acceptance & verification.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Supply chain",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.02~gfsi-bmr-2024::sup",
+    "canonical_id": "CCF-SUP.02.02",
+    "clause_id": "gfsi-bmr-2024::sup",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Supply chain addresses outsourced processing & co-manufacturing.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Supply chain",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-SUP.02.03~gfsi-bmr-2024::sup",
+    "canonical_id": "CCF-SUP.02.03",
+    "clause_id": "gfsi-bmr-2024::sup",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Supply chain addresses management of services & purchased utilities.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Supply chain",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.01~gfsi-bmr-2024::def",
+    "canonical_id": "CCF-DEF.01.01",
+    "clause_id": "gfsi-bmr-2024::def",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Food defense & food fraud addresses threat assessment & vulnerable points.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Food defense & food fraud",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.01.02~gfsi-bmr-2024::def",
+    "canonical_id": "CCF-DEF.01.02",
+    "clause_id": "gfsi-bmr-2024::def",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Food defense & food fraud addresses site security & access control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Food defense & food fraud",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.01~gfsi-bmr-2024::def",
+    "canonical_id": "CCF-DEF.02.01",
+    "clause_id": "gfsi-bmr-2024::def",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Food defense & food fraud addresses fraud vulnerability assessment.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Food defense & food fraud",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-DEF.02.02~gfsi-bmr-2024::def",
+    "canonical_id": "CCF-DEF.02.02",
+    "clause_id": "gfsi-bmr-2024::def",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "broader",
+    "strictness": "equal",
+    "confidence": "high",
+    "coverage_pct": 90,
+    "rationale": "GFSI BMR Food defense & food fraud addresses authenticity controls & mitigation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Food defense & food fraud",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.01~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.01.01",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses raw material & finished product specifications.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.01.02~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.01.02",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses customer/retailer specification approval.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.01~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.02.01",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses product design, development & reformulation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.02.02~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.02.02",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses shelf-life validation.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.01~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.03.01",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses label & artwork control.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.02~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.03.02",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses legal labelling compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-PROD.03.03~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-PROD.03.03",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require claims substantiation.",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-PROD.03.04~gfsi-bmr-2024::prod",
+    "canonical_id": "CCF-PROD.03.04",
+    "clause_id": "gfsi-bmr-2024::prod",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "partial",
+    "strictness": "equal",
+    "confidence": "medium",
+    "coverage_pct": 70,
+    "rationale": "GFSI BMR Product/labelling addresses packaging suitability & food-contact compliance.",
+    "direction_note": null,
+    "verification_status": "needs-review",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "GFSI BMR Product/labelling",
+        "url": "https://mygfsi.com/",
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "CCF-QMS.01.01~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-QMS.01.01",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require context of the organization & interested parties (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.01.02~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-QMS.01.02",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require qms scope & process approach (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.02.01~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-QMS.02.01",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require quality policy & objectives (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.02.02~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-QMS.02.02",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require risk-based thinking (quality) (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.01~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-QMS.03.01",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require customer focus & satisfaction (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-QMS.03.02~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-QMS.03.02",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require continual improvement of the qms (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.01~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-ENV.01.01",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require environmental management & resource use (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.02~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-ENV.01.02",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require food loss & waste reduction (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  },
+  {
+    "id": "CCF-ENV.01.03~gfsi-bmr-2024::__gap__",
+    "canonical_id": "CCF-ENV.01.03",
+    "clause_id": "gfsi-bmr-2024::__gap__",
+    "version_id": "gfsi-bmr-2024",
+    "match_type": "gap",
+    "strictness": "control-stricter",
+    "confidence": "medium",
+    "coverage_pct": 0,
+    "rationale": "GFSI BMR does not specifically require animal welfare (where applicable) (out of scope for this standard).",
+    "direction_note": null,
+    "verification_status": "ai-suggested",
+    "verified_by": null,
+    "verified_date": null,
+    "method": "ai-generated",
+    "citation": [
+      {
+        "source_type": "primary-document",
+        "reference": "",
+        "url": null,
+        "retrieved_date": null,
+        "confidence_contribution": "neutral"
+      }
+    ],
+    "notes": "Explicit gap."
+  }
+]

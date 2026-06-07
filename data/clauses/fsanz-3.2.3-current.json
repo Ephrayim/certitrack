@@ -1,0 +1,54 @@
+[
+  {
+    "id": "fsanz-3.2.3-current::premises",
+    "version_id": "fsanz-3.2.3-current",
+    "parent_id": null,
+    "clause_ref": "Div 2-3 (premises)",
+    "title": "Food premises — design, construction, water, waste, ventilation, lighting",
+    "text": null,
+    "requirement_summary": "FSANZ Standard 3.2.3 requires food premises to be designed and constructed to be cleanable and prevent contamination, with adequate water supply, sewage/waste disposal, ventilation and lighting.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "premises",
+      "water",
+      "waste",
+      "ventilation"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.3, food premises (verify division)",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  },
+  {
+    "id": "fsanz-3.2.3-current::equipment",
+    "version_id": "fsanz-3.2.3-current",
+    "parent_id": null,
+    "clause_ref": "Div 4 (equipment)",
+    "title": "Fixtures, fittings and equipment",
+    "text": null,
+    "requirement_summary": "FSANZ Standard 3.2.3 requires fixtures, fittings and equipment to be adequate, fit for purpose and able to be effectively cleaned and, where necessary, sanitised.",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "verified-public",
+    "keywords": [
+      "equipment",
+      "fixtures"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "FSANZ 3.2.3, fixtures/fittings/equipment (verify division)",
+      "url": "https://www.foodstandards.gov.au/food-standards-code",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "as4696-2023::meat-hygiene",
+    "version_id": "as4696-2023",
+    "parent_id": null,
+    "clause_ref": "AS 4696:2023",
+    "title": "Hygienic production & transportation of meat (ante/post-mortem, dressing)",
+    "text": null,
+    "requirement_summary": "AS 4696 sets detailed statutory meat-hygiene requirements: ante-mortem and post-mortem inspection and disposition, hygienic dressing and processing, and transport — adopted by state meat regulators and mandated for export establishments. (Purchase; structure public.)",
+    "depth": 0,
+    "is_fundamental": false,
+    "clause_type": "requirement",
+    "source_status": "public-headings-only",
+    "keywords": [
+      "meat",
+      "inspection",
+      "AS4696"
+    ],
+    "supersedes": null,
+    "citation": {
+      "source_type": "primary-document",
+      "reference": "AS 4696:2023 (purchase; headings public)",
+      "url": "https://store.standards.org.au/product/as-4696-2023",
+      "retrieved_date": null,
+      "confidence_contribution": "neutral"
+    }
+  }
+]
