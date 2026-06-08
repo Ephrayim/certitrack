@@ -18,8 +18,7 @@ export default function Home() {
           Know exactly what stands between you and your next certification
         </h1>
         <p className="text-lg text-slate-400 max-w-xl mb-10">
-          Select the food safety standards you currently hold, choose your target, and get a
-          prioritised gap report in seconds — powered by the CertiTrack Canonical Control Framework.
+          Select the food safety standards you currently hold, choose your target, and get a prioritised gap report in seconds.
         </p>
         <Link
           href="/gap-analysis"
@@ -34,7 +33,6 @@ export default function Home() {
       <div className="flex flex-wrap justify-center gap-4 px-8 pb-24">
         {[
           "40+ food safety standards",
-          "158 canonical controls",
           "GFSI, ISO, AU Regulatory & Retailer schemes",
           "Export to PDF & CSV",
         ].map((f) => (

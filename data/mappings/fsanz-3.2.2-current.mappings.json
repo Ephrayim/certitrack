@@ -184,7 +184,7 @@
   {
     "id": "CCF-FM.01.01~fsanz-3.2.2-current::fm",
     "canonical_id": "CCF-FM.01.01",
-    "clause_id": "fsanz-3.2.2-current::fm",
+    "clause_id": "fsanz-3.2.2-current::cl4-5",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -236,7 +236,7 @@
   {
     "id": "CCF-FM.02.01~fsanz-3.2.2-current::fm",
     "canonical_id": "CCF-FM.02.01",
-    "clause_id": "fsanz-3.2.2-current::fm",
+    "clause_id": "fsanz-3.2.2-current::cl4-5",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -262,7 +262,7 @@
   {
     "id": "CCF-FM.02.02~fsanz-3.2.2-current::fm",
     "canonical_id": "CCF-FM.02.02",
-    "clause_id": "fsanz-3.2.2-current::fm",
+    "clause_id": "fsanz-3.2.2-current::cl4-5",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -288,7 +288,7 @@
   {
     "id": "CCF-PER.01.01~fsanz-3.2.2-current::per",
     "canonical_id": "CCF-PER.01.01",
-    "clause_id": "fsanz-3.2.2-current::per",
+    "clause_id": "fsanz-3.2.2-current::cl14-18",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "equivalent",
     "strictness": "clause-stricter",
@@ -314,7 +314,7 @@
   {
     "id": "CCF-PER.01.02~fsanz-3.2.2-current::per",
     "canonical_id": "CCF-PER.01.02",
-    "clause_id": "fsanz-3.2.2-current::per",
+    "clause_id": "fsanz-3.2.2-current::cl14-18",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "equivalent",
     "strictness": "clause-stricter",
@@ -340,7 +340,7 @@
   {
     "id": "CCF-PER.02.01~fsanz-3.2.2-current::per",
     "canonical_id": "CCF-PER.02.01",
-    "clause_id": "fsanz-3.2.2-current::per",
+    "clause_id": "fsanz-3.2.2-current::cl14-18",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -392,7 +392,7 @@
   {
     "id": "CCF-OP.01.01~fsanz-3.2.2-current::op",
     "canonical_id": "CCF-OP.01.01",
-    "clause_id": "fsanz-3.2.2-current::op",
+    "clause_id": "fsanz-3.2.2-current::cl6-7",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "clause-stricter",
@@ -444,7 +444,7 @@
   {
     "id": "CCF-OP.02.01~fsanz-3.2.2-current::op",
     "canonical_id": "CCF-OP.02.01",
-    "clause_id": "fsanz-3.2.2-current::op",
+    "clause_id": "fsanz-3.2.2-current::cl6-7",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "clause-stricter",
@@ -496,7 +496,7 @@
   {
     "id": "CCF-TRACE.01.01~fsanz-3.2.2-current::trace",
     "canonical_id": "CCF-TRACE.01.01",
-    "clause_id": "fsanz-3.2.2-current::trace",
+    "clause_id": "fsanz-3.2.2-current::cl11-12",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "clause-stricter",
@@ -522,7 +522,7 @@
   {
     "id": "CCF-TRACE.01.02~fsanz-3.2.2-current::trace",
     "canonical_id": "CCF-TRACE.01.02",
-    "clause_id": "fsanz-3.2.2-current::trace",
+    "clause_id": "fsanz-3.2.2-current::cl11-12",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "clause-stricter",
@@ -548,7 +548,7 @@
   {
     "id": "CCF-TRACE.02.01~fsanz-3.2.2-current::trace",
     "canonical_id": "CCF-TRACE.02.01",
-    "clause_id": "fsanz-3.2.2-current::trace",
+    "clause_id": "fsanz-3.2.2-current::cl11-12",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "equivalent",
     "strictness": "clause-stricter",
@@ -600,7 +600,7 @@
   {
     "id": "CCF-TRACE.02.03~fsanz-3.2.2-current::trace",
     "canonical_id": "CCF-TRACE.02.03",
-    "clause_id": "fsanz-3.2.2-current::trace",
+    "clause_id": "fsanz-3.2.2-current::cl11-12",
     "version_id": "fsanz-3.2.2-current",
     "match_type": "partial",
     "strictness": "clause-stricter",

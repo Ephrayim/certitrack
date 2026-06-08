@@ -678,7 +678,7 @@
   {
     "id": "CCF-REG.01.01~gfsi-bmr-2024::legal",
     "canonical_id": "CCF-REG.01.01",
-    "clause_id": "gfsi-bmr-2024::legal",
+    "clause_id": "gfsi-bmr-2024::FSM.Regulatory",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -756,7 +756,7 @@
   {
     "id": "CCF-FSMS.01.01~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.01.01",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -782,7 +782,7 @@
   {
     "id": "CCF-FSMS.01.02~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.01.02",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -808,7 +808,7 @@
   {
     "id": "CCF-FSMS.01.03~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.01.03",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -834,7 +834,7 @@
   {
     "id": "CCF-FSMS.01.04~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.01.04",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -860,7 +860,7 @@
   {
     "id": "CCF-FSMS.02.01~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.02.01",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -886,7 +886,7 @@
   {
     "id": "CCF-FSMS.02.02~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.02.02",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -912,7 +912,7 @@
   {
     "id": "CCF-FSMS.03.01~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.03.01",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -938,7 +938,7 @@
   {
     "id": "CCF-FSMS.03.02~gfsi-bmr-2024::fsms",
     "canonical_id": "CCF-FSMS.03.02",
-    "clause_id": "gfsi-bmr-2024::fsms",
+    "clause_id": "gfsi-bmr-2024::FSM.FSMS",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -964,7 +964,7 @@
   {
     "id": "CCF-MGT.01.01~gfsi-bmr-2024::mgt",
     "canonical_id": "CCF-MGT.01.01",
-    "clause_id": "gfsi-bmr-2024::mgt",
+    "clause_id": "gfsi-bmr-2024::FSM.Management",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -990,7 +990,7 @@
   {
     "id": "CCF-MGT.01.02~gfsi-bmr-2024::mgt",
     "canonical_id": "CCF-MGT.01.02",
-    "clause_id": "gfsi-bmr-2024::mgt",
+    "clause_id": "gfsi-bmr-2024::FSM.Management",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1016,7 +1016,7 @@
   {
     "id": "CCF-MGT.01.03~gfsi-bmr-2024::mgt",
     "canonical_id": "CCF-MGT.01.03",
-    "clause_id": "gfsi-bmr-2024::mgt",
+    "clause_id": "gfsi-bmr-2024::FSM.Management",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1042,7 +1042,7 @@
   {
     "id": "CCF-MGT.02.01~gfsi-bmr-2024::mgt",
     "canonical_id": "CCF-MGT.02.01",
-    "clause_id": "gfsi-bmr-2024::mgt",
+    "clause_id": "gfsi-bmr-2024::FSM.Management",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1068,7 +1068,7 @@
   {
     "id": "CCF-MGT.02.02~gfsi-bmr-2024::mgt",
     "canonical_id": "CCF-MGT.02.02",
-    "clause_id": "gfsi-bmr-2024::mgt",
+    "clause_id": "gfsi-bmr-2024::FSM.Management",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1094,7 +1094,7 @@
   {
     "id": "CCF-FM.01.01~gfsi-bmr-2024::fm",
     "canonical_id": "CCF-FM.01.01",
-    "clause_id": "gfsi-bmr-2024::fm",
+    "clause_id": "gfsi-bmr-2024::FSM.ContaminationControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1120,7 +1120,7 @@
   {
     "id": "CCF-FM.01.02~gfsi-bmr-2024::fm",
     "canonical_id": "CCF-FM.01.02",
-    "clause_id": "gfsi-bmr-2024::fm",
+    "clause_id": "gfsi-bmr-2024::FSM.ContaminationControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1146,7 +1146,7 @@
   {
     "id": "CCF-FM.02.01~gfsi-bmr-2024::fm",
     "canonical_id": "CCF-FM.02.01",
-    "clause_id": "gfsi-bmr-2024::fm",
+    "clause_id": "gfsi-bmr-2024::FSM.ContaminationControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1172,7 +1172,7 @@
   {
     "id": "CCF-FM.02.02~gfsi-bmr-2024::fm",
     "canonical_id": "CCF-FM.02.02",
-    "clause_id": "gfsi-bmr-2024::fm",
+    "clause_id": "gfsi-bmr-2024::FSM.ContaminationControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1198,7 +1198,7 @@
   {
     "id": "CCF-PER.01.01~gfsi-bmr-2024::per",
     "canonical_id": "CCF-PER.01.01",
-    "clause_id": "gfsi-bmr-2024::per",
+    "clause_id": "gfsi-bmr-2024::GMP.PersonnelHygiene",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1224,7 +1224,7 @@
   {
     "id": "CCF-PER.01.02~gfsi-bmr-2024::per",
     "canonical_id": "CCF-PER.01.02",
-    "clause_id": "gfsi-bmr-2024::per",
+    "clause_id": "gfsi-bmr-2024::GMP.PersonnelHygiene",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1250,7 +1250,7 @@
   {
     "id": "CCF-PER.02.01~gfsi-bmr-2024::per",
     "canonical_id": "CCF-PER.02.01",
-    "clause_id": "gfsi-bmr-2024::per",
+    "clause_id": "gfsi-bmr-2024::GMP.PersonnelHygiene",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1276,7 +1276,7 @@
   {
     "id": "CCF-PER.02.02~gfsi-bmr-2024::per",
     "canonical_id": "CCF-PER.02.02",
-    "clause_id": "gfsi-bmr-2024::per",
+    "clause_id": "gfsi-bmr-2024::GMP.PersonnelHygiene",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1302,7 +1302,7 @@
   {
     "id": "CCF-OP.01.01~gfsi-bmr-2024::op",
     "canonical_id": "CCF-OP.01.01",
-    "clause_id": "gfsi-bmr-2024::op",
+    "clause_id": "gfsi-bmr-2024::FSM.OperationalControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1328,7 +1328,7 @@
   {
     "id": "CCF-OP.01.02~gfsi-bmr-2024::op",
     "canonical_id": "CCF-OP.01.02",
-    "clause_id": "gfsi-bmr-2024::op",
+    "clause_id": "gfsi-bmr-2024::FSM.OperationalControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1354,7 +1354,7 @@
   {
     "id": "CCF-OP.02.01~gfsi-bmr-2024::op",
     "canonical_id": "CCF-OP.02.01",
-    "clause_id": "gfsi-bmr-2024::op",
+    "clause_id": "gfsi-bmr-2024::FSM.OperationalControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1380,7 +1380,7 @@
   {
     "id": "CCF-OP.02.02~gfsi-bmr-2024::op",
     "canonical_id": "CCF-OP.02.02",
-    "clause_id": "gfsi-bmr-2024::op",
+    "clause_id": "gfsi-bmr-2024::FSM.OperationalControl",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1406,7 +1406,7 @@
   {
     "id": "CCF-TRACE.01.01~gfsi-bmr-2024::trace",
     "canonical_id": "CCF-TRACE.01.01",
-    "clause_id": "gfsi-bmr-2024::trace",
+    "clause_id": "gfsi-bmr-2024::FSM.Traceability",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1432,7 +1432,7 @@
   {
     "id": "CCF-TRACE.01.02~gfsi-bmr-2024::trace",
     "canonical_id": "CCF-TRACE.01.02",
-    "clause_id": "gfsi-bmr-2024::trace",
+    "clause_id": "gfsi-bmr-2024::FSM.Traceability",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1458,7 +1458,7 @@
   {
     "id": "CCF-TRACE.02.01~gfsi-bmr-2024::trace",
     "canonical_id": "CCF-TRACE.02.01",
-    "clause_id": "gfsi-bmr-2024::trace",
+    "clause_id": "gfsi-bmr-2024::FSM.Traceability",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1484,7 +1484,7 @@
   {
     "id": "CCF-TRACE.02.02~gfsi-bmr-2024::trace",
     "canonical_id": "CCF-TRACE.02.02",
-    "clause_id": "gfsi-bmr-2024::trace",
+    "clause_id": "gfsi-bmr-2024::FSM.Traceability",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1510,7 +1510,7 @@
   {
     "id": "CCF-TRACE.02.03~gfsi-bmr-2024::trace",
     "canonical_id": "CCF-TRACE.02.03",
-    "clause_id": "gfsi-bmr-2024::trace",
+    "clause_id": "gfsi-bmr-2024::FSM.Traceability",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1536,7 +1536,7 @@
   {
     "id": "CCF-SUP.01.01~gfsi-bmr-2024::sup",
     "canonical_id": "CCF-SUP.01.01",
-    "clause_id": "gfsi-bmr-2024::sup",
+    "clause_id": "gfsi-bmr-2024::FSM.SupplyChain",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1562,7 +1562,7 @@
   {
     "id": "CCF-SUP.01.02~gfsi-bmr-2024::sup",
     "canonical_id": "CCF-SUP.01.02",
-    "clause_id": "gfsi-bmr-2024::sup",
+    "clause_id": "gfsi-bmr-2024::FSM.SupplyChain",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1588,7 +1588,7 @@
   {
     "id": "CCF-SUP.02.01~gfsi-bmr-2024::sup",
     "canonical_id": "CCF-SUP.02.01",
-    "clause_id": "gfsi-bmr-2024::sup",
+    "clause_id": "gfsi-bmr-2024::FSM.SupplyChain",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1614,7 +1614,7 @@
   {
     "id": "CCF-SUP.02.02~gfsi-bmr-2024::sup",
     "canonical_id": "CCF-SUP.02.02",
-    "clause_id": "gfsi-bmr-2024::sup",
+    "clause_id": "gfsi-bmr-2024::FSM.SupplyChain",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1640,7 +1640,7 @@
   {
     "id": "CCF-SUP.02.03~gfsi-bmr-2024::sup",
     "canonical_id": "CCF-SUP.02.03",
-    "clause_id": "gfsi-bmr-2024::sup",
+    "clause_id": "gfsi-bmr-2024::FSM.SupplyChain",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1666,7 +1666,7 @@
   {
     "id": "CCF-DEF.01.01~gfsi-bmr-2024::def",
     "canonical_id": "CCF-DEF.01.01",
-    "clause_id": "gfsi-bmr-2024::def",
+    "clause_id": "gfsi-bmr-2024::FSM.FoodDefense",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1692,7 +1692,7 @@
   {
     "id": "CCF-DEF.01.02~gfsi-bmr-2024::def",
     "canonical_id": "CCF-DEF.01.02",
-    "clause_id": "gfsi-bmr-2024::def",
+    "clause_id": "gfsi-bmr-2024::FSM.FoodDefense",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1718,7 +1718,7 @@
   {
     "id": "CCF-DEF.02.01~gfsi-bmr-2024::def",
     "canonical_id": "CCF-DEF.02.01",
-    "clause_id": "gfsi-bmr-2024::def",
+    "clause_id": "gfsi-bmr-2024::FSM.FoodDefense",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1744,7 +1744,7 @@
   {
     "id": "CCF-DEF.02.02~gfsi-bmr-2024::def",
     "canonical_id": "CCF-DEF.02.02",
-    "clause_id": "gfsi-bmr-2024::def",
+    "clause_id": "gfsi-bmr-2024::FSM.FoodDefense",
     "version_id": "gfsi-bmr-2024",
     "match_type": "broader",
     "strictness": "equal",
@@ -1770,7 +1770,7 @@
   {
     "id": "CCF-PROD.01.01~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.01.01",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",
@@ -1796,7 +1796,7 @@
   {
     "id": "CCF-PROD.01.02~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.01.02",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",
@@ -1822,7 +1822,7 @@
   {
     "id": "CCF-PROD.02.01~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.02.01",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",
@@ -1848,7 +1848,7 @@
   {
     "id": "CCF-PROD.02.02~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.02.02",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",
@@ -1874,7 +1874,7 @@
   {
     "id": "CCF-PROD.03.01~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.03.01",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",
@@ -1900,7 +1900,7 @@
   {
     "id": "CCF-PROD.03.02~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.03.02",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",
@@ -1952,7 +1952,7 @@
   {
     "id": "CCF-PROD.03.04~gfsi-bmr-2024::prod",
     "canonical_id": "CCF-PROD.03.04",
-    "clause_id": "gfsi-bmr-2024::prod",
+    "clause_id": "gfsi-bmr-2024::FSM.Product",
     "version_id": "gfsi-bmr-2024",
     "match_type": "partial",
     "strictness": "equal",

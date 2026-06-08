@@ -86,7 +86,7 @@
     "strictness": "clause-stricter",
     "confidence": "low",
     "coverage_pct": 85,
-    "rationale": "BRCGS 5.3 is known to require validated cleaning where used to manage allergen cross-contact — typically stricter (from public knowledge; verify text).",
+    "rationale": "BRCGS 5.3 is known to require validated cleaning where used to manage allergen cross-contact \u2014 typically stricter (from public knowledge; verify text).",
     "direction_note": "BRCGS emphasises validated cleaning.",
     "verification_status": "needs-review",
     "verified_by": null,
@@ -676,9 +676,9 @@
     "notes": null
   },
   {
-    "id": "CCF-REG.01.01~brcgs-issue9::legal",
+    "id": "CCF-REG.01.01~brcgs-issue9::1.1.1",
     "canonical_id": "CCF-REG.01.01",
-    "clause_id": "brcgs-issue9::legal",
+    "clause_id": "brcgs-issue9::1.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "control-stricter",
@@ -806,9 +806,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-FSMS.01.01~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.01.01~brcgs-issue9::3.1.1",
     "canonical_id": "CCF-FSMS.01.01",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -832,9 +832,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.02~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.01.02~brcgs-issue9::3.1.1",
     "canonical_id": "CCF-FSMS.01.02",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -858,9 +858,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.03~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.01.03~brcgs-issue9::3.2.1",
     "canonical_id": "CCF-FSMS.01.03",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.2.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -884,9 +884,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.04~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.01.04~brcgs-issue9::3.2.2",
     "canonical_id": "CCF-FSMS.01.04",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.2.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -910,9 +910,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.02.01~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.02.01~brcgs-issue9::3.4.1",
     "canonical_id": "CCF-FSMS.02.01",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.4.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -936,9 +936,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.02.02~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.02.02~brcgs-issue9::3.4.2",
     "canonical_id": "CCF-FSMS.02.02",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.4.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -962,9 +962,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.03.01~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.03.01~brcgs-issue9::3.7.1",
     "canonical_id": "CCF-FSMS.03.01",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.7.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -988,9 +988,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.03.02~brcgs-issue9::fsms",
+    "id": "CCF-FSMS.03.02~brcgs-issue9::3.7.2",
     "canonical_id": "CCF-FSMS.03.02",
-    "clause_id": "brcgs-issue9::fsms",
+    "clause_id": "brcgs-issue9::3.7.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -1014,9 +1014,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.01~brcgs-issue9::mgt",
+    "id": "CCF-MGT.01.01~brcgs-issue9::1.1.1",
     "canonical_id": "CCF-MGT.01.01",
-    "clause_id": "brcgs-issue9::mgt",
+    "clause_id": "brcgs-issue9::1.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1040,9 +1040,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.02~brcgs-issue9::mgt",
+    "id": "CCF-MGT.01.02~brcgs-issue9::1.1.2",
     "canonical_id": "CCF-MGT.01.02",
-    "clause_id": "brcgs-issue9::mgt",
+    "clause_id": "brcgs-issue9::1.1.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1066,9 +1066,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.03~brcgs-issue9::mgt",
+    "id": "CCF-MGT.01.03~brcgs-issue9::1.1.3",
     "canonical_id": "CCF-MGT.01.03",
-    "clause_id": "brcgs-issue9::mgt",
+    "clause_id": "brcgs-issue9::1.1.3",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1092,9 +1092,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.02.01~brcgs-issue9::mgt",
+    "id": "CCF-MGT.02.01~brcgs-issue9::1.1.4",
     "canonical_id": "CCF-MGT.02.01",
-    "clause_id": "brcgs-issue9::mgt",
+    "clause_id": "brcgs-issue9::1.1.4",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1118,9 +1118,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.02.02~brcgs-issue9::mgt",
+    "id": "CCF-MGT.02.02~brcgs-issue9::1.1.5",
     "canonical_id": "CCF-MGT.02.02",
-    "clause_id": "brcgs-issue9::mgt",
+    "clause_id": "brcgs-issue9::1.1.5",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1144,9 +1144,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.01.01~brcgs-issue9::fm",
+    "id": "CCF-FM.01.01~brcgs-issue9::4.9.1",
     "canonical_id": "CCF-FM.01.01",
-    "clause_id": "brcgs-issue9::fm",
+    "clause_id": "brcgs-issue9::4.9.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1170,9 +1170,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.01.02~brcgs-issue9::fm",
+    "id": "CCF-FM.01.02~brcgs-issue9::4.9.2",
     "canonical_id": "CCF-FM.01.02",
-    "clause_id": "brcgs-issue9::fm",
+    "clause_id": "brcgs-issue9::4.9.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1196,9 +1196,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.02.01~brcgs-issue9::fm",
+    "id": "CCF-FM.02.01~brcgs-issue9::4.9.3",
     "canonical_id": "CCF-FM.02.01",
-    "clause_id": "brcgs-issue9::fm",
+    "clause_id": "brcgs-issue9::4.9.3",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1222,9 +1222,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.02.02~brcgs-issue9::fm",
+    "id": "CCF-FM.02.02~brcgs-issue9::4.9.4",
     "canonical_id": "CCF-FM.02.02",
-    "clause_id": "brcgs-issue9::fm",
+    "clause_id": "brcgs-issue9::4.9.4",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1248,9 +1248,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.01.01~brcgs-issue9::per",
+    "id": "CCF-PER.01.01~brcgs-issue9::7.1.1",
     "canonical_id": "CCF-PER.01.01",
-    "clause_id": "brcgs-issue9::per",
+    "clause_id": "brcgs-issue9::7.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1274,9 +1274,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.01.02~brcgs-issue9::per",
+    "id": "CCF-PER.01.02~brcgs-issue9::7.2.1",
     "canonical_id": "CCF-PER.01.02",
-    "clause_id": "brcgs-issue9::per",
+    "clause_id": "brcgs-issue9::7.2.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1300,9 +1300,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.02.01~brcgs-issue9::per",
+    "id": "CCF-PER.02.01~brcgs-issue9::7.1.2",
     "canonical_id": "CCF-PER.02.01",
-    "clause_id": "brcgs-issue9::per",
+    "clause_id": "brcgs-issue9::7.1.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1326,9 +1326,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.02.02~brcgs-issue9::per",
+    "id": "CCF-PER.02.02~brcgs-issue9::7.1.3",
     "canonical_id": "CCF-PER.02.02",
-    "clause_id": "brcgs-issue9::per",
+    "clause_id": "brcgs-issue9::7.1.3",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1352,9 +1352,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.01.01~brcgs-issue9::op",
+    "id": "CCF-OP.01.01~brcgs-issue9::6.1.1",
     "canonical_id": "CCF-OP.01.01",
-    "clause_id": "brcgs-issue9::op",
+    "clause_id": "brcgs-issue9::6.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1378,9 +1378,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.01.02~brcgs-issue9::op",
+    "id": "CCF-OP.01.02~brcgs-issue9::6.1.2",
     "canonical_id": "CCF-OP.01.02",
-    "clause_id": "brcgs-issue9::op",
+    "clause_id": "brcgs-issue9::6.1.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1404,9 +1404,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.02.01~brcgs-issue9::op",
+    "id": "CCF-OP.02.01~brcgs-issue9::6.1.3",
     "canonical_id": "CCF-OP.02.01",
-    "clause_id": "brcgs-issue9::op",
+    "clause_id": "brcgs-issue9::6.1.3",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1430,9 +1430,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.02.02~brcgs-issue9::op",
+    "id": "CCF-OP.02.02~brcgs-issue9::6.1.4",
     "canonical_id": "CCF-OP.02.02",
-    "clause_id": "brcgs-issue9::op",
+    "clause_id": "brcgs-issue9::6.1.4",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1456,9 +1456,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.01.01~brcgs-issue9::trace",
+    "id": "CCF-TRACE.01.01~brcgs-issue9::3.9.1",
     "canonical_id": "CCF-TRACE.01.01",
-    "clause_id": "brcgs-issue9::trace",
+    "clause_id": "brcgs-issue9::3.9.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1482,9 +1482,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.01.02~brcgs-issue9::trace",
+    "id": "CCF-TRACE.01.02~brcgs-issue9::3.9.2",
     "canonical_id": "CCF-TRACE.01.02",
-    "clause_id": "brcgs-issue9::trace",
+    "clause_id": "brcgs-issue9::3.9.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1508,9 +1508,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.02.01~brcgs-issue9::trace",
+    "id": "CCF-TRACE.02.01~brcgs-issue9::3.10.1",
     "canonical_id": "CCF-TRACE.02.01",
-    "clause_id": "brcgs-issue9::trace",
+    "clause_id": "brcgs-issue9::3.10.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1534,9 +1534,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.02.02~brcgs-issue9::trace",
+    "id": "CCF-TRACE.02.02~brcgs-issue9::3.10.2",
     "canonical_id": "CCF-TRACE.02.02",
-    "clause_id": "brcgs-issue9::trace",
+    "clause_id": "brcgs-issue9::3.10.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1560,9 +1560,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.02.03~brcgs-issue9::trace",
+    "id": "CCF-TRACE.02.03~brcgs-issue9::3.11.1",
     "canonical_id": "CCF-TRACE.02.03",
-    "clause_id": "brcgs-issue9::trace",
+    "clause_id": "brcgs-issue9::3.11.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -1586,9 +1586,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.01.01~brcgs-issue9::sup",
+    "id": "CCF-SUP.01.01~brcgs-issue9::3.5.1",
     "canonical_id": "CCF-SUP.01.01",
-    "clause_id": "brcgs-issue9::sup",
+    "clause_id": "brcgs-issue9::3.5.1",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -1612,9 +1612,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.01.02~brcgs-issue9::sup",
+    "id": "CCF-SUP.01.02~brcgs-issue9::3.5.2",
     "canonical_id": "CCF-SUP.01.02",
-    "clause_id": "brcgs-issue9::sup",
+    "clause_id": "brcgs-issue9::3.5.2",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -1638,9 +1638,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.01~brcgs-issue9::sup",
+    "id": "CCF-SUP.02.01~brcgs-issue9::3.5.3",
     "canonical_id": "CCF-SUP.02.01",
-    "clause_id": "brcgs-issue9::sup",
+    "clause_id": "brcgs-issue9::3.5.3",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -1664,9 +1664,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.02~brcgs-issue9::sup",
+    "id": "CCF-SUP.02.02~brcgs-issue9::3.5.4",
     "canonical_id": "CCF-SUP.02.02",
-    "clause_id": "brcgs-issue9::sup",
+    "clause_id": "brcgs-issue9::3.5.4",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -1690,9 +1690,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.03~brcgs-issue9::sup",
+    "id": "CCF-SUP.02.03~brcgs-issue9::3.5.5",
     "canonical_id": "CCF-SUP.02.03",
-    "clause_id": "brcgs-issue9::sup",
+    "clause_id": "brcgs-issue9::3.5.5",
     "version_id": "brcgs-issue9",
     "match_type": "broader",
     "strictness": "equal",
@@ -1716,9 +1716,9 @@
     "notes": null
   },
   {
-    "id": "CCF-DEF.01.01~brcgs-issue9::def",
+    "id": "CCF-DEF.01.01~brcgs-issue9::4.2.1",
     "canonical_id": "CCF-DEF.01.01",
-    "clause_id": "brcgs-issue9::def",
+    "clause_id": "brcgs-issue9::4.2.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1742,9 +1742,9 @@
     "notes": null
   },
   {
-    "id": "CCF-DEF.01.02~brcgs-issue9::def",
+    "id": "CCF-DEF.01.02~brcgs-issue9::4.2.2",
     "canonical_id": "CCF-DEF.01.02",
-    "clause_id": "brcgs-issue9::def",
+    "clause_id": "brcgs-issue9::4.2.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1768,9 +1768,9 @@
     "notes": null
   },
   {
-    "id": "CCF-DEF.02.01~brcgs-issue9::def",
+    "id": "CCF-DEF.02.01~brcgs-issue9::5.4.1",
     "canonical_id": "CCF-DEF.02.01",
-    "clause_id": "brcgs-issue9::def",
+    "clause_id": "brcgs-issue9::5.4.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1794,9 +1794,9 @@
     "notes": null
   },
   {
-    "id": "CCF-DEF.02.02~brcgs-issue9::def",
+    "id": "CCF-DEF.02.02~brcgs-issue9::5.4.2",
     "canonical_id": "CCF-DEF.02.02",
-    "clause_id": "brcgs-issue9::def",
+    "clause_id": "brcgs-issue9::5.4.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1820,9 +1820,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.01.01~brcgs-issue9::prod",
+    "id": "CCF-PROD.01.01~brcgs-issue9::5.1.1",
     "canonical_id": "CCF-PROD.01.01",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::5.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1846,9 +1846,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.01.02~brcgs-issue9::prod",
+    "id": "CCF-PROD.01.02~brcgs-issue9::5.1.2",
     "canonical_id": "CCF-PROD.01.02",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::5.1.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1872,9 +1872,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.02.01~brcgs-issue9::prod",
+    "id": "CCF-PROD.02.01~brcgs-issue9::5.2.1",
     "canonical_id": "CCF-PROD.02.01",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::5.2.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1898,9 +1898,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.02.02~brcgs-issue9::prod",
+    "id": "CCF-PROD.02.02~brcgs-issue9::5.2.2",
     "canonical_id": "CCF-PROD.02.02",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::5.2.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1924,9 +1924,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.03.01~brcgs-issue9::prod",
+    "id": "CCF-PROD.03.01~brcgs-issue9::6.2.1",
     "canonical_id": "CCF-PROD.03.01",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::6.2.1",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1950,9 +1950,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.03.02~brcgs-issue9::prod",
+    "id": "CCF-PROD.03.02~brcgs-issue9::6.2.2",
     "canonical_id": "CCF-PROD.03.02",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::6.2.2",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1976,9 +1976,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.03.03~brcgs-issue9::prod",
+    "id": "CCF-PROD.03.03~brcgs-issue9::6.2.3",
     "canonical_id": "CCF-PROD.03.03",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::6.2.3",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -2002,9 +2002,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.03.04~brcgs-issue9::prod",
+    "id": "CCF-PROD.03.04~brcgs-issue9::6.2.4",
     "canonical_id": "CCF-PROD.03.04",
-    "clause_id": "brcgs-issue9::prod",
+    "clause_id": "brcgs-issue9::6.2.4",
     "version_id": "brcgs-issue9",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -2080,9 +2080,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-QMS.02.01~brcgs-issue9::qms",
+    "id": "CCF-QMS.02.01~brcgs-issue9::1.1.1",
     "canonical_id": "CCF-QMS.02.01",
-    "clause_id": "brcgs-issue9::qms",
+    "clause_id": "brcgs-issue9::1.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -2106,9 +2106,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.02.02~brcgs-issue9::qms",
+    "id": "CCF-QMS.02.02~brcgs-issue9::3.1.1",
     "canonical_id": "CCF-QMS.02.02",
-    "clause_id": "brcgs-issue9::qms",
+    "clause_id": "brcgs-issue9::3.1.1",
     "version_id": "brcgs-issue9",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -2158,9 +2158,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-QMS.03.02~brcgs-issue9::qms",
+    "id": "CCF-QMS.03.02~brcgs-issue9::3.7.2",
     "canonical_id": "CCF-QMS.03.02",
-    "clause_id": "brcgs-issue9::qms",
+    "clause_id": "brcgs-issue9::3.7.2",
     "version_id": "brcgs-issue9",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -2184,9 +2184,9 @@
     "notes": null
   },
   {
-    "id": "CCF-CUST.01.01~brcgs-issue9::cust",
+    "id": "CCF-CUST.01.01~brcgs-issue9::5.4.1",
     "canonical_id": "CCF-CUST.01.01",
-    "clause_id": "brcgs-issue9::cust",
+    "clause_id": "brcgs-issue9::5.4.1",
     "version_id": "brcgs-issue9",
     "match_type": "related",
     "strictness": "control-stricter",

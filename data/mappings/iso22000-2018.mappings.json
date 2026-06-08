@@ -702,9 +702,9 @@
     "notes": null
   },
   {
-    "id": "CCF-REG.01.01~iso22000-2018::legal",
+    "id": "CCF-REG.01.01~iso22000-2018::8.5.1",
     "canonical_id": "CCF-REG.01.01",
-    "clause_id": "iso22000-2018::legal",
+    "clause_id": "iso22000-2018::8.5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -780,9 +780,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-FSMS.01.01~iso22000-2018::fsms",
+    "id": "CCF-FSMS.01.01~iso22000-2018::4.3",
     "canonical_id": "CCF-FSMS.01.01",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::4.3",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -806,9 +806,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.02~iso22000-2018::fsms",
+    "id": "CCF-FSMS.01.02~iso22000-2018::7.5.1",
     "canonical_id": "CCF-FSMS.01.02",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::7.5.1",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -832,9 +832,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.03~iso22000-2018::fsms",
+    "id": "CCF-FSMS.01.03~iso22000-2018::7.5.2",
     "canonical_id": "CCF-FSMS.01.03",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::7.5.2",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -858,9 +858,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.04~iso22000-2018::fsms",
+    "id": "CCF-FSMS.01.04~iso22000-2018::7.5.3",
     "canonical_id": "CCF-FSMS.01.04",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::7.5.3",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -884,9 +884,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.02.01~iso22000-2018::fsms",
+    "id": "CCF-FSMS.02.01~iso22000-2018::9.2",
     "canonical_id": "CCF-FSMS.02.01",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::9.2",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -910,9 +910,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.02.02~iso22000-2018::fsms",
+    "id": "CCF-FSMS.02.02~iso22000-2018::9.1",
     "canonical_id": "CCF-FSMS.02.02",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::9.1",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -936,9 +936,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.03.01~iso22000-2018::fsms",
+    "id": "CCF-FSMS.03.01~iso22000-2018::10.1",
     "canonical_id": "CCF-FSMS.03.01",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::10.1",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -962,9 +962,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.03.02~iso22000-2018::fsms",
+    "id": "CCF-FSMS.03.02~iso22000-2018::6.3",
     "canonical_id": "CCF-FSMS.03.02",
-    "clause_id": "iso22000-2018::fsms",
+    "clause_id": "iso22000-2018::6.3",
     "version_id": "iso22000-2018",
     "match_type": "broader",
     "strictness": "equal",
@@ -988,9 +988,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.01~iso22000-2018::mgt",
+    "id": "CCF-MGT.01.01~iso22000-2018::5.1",
     "canonical_id": "CCF-MGT.01.01",
-    "clause_id": "iso22000-2018::mgt",
+    "clause_id": "iso22000-2018::5.1",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1014,9 +1014,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.02~iso22000-2018::mgt",
+    "id": "CCF-MGT.01.02~iso22000-2018::5.3",
     "canonical_id": "CCF-MGT.01.02",
-    "clause_id": "iso22000-2018::mgt",
+    "clause_id": "iso22000-2018::5.3",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1040,9 +1040,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.03~iso22000-2018::mgt",
+    "id": "CCF-MGT.01.03~iso22000-2018::9.3",
     "canonical_id": "CCF-MGT.01.03",
-    "clause_id": "iso22000-2018::mgt",
+    "clause_id": "iso22000-2018::9.3",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1066,9 +1066,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.02.01~iso22000-2018::mgt",
+    "id": "CCF-MGT.02.01~iso22000-2018::5.1",
     "canonical_id": "CCF-MGT.02.01",
-    "clause_id": "iso22000-2018::mgt",
+    "clause_id": "iso22000-2018::5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1092,9 +1092,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.02.02~iso22000-2018::mgt",
+    "id": "CCF-MGT.02.02~iso22000-2018::5.1",
     "canonical_id": "CCF-MGT.02.02",
-    "clause_id": "iso22000-2018::mgt",
+    "clause_id": "iso22000-2018::5.1",
     "version_id": "iso22000-2018",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -1118,9 +1118,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.01.01~iso22000-2018::fm",
+    "id": "CCF-FM.01.01~iso22000-2018::8.5.2",
     "canonical_id": "CCF-FM.01.01",
-    "clause_id": "iso22000-2018::fm",
+    "clause_id": "iso22000-2018::8.5.2",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1144,9 +1144,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.01.02~iso22000-2018::fm",
+    "id": "CCF-FM.01.02~iso22000-2018::8.5.2",
     "canonical_id": "CCF-FM.01.02",
-    "clause_id": "iso22000-2018::fm",
+    "clause_id": "iso22000-2018::8.5.2",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1170,9 +1170,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.02.01~iso22000-2018::fm",
+    "id": "CCF-FM.02.01~iso22000-2018::8.5.2",
     "canonical_id": "CCF-FM.02.01",
-    "clause_id": "iso22000-2018::fm",
+    "clause_id": "iso22000-2018::8.5.2",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1196,9 +1196,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FM.02.02~iso22000-2018::fm",
+    "id": "CCF-FM.02.02~iso22000-2018::8.5.2",
     "canonical_id": "CCF-FM.02.02",
-    "clause_id": "iso22000-2018::fm",
+    "clause_id": "iso22000-2018::8.5.2",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1222,9 +1222,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.01.01~iso22000-2018::per",
+    "id": "CCF-PER.01.01~iso22000-2018::7.2",
     "canonical_id": "CCF-PER.01.01",
-    "clause_id": "iso22000-2018::per",
+    "clause_id": "iso22000-2018::7.2",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1274,9 +1274,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PER.02.01~iso22000-2018::per",
+    "id": "CCF-PER.02.01~iso22000-2018::7.2",
     "canonical_id": "CCF-PER.02.01",
-    "clause_id": "iso22000-2018::per",
+    "clause_id": "iso22000-2018::7.2",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1300,9 +1300,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.02.02~iso22000-2018::per",
+    "id": "CCF-PER.02.02~iso22000-2018::7.3",
     "canonical_id": "CCF-PER.02.02",
-    "clause_id": "iso22000-2018::per",
+    "clause_id": "iso22000-2018::7.3",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1326,9 +1326,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.01.01~iso22000-2018::op",
+    "id": "CCF-OP.01.01~iso22000-2018::8.5.2",
     "canonical_id": "CCF-OP.01.01",
-    "clause_id": "iso22000-2018::op",
+    "clause_id": "iso22000-2018::8.5.2",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1352,9 +1352,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.01.02~iso22000-2018::op",
+    "id": "CCF-OP.01.02~iso22000-2018::8.7",
     "canonical_id": "CCF-OP.01.02",
-    "clause_id": "iso22000-2018::op",
+    "clause_id": "iso22000-2018::8.7",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1378,9 +1378,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.02.01~iso22000-2018::op",
+    "id": "CCF-OP.02.01~iso22000-2018::8.9.3",
     "canonical_id": "CCF-OP.02.01",
-    "clause_id": "iso22000-2018::op",
+    "clause_id": "iso22000-2018::8.9.3",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1404,9 +1404,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.02.02~iso22000-2018::op",
+    "id": "CCF-OP.02.02~iso22000-2018::8.9.4",
     "canonical_id": "CCF-OP.02.02",
-    "clause_id": "iso22000-2018::op",
+    "clause_id": "iso22000-2018::8.9.4",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1430,9 +1430,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.01.01~iso22000-2018::trace",
+    "id": "CCF-TRACE.01.01~iso22000-2018::8.3",
     "canonical_id": "CCF-TRACE.01.01",
-    "clause_id": "iso22000-2018::trace",
+    "clause_id": "iso22000-2018::8.3",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1456,9 +1456,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.01.02~iso22000-2018::trace",
+    "id": "CCF-TRACE.01.02~iso22000-2018::8.3",
     "canonical_id": "CCF-TRACE.01.02",
-    "clause_id": "iso22000-2018::trace",
+    "clause_id": "iso22000-2018::8.3",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1482,9 +1482,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.02.01~iso22000-2018::trace",
+    "id": "CCF-TRACE.02.01~iso22000-2018::8.4.2",
     "canonical_id": "CCF-TRACE.02.01",
-    "clause_id": "iso22000-2018::trace",
+    "clause_id": "iso22000-2018::8.4.2",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1508,9 +1508,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.02.02~iso22000-2018::trace",
+    "id": "CCF-TRACE.02.02~iso22000-2018::8.4.2",
     "canonical_id": "CCF-TRACE.02.02",
-    "clause_id": "iso22000-2018::trace",
+    "clause_id": "iso22000-2018::8.4.2",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1534,9 +1534,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.02.03~iso22000-2018::trace",
+    "id": "CCF-TRACE.02.03~iso22000-2018::8.4.2",
     "canonical_id": "CCF-TRACE.02.03",
-    "clause_id": "iso22000-2018::trace",
+    "clause_id": "iso22000-2018::8.4.2",
     "version_id": "iso22000-2018",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -1560,9 +1560,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.01.01~iso22000-2018::sup",
+    "id": "CCF-SUP.01.01~iso22000-2018::7.1.6",
     "canonical_id": "CCF-SUP.01.01",
-    "clause_id": "iso22000-2018::sup",
+    "clause_id": "iso22000-2018::7.1.6",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1586,9 +1586,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.01.02~iso22000-2018::sup",
+    "id": "CCF-SUP.01.02~iso22000-2018::7.1.6",
     "canonical_id": "CCF-SUP.01.02",
-    "clause_id": "iso22000-2018::sup",
+    "clause_id": "iso22000-2018::7.1.6",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1612,9 +1612,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.01~iso22000-2018::sup",
+    "id": "CCF-SUP.02.01~iso22000-2018::7.1.6",
     "canonical_id": "CCF-SUP.02.01",
-    "clause_id": "iso22000-2018::sup",
+    "clause_id": "iso22000-2018::7.1.6",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1638,9 +1638,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.02~iso22000-2018::sup",
+    "id": "CCF-SUP.02.02~iso22000-2018::7.1.6",
     "canonical_id": "CCF-SUP.02.02",
-    "clause_id": "iso22000-2018::sup",
+    "clause_id": "iso22000-2018::7.1.6",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1664,9 +1664,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.03~iso22000-2018::sup",
+    "id": "CCF-SUP.02.03~iso22000-2018::7.1.6",
     "canonical_id": "CCF-SUP.02.03",
-    "clause_id": "iso22000-2018::sup",
+    "clause_id": "iso22000-2018::7.1.6",
     "version_id": "iso22000-2018",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1794,9 +1794,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PROD.01.01~iso22000-2018::prod",
+    "id": "CCF-PROD.01.01~iso22000-2018::8.5.1",
     "canonical_id": "CCF-PROD.01.01",
-    "clause_id": "iso22000-2018::prod",
+    "clause_id": "iso22000-2018::8.5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1846,9 +1846,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PROD.02.01~iso22000-2018::prod",
+    "id": "CCF-PROD.02.01~iso22000-2018::8.5.1",
     "canonical_id": "CCF-PROD.02.01",
-    "clause_id": "iso22000-2018::prod",
+    "clause_id": "iso22000-2018::8.5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1872,9 +1872,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.02.02~iso22000-2018::prod",
+    "id": "CCF-PROD.02.02~iso22000-2018::8.5.1",
     "canonical_id": "CCF-PROD.02.02",
-    "clause_id": "iso22000-2018::prod",
+    "clause_id": "iso22000-2018::8.5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1924,9 +1924,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PROD.03.02~iso22000-2018::prod",
+    "id": "CCF-PROD.03.02~iso22000-2018::8.5.1",
     "canonical_id": "CCF-PROD.03.02",
-    "clause_id": "iso22000-2018::prod",
+    "clause_id": "iso22000-2018::8.5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1976,9 +1976,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PROD.03.04~iso22000-2018::prod",
+    "id": "CCF-PROD.03.04~iso22000-2018::8.5.1",
     "canonical_id": "CCF-PROD.03.04",
-    "clause_id": "iso22000-2018::prod",
+    "clause_id": "iso22000-2018::8.5.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -2002,9 +2002,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.01.01~iso22000-2018::qms",
+    "id": "CCF-QMS.01.01~iso22000-2018::4.1",
     "canonical_id": "CCF-QMS.01.01",
-    "clause_id": "iso22000-2018::qms",
+    "clause_id": "iso22000-2018::4.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -2028,9 +2028,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.01.02~iso22000-2018::qms",
+    "id": "CCF-QMS.01.02~iso22000-2018::4.4",
     "canonical_id": "CCF-QMS.01.02",
-    "clause_id": "iso22000-2018::qms",
+    "clause_id": "iso22000-2018::4.4",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -2054,9 +2054,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.02.01~iso22000-2018::qms",
+    "id": "CCF-QMS.02.01~iso22000-2018::6.2",
     "canonical_id": "CCF-QMS.02.01",
-    "clause_id": "iso22000-2018::qms",
+    "clause_id": "iso22000-2018::6.2",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -2080,9 +2080,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.02.02~iso22000-2018::qms",
+    "id": "CCF-QMS.02.02~iso22000-2018::6.1",
     "canonical_id": "CCF-QMS.02.02",
-    "clause_id": "iso22000-2018::qms",
+    "clause_id": "iso22000-2018::6.1",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -2132,9 +2132,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-QMS.03.02~iso22000-2018::qms",
+    "id": "CCF-QMS.03.02~iso22000-2018::10.3",
     "canonical_id": "CCF-QMS.03.02",
-    "clause_id": "iso22000-2018::qms",
+    "clause_id": "iso22000-2018::10.3",
     "version_id": "iso22000-2018",
     "match_type": "partial",
     "strictness": "control-stricter",

@@ -23,7 +23,7 @@
         "confidence_contribution": "neutral"
       }
     ],
-    "notes": "Quality-only standard — entire allergen domain is a gap."
+    "notes": "Quality-only standard \u2014 entire allergen domain is a gap."
   },
   {
     "id": "CCF-ALL.01.02~iso9001-2015::__gap__",
@@ -754,9 +754,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-REG.01.01~iso9001-2015::legal",
+    "id": "CCF-REG.01.01~iso9001-2015::6.1",
     "canonical_id": "CCF-REG.01.01",
-    "clause_id": "iso9001-2015::legal",
+    "clause_id": "iso9001-2015::6.1",
     "version_id": "iso9001-2015",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -832,9 +832,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-FSMS.01.01~iso9001-2015::fsms",
+    "id": "CCF-FSMS.01.01~iso9001-2015::4.3",
     "canonical_id": "CCF-FSMS.01.01",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::4.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -858,9 +858,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.02~iso9001-2015::fsms",
+    "id": "CCF-FSMS.01.02~iso9001-2015::5.2",
     "canonical_id": "CCF-FSMS.01.02",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::5.2",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -884,9 +884,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.03~iso9001-2015::fsms",
+    "id": "CCF-FSMS.01.03~iso9001-2015::7.5.2",
     "canonical_id": "CCF-FSMS.01.03",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::7.5.2",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -910,9 +910,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.01.04~iso9001-2015::fsms",
+    "id": "CCF-FSMS.01.04~iso9001-2015::7.5.3",
     "canonical_id": "CCF-FSMS.01.04",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::7.5.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -936,9 +936,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.02.01~iso9001-2015::fsms",
+    "id": "CCF-FSMS.02.01~iso9001-2015::9.2",
     "canonical_id": "CCF-FSMS.02.01",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::9.2",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -962,9 +962,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.02.02~iso9001-2015::fsms",
+    "id": "CCF-FSMS.02.02~iso9001-2015::9.1",
     "canonical_id": "CCF-FSMS.02.02",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::9.1",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -988,9 +988,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.03.01~iso9001-2015::fsms",
+    "id": "CCF-FSMS.03.01~iso9001-2015::10.2",
     "canonical_id": "CCF-FSMS.03.01",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::10.2",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1014,9 +1014,9 @@
     "notes": null
   },
   {
-    "id": "CCF-FSMS.03.02~iso9001-2015::fsms",
+    "id": "CCF-FSMS.03.02~iso9001-2015::6.3",
     "canonical_id": "CCF-FSMS.03.02",
-    "clause_id": "iso9001-2015::fsms",
+    "clause_id": "iso9001-2015::6.3",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -1040,9 +1040,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.01~iso9001-2015::mgt",
+    "id": "CCF-MGT.01.01~iso9001-2015::5.1",
     "canonical_id": "CCF-MGT.01.01",
-    "clause_id": "iso9001-2015::mgt",
+    "clause_id": "iso9001-2015::5.1",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1066,9 +1066,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.02~iso9001-2015::mgt",
+    "id": "CCF-MGT.01.02~iso9001-2015::5.3",
     "canonical_id": "CCF-MGT.01.02",
-    "clause_id": "iso9001-2015::mgt",
+    "clause_id": "iso9001-2015::5.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1092,9 +1092,9 @@
     "notes": null
   },
   {
-    "id": "CCF-MGT.01.03~iso9001-2015::mgt",
+    "id": "CCF-MGT.01.03~iso9001-2015::9.3",
     "canonical_id": "CCF-MGT.01.03",
-    "clause_id": "iso9001-2015::mgt",
+    "clause_id": "iso9001-2015::9.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1326,9 +1326,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PER.02.01~iso9001-2015::per",
+    "id": "CCF-PER.02.01~iso9001-2015::7.2",
     "canonical_id": "CCF-PER.02.01",
-    "clause_id": "iso9001-2015::per",
+    "clause_id": "iso9001-2015::7.2",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1352,9 +1352,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PER.02.02~iso9001-2015::per",
+    "id": "CCF-PER.02.02~iso9001-2015::7.2",
     "canonical_id": "CCF-PER.02.02",
-    "clause_id": "iso9001-2015::per",
+    "clause_id": "iso9001-2015::7.2",
     "version_id": "iso9001-2015",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -1378,9 +1378,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.01.01~iso9001-2015::op",
+    "id": "CCF-OP.01.01~iso9001-2015::8.1",
     "canonical_id": "CCF-OP.01.01",
-    "clause_id": "iso9001-2015::op",
+    "clause_id": "iso9001-2015::8.1",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1404,9 +1404,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.01.02~iso9001-2015::op",
+    "id": "CCF-OP.01.02~iso9001-2015::7.1.5",
     "canonical_id": "CCF-OP.01.02",
-    "clause_id": "iso9001-2015::op",
+    "clause_id": "iso9001-2015::7.1.5",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1430,9 +1430,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.02.01~iso9001-2015::op",
+    "id": "CCF-OP.02.01~iso9001-2015::8.7",
     "canonical_id": "CCF-OP.02.01",
-    "clause_id": "iso9001-2015::op",
+    "clause_id": "iso9001-2015::8.7",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1456,9 +1456,9 @@
     "notes": null
   },
   {
-    "id": "CCF-OP.02.02~iso9001-2015::op",
+    "id": "CCF-OP.02.02~iso9001-2015::8.6",
     "canonical_id": "CCF-OP.02.02",
-    "clause_id": "iso9001-2015::op",
+    "clause_id": "iso9001-2015::8.6",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1482,9 +1482,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.01.01~iso9001-2015::trace",
+    "id": "CCF-TRACE.01.01~iso9001-2015::8.5.2",
     "canonical_id": "CCF-TRACE.01.01",
-    "clause_id": "iso9001-2015::trace",
+    "clause_id": "iso9001-2015::8.5.2",
     "version_id": "iso9001-2015",
     "match_type": "related",
     "strictness": "control-stricter",
@@ -1508,9 +1508,9 @@
     "notes": null
   },
   {
-    "id": "CCF-TRACE.01.02~iso9001-2015::trace",
+    "id": "CCF-TRACE.01.02~iso9001-2015::8.5.2",
     "canonical_id": "CCF-TRACE.01.02",
-    "clause_id": "iso9001-2015::trace",
+    "clause_id": "iso9001-2015::8.5.2",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1586,9 +1586,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-TRACE.02.03~iso9001-2015::trace",
+    "id": "CCF-TRACE.02.03~iso9001-2015::10.2",
     "canonical_id": "CCF-TRACE.02.03",
-    "clause_id": "iso9001-2015::trace",
+    "clause_id": "iso9001-2015::10.2",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "control-stricter",
@@ -1612,9 +1612,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.01.01~iso9001-2015::sup",
+    "id": "CCF-SUP.01.01~iso9001-2015::8.4.1",
     "canonical_id": "CCF-SUP.01.01",
-    "clause_id": "iso9001-2015::sup",
+    "clause_id": "iso9001-2015::8.4.1",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1638,9 +1638,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.01.02~iso9001-2015::sup",
+    "id": "CCF-SUP.01.02~iso9001-2015::8.4.1",
     "canonical_id": "CCF-SUP.01.02",
-    "clause_id": "iso9001-2015::sup",
+    "clause_id": "iso9001-2015::8.4.1",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1664,9 +1664,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.01~iso9001-2015::sup",
+    "id": "CCF-SUP.02.01~iso9001-2015::8.4.3",
     "canonical_id": "CCF-SUP.02.01",
-    "clause_id": "iso9001-2015::sup",
+    "clause_id": "iso9001-2015::8.4.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1690,9 +1690,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.02~iso9001-2015::sup",
+    "id": "CCF-SUP.02.02~iso9001-2015::8.4",
     "canonical_id": "CCF-SUP.02.02",
-    "clause_id": "iso9001-2015::sup",
+    "clause_id": "iso9001-2015::8.4",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -1716,9 +1716,9 @@
     "notes": null
   },
   {
-    "id": "CCF-SUP.02.03~iso9001-2015::sup",
+    "id": "CCF-SUP.02.03~iso9001-2015::8.4.2",
     "canonical_id": "CCF-SUP.02.03",
-    "clause_id": "iso9001-2015::sup",
+    "clause_id": "iso9001-2015::8.4.2",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1846,9 +1846,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PROD.01.01~iso9001-2015::prod",
+    "id": "CCF-PROD.01.01~iso9001-2015::8.3.3",
     "canonical_id": "CCF-PROD.01.01",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.3.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1872,9 +1872,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.01.02~iso9001-2015::prod",
+    "id": "CCF-PROD.01.02~iso9001-2015::8.2.3",
     "canonical_id": "CCF-PROD.01.02",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.2.3",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -1898,9 +1898,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.02.01~iso9001-2015::prod",
+    "id": "CCF-PROD.02.01~iso9001-2015::8.3",
     "canonical_id": "CCF-PROD.02.01",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.3",
     "version_id": "iso9001-2015",
     "match_type": "equivalent",
     "strictness": "equal",
@@ -1924,9 +1924,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.02.02~iso9001-2015::prod",
+    "id": "CCF-PROD.02.02~iso9001-2015::8.3.4",
     "canonical_id": "CCF-PROD.02.02",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.3.4",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -1950,9 +1950,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.03.01~iso9001-2015::prod",
+    "id": "CCF-PROD.03.01~iso9001-2015::8.3.3",
     "canonical_id": "CCF-PROD.03.01",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.3.3",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -2002,9 +2002,9 @@
     "notes": "Explicit gap."
   },
   {
-    "id": "CCF-PROD.03.03~iso9001-2015::prod",
+    "id": "CCF-PROD.03.03~iso9001-2015::8.3.3",
     "canonical_id": "CCF-PROD.03.03",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.3.3",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -2028,9 +2028,9 @@
     "notes": null
   },
   {
-    "id": "CCF-PROD.03.04~iso9001-2015::prod",
+    "id": "CCF-PROD.03.04~iso9001-2015::8.3.3",
     "canonical_id": "CCF-PROD.03.04",
-    "clause_id": "iso9001-2015::prod",
+    "clause_id": "iso9001-2015::8.3.3",
     "version_id": "iso9001-2015",
     "match_type": "partial",
     "strictness": "equal",
@@ -2054,9 +2054,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.01.01~iso9001-2015::qms",
+    "id": "CCF-QMS.01.01~iso9001-2015::4.1",
     "canonical_id": "CCF-QMS.01.01",
-    "clause_id": "iso9001-2015::qms",
+    "clause_id": "iso9001-2015::4.1",
     "version_id": "iso9001-2015",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -2080,9 +2080,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.01.02~iso9001-2015::qms",
+    "id": "CCF-QMS.01.02~iso9001-2015::4.4",
     "canonical_id": "CCF-QMS.01.02",
-    "clause_id": "iso9001-2015::qms",
+    "clause_id": "iso9001-2015::4.4",
     "version_id": "iso9001-2015",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -2106,9 +2106,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.02.01~iso9001-2015::qms",
+    "id": "CCF-QMS.02.01~iso9001-2015::6.2",
     "canonical_id": "CCF-QMS.02.01",
-    "clause_id": "iso9001-2015::qms",
+    "clause_id": "iso9001-2015::6.2",
     "version_id": "iso9001-2015",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -2132,9 +2132,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.02.02~iso9001-2015::qms",
+    "id": "CCF-QMS.02.02~iso9001-2015::6.1",
     "canonical_id": "CCF-QMS.02.02",
-    "clause_id": "iso9001-2015::qms",
+    "clause_id": "iso9001-2015::6.1",
     "version_id": "iso9001-2015",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -2158,9 +2158,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.03.01~iso9001-2015::qms",
+    "id": "CCF-QMS.03.01~iso9001-2015::9.1.2",
     "canonical_id": "CCF-QMS.03.01",
-    "clause_id": "iso9001-2015::qms",
+    "clause_id": "iso9001-2015::9.1.2",
     "version_id": "iso9001-2015",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -2184,9 +2184,9 @@
     "notes": null
   },
   {
-    "id": "CCF-QMS.03.02~iso9001-2015::qms",
+    "id": "CCF-QMS.03.02~iso9001-2015::10.3",
     "canonical_id": "CCF-QMS.03.02",
-    "clause_id": "iso9001-2015::qms",
+    "clause_id": "iso9001-2015::10.3",
     "version_id": "iso9001-2015",
     "match_type": "broader",
     "strictness": "clause-stricter",
@@ -2210,9 +2210,9 @@
     "notes": null
   },
   {
-    "id": "CCF-CUST.01.01~iso9001-2015::cust",
+    "id": "CCF-CUST.01.01~iso9001-2015::8.2.2",
     "canonical_id": "CCF-CUST.01.01",
-    "clause_id": "iso9001-2015::cust",
+    "clause_id": "iso9001-2015::8.2.2",
     "version_id": "iso9001-2015",
     "match_type": "related",
     "strictness": "control-stricter",

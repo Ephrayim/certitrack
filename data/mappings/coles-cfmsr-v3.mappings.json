@@ -132,7 +132,7 @@
   {
     "id": "CCF-PEST.01.01~coles-cfmsr-v3::PEST",
     "canonical_id": "CCF-PEST.01.01",
-    "clause_id": "coles-cfmsr-v3::PEST",
+    "clause_id": "coles-cfmsr-v3::GMP-PEST",
     "version_id": "coles-cfmsr-v3",
     "match_type": "equivalent",
     "strictness": "unknown",
@@ -158,7 +158,7 @@
   {
     "id": "CCF-PRP.01.02~coles-cfmsr-v3::PRP",
     "canonical_id": "CCF-PRP.01.02",
-    "clause_id": "coles-cfmsr-v3::PRP",
+    "clause_id": "coles-cfmsr-v3::GMP-PRP",
     "version_id": "coles-cfmsr-v3",
     "match_type": "equivalent",
     "strictness": "unknown",
@@ -184,7 +184,7 @@
   {
     "id": "CCF-PRP.02.01~coles-cfmsr-v3::PRP",
     "canonical_id": "CCF-PRP.02.01",
-    "clause_id": "coles-cfmsr-v3::PRP",
+    "clause_id": "coles-cfmsr-v3::GMP-PRP",
     "version_id": "coles-cfmsr-v3",
     "match_type": "equivalent",
     "strictness": "unknown",
@@ -210,7 +210,7 @@
   {
     "id": "CCF-PRP.03.01~coles-cfmsr-v3::PRP",
     "canonical_id": "CCF-PRP.03.01",
-    "clause_id": "coles-cfmsr-v3::PRP",
+    "clause_id": "coles-cfmsr-v3::GMP-PRP",
     "version_id": "coles-cfmsr-v3",
     "match_type": "equivalent",
     "strictness": "unknown",
@@ -236,7 +236,7 @@
   {
     "id": "CCF-CUST.01.01~coles-cfmsr-v3::cust",
     "canonical_id": "CCF-CUST.01.01",
-    "clause_id": "coles-cfmsr-v3::cust",
+    "clause_id": "coles-cfmsr-v3::CUST-Requirements",
     "version_id": "coles-cfmsr-v3",
     "match_type": "equivalent",
     "strictness": "unknown",
@@ -262,7 +262,7 @@
   {
     "id": "CCF-CUST.01.02~coles-cfmsr-v3::cust",
     "canonical_id": "CCF-CUST.01.02",
-    "clause_id": "coles-cfmsr-v3::cust",
+    "clause_id": "coles-cfmsr-v3::CUST-Requirements",
     "version_id": "coles-cfmsr-v3",
     "match_type": "equivalent",
     "strictness": "unknown",
@@ -288,7 +288,7 @@
   {
     "id": "CCF-CUST.02.01~coles-cfmsr-v3::cust",
     "canonical_id": "CCF-CUST.02.01",
-    "clause_id": "coles-cfmsr-v3::cust",
+    "clause_id": "coles-cfmsr-v3::CUST-Requirements",
     "version_id": "coles-cfmsr-v3",
     "match_type": "related",
     "strictness": "unknown",
@@ -314,7 +314,7 @@
   {
     "id": "CCF-CUST.02.02~coles-cfmsr-v3::cust",
     "canonical_id": "CCF-CUST.02.02",
-    "clause_id": "coles-cfmsr-v3::cust",
+    "clause_id": "coles-cfmsr-v3::CUST-Requirements",
     "version_id": "coles-cfmsr-v3",
     "match_type": "related",
     "strictness": "unknown",
@@ -340,7 +340,7 @@
   {
     "id": "CCF-ENV.01.01~coles-cfmsr-v3::env",
     "canonical_id": "CCF-ENV.01.01",
-    "clause_id": "coles-cfmsr-v3::env",
+    "clause_id": "coles-cfmsr-v3::ENV-Sustainability",
     "version_id": "coles-cfmsr-v3",
     "match_type": "partial",
     "strictness": "unknown",
@@ -366,7 +366,7 @@
   {
     "id": "CCF-ENV.01.02~coles-cfmsr-v3::env",
     "canonical_id": "CCF-ENV.01.02",
-    "clause_id": "coles-cfmsr-v3::env",
+    "clause_id": "coles-cfmsr-v3::ENV-Sustainability",
     "version_id": "coles-cfmsr-v3",
     "match_type": "partial",
     "strictness": "unknown",
