@@ -194,7 +194,7 @@ function exportCSV(result: GapResult, versions: Version[]) {
   ];
 
   const csv = [
-    `# ephy Gap Analysis`,
+    `# CertiTrack Gap Analysis`,
     `# Held: ${heldLabels}`,
     `# Target: ${targetLabel}`,
     `# Generated: ${new Date().toLocaleDateString("en-AU")}`,
@@ -206,7 +206,7 @@ function exportCSV(result: GapResult, versions: Version[]) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `ephy-gap-${result.target}-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.download = `CertiTrack-gap-${result.target}-${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(url);
 }
@@ -293,7 +293,7 @@ export default function GapAnalysisPage() {
     return (
       <div className="min-h-screen bg-slate-900 text-white">
         <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">ephy</Link>
+          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</Link>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <span className="text-white font-medium">1. Current standards</span>
             <span>→</span><span>2. Target</span>
@@ -452,7 +452,7 @@ export default function GapAnalysisPage() {
     return (
       <div className="min-h-screen bg-slate-900 text-white">
         <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">ephy</Link>
+          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</Link>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <button onClick={() => setStep(1)} className="text-emerald-400 hover:underline">1. Current standards</button>
             <span>→</span><span className="text-white font-medium">2. Target</span>
@@ -533,7 +533,7 @@ export default function GapAnalysisPage() {
     return (
       <div className="min-h-screen bg-slate-900 text-white">
         <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">ephy</Link>
+          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</Link>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <button onClick={() => setStep(1)} className="text-emerald-400 hover:underline">1. Current standards</button>
             <span>→</span>

@@ -1,6 +1,6 @@
 /**
  * Gap analysis engine — TypeScript port of scripts/gap_analysis.py
- * Reads the ephy JSON data and computes what a site needs to close to meet a target standard.
+ * Reads the CertiTrack JSON data and computes what a site needs to close to meet a target standard.
  */
 import fs from "fs";
 import path from "path";

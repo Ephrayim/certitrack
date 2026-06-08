@@ -5,7 +5,7 @@ export default function Home() {
     <main className="min-h-screen bg-gradient-to-br from-slate-900 to-slate-800 text-white">
       {/* Nav */}
       <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-        <span className="text-xl font-bold tracking-tight text-emerald-400">ephy</span>
+        <span className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</span>
         <span className="text-sm text-slate-400">Food Safety Compliance Platform</span>
       </nav>
 
@@ -19,7 +19,7 @@ export default function Home() {
         </h1>
         <p className="text-lg text-slate-400 max-w-xl mb-10">
           Select the food safety standards you currently hold, choose your target, and get a
-          prioritised gap report in seconds — powered by the ephy Canonical Control Framework.
+          prioritised gap report in seconds — powered by the CertiTrack Canonical Control Framework.
         </p>
         <Link
           href="/gap-analysis"
