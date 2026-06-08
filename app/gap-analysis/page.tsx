@@ -326,7 +326,6 @@ async function exportPDF(result: GapResult, versions: Version[], showSatisfied: 
   // ── Cover / header ─────────────────────────────────────────────────────────
   const TEAL  = [16, 185, 129] as const;   // emerald-500
   const DARK  = [15,  23,  42] as const;   // slate-900
-  const LIGHT = [248, 250, 252] as const;  // slate-50
 
   // Header bar
   doc.setFillColor(...TEAL);
