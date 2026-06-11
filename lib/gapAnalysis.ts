@@ -1,6 +1,6 @@
 /**
  * Gap analysis engine — TypeScript port of scripts/gap_analysis.py
- * Reads the CertiTrack JSON data and computes what a site needs to close to meet a target standard.
+ * Reads the CertifyGap JSON data and computes what a site needs to close to meet a target standard.
  */
 import fs from "fs";
 import path from "path";

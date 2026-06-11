@@ -285,7 +285,7 @@ function exportCSV(result: GapResult, versions: Version[]) {
   });
 
   const csv = [
-    `# CertiTrack Gap Analysis`,
+    `# CertifyGap Gap Analysis`,
     `# Held: ${heldLabels}`,
     `# Target: ${targetLabel}`,
     `# Generated: ${new Date().toLocaleDateString("en-AU")}`,
@@ -299,7 +299,7 @@ function exportCSV(result: GapResult, versions: Version[]) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `CertiTrack-gap-${result.target}-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.download = `CertifyGap-gap-${result.target}-${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(url);
 }
@@ -333,7 +333,7 @@ async function exportPDF(result: GapResult, versions: Version[], showSatisfied: 
   doc.setTextColor(255, 255, 255);
   doc.setFontSize(16);
   doc.setFont("helvetica", "bold");
-  doc.text("CertiTrack — Gap Analysis Report", 14, 14);
+  doc.text("CertifyGap — Gap Analysis Report", 14, 14);
   doc.setFontSize(9);
   doc.setFont("helvetica", "normal");
   doc.text(new Date().toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" }), 283, 14, { align: "right" });
@@ -448,10 +448,10 @@ async function exportPDF(result: GapResult, versions: Version[], showSatisfied: 
     doc.setPage(i);
     doc.setFontSize(7);
     doc.setTextColor(148, 163, 184);
-    doc.text(`CertiTrack — ${targetLabel} gap report  ·  Page ${i} of ${pageCount}`, 148.5, 205, { align: "center" });
+    doc.text(`CertifyGap — ${targetLabel} gap report  ·  Page ${i} of ${pageCount}`, 148.5, 205, { align: "center" });
   }
 
-  doc.save(`CertiTrack-gap-${result.target}-${new Date().toISOString().slice(0, 10)}.pdf`);
+  doc.save(`CertifyGap-gap-${result.target}-${new Date().toISOString().slice(0, 10)}.pdf`);
 }
 
 // ─── Main component ────────────────────────────────────────────────────────────
@@ -623,7 +623,7 @@ export default function GapAnalysisPage() {
     return (
       <div className="min-h-screen bg-slate-900 text-white">
         <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</Link>
+          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertifyGap</Link>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <span className="text-white font-medium">1. Current standards</span>
             <span>→</span><span>2. Target</span>
@@ -801,7 +801,7 @@ export default function GapAnalysisPage() {
     return (
       <div className="min-h-screen bg-slate-900 text-white">
         <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</Link>
+          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertifyGap</Link>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <button onClick={() => setStep(1)} className="text-emerald-400 hover:underline">1. Current standards</button>
             <span>→</span><span className="text-white font-medium">2. Target</span>
@@ -889,7 +889,7 @@ export default function GapAnalysisPage() {
     return (
       <div className="min-h-screen bg-slate-900 text-white">
         <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</Link>
+          <Link href="/" className="text-xl font-bold tracking-tight text-emerald-400">CertifyGap</Link>
           <div className="flex items-center gap-2 text-sm text-slate-400">
             <button onClick={() => setStep(1)} className="text-emerald-400 hover:underline">1. Current standards</button>
             <span>→</span>

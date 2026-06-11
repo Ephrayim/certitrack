@@ -6,7 +6,7 @@ export default function Home() {
 
       {/* Nav */}
       <nav className="flex items-center justify-between px-8 py-5 border-b border-slate-700">
-        <span className="text-xl font-bold tracking-tight text-emerald-400">CertiTrack</span>
+        <span className="text-xl font-bold tracking-tight text-emerald-400">CertifyGap</span>
         <Link
           href="/gap-analysis"
           className="bg-emerald-500 hover:bg-emerald-400 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition-colors shadow-lg shadow-emerald-500/20"
@@ -24,7 +24,7 @@ export default function Home() {
           Upgrade your food safety certification — without the guesswork
         </h1>
         <p className="text-lg text-slate-400 max-w-2xl mb-10">
-          CertiTrack maps your current certifications against your target standard and shows you — clause by clause — exactly what needs to close, what needs strengthening, and what you already have covered.
+          CertifyGap maps your current certifications against your target standard and shows you — clause by clause — exactly what needs to close, what needs strengthening, and what you already have covered.
         </p>
         <Link
           href="/gap-analysis"
@@ -199,7 +199,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-slate-700 px-8 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-500">
-        <span className="font-semibold text-slate-400">CertiTrack · Food Safety Compliance Platform</span>
+        <span className="font-semibold text-slate-400">CertifyGap · Food Safety Compliance Platform</span>
         <span>Beta product · Standards data updated regularly</span>
       </footer>
 

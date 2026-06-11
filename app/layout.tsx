@@ -14,8 +14,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "CertiTrack — Food Safety Compliance Gap Analysis",
-  description: "Know exactly what stands between you and your next food safety certification. CertiTrack maps your current standards against your target and delivers a prioritised gap report.",
+  title: "CertifyGap — Food Safety Compliance Gap Analysis",
+  description: "Know exactly what stands between you and your next food safety certification. CertifyGap maps your current standards against your target and delivers a prioritised gap report.",
 };
 
 export default function RootLayout({
